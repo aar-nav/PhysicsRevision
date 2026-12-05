@@ -61,7 +61,17 @@
                     </div>
                     break;
                 case PartKind.Calculation:
-                    <textarea class="answer-box" data-answer placeholder="Show your working…" aria-label="Working for @p.Label"></textarea>
+                    <div class="working" data-working>
+                        <div class="working-bar">
+                            <span class="muted small">Working</span>
+                            <div class="segmented" role="tablist" aria-label="How to show your working">
+                                <button type="button" role="tab" data-work-mode="board" class="on" aria-selected="true">Whiteboard</button>
+                                <button type="button" role="tab" data-work-mode="text" aria-selected="false">Type</button>
+                            </div>
+                        </div>
+                        <div class="wb" data-board></div>
+                        <textarea class="answer-box" data-answer placeholder="Show your working…" aria-label="Working for @p.Label" hidden></textarea>
+                    </div>
                     <div class="calc-line">
                         <label for="ans-@p.Id">answer =</label>
                         <input id="ans-@p.Id" data-final type="text" inputmode="decimal" autocomplete="off" />
@@ -126,6 +136,7 @@
 </article>
 
 @section Scripts {
+    <script src="~/js/whiteboard.js" asp-append-version="true" defer></script>
     <script src="~/js/question.js" asp-append-version="true" defer></script>
     <script src="~/js/filters.js" asp-append-version="true" defer></script>
 }

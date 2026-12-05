@@ -10,12 +10,15 @@
     let state;
     try { state = JSON.parse(localStorage.getItem(key)) || {}; } catch { state = {}; }
     state.answers ||= {}; state.finals ||= {}; state.mcq ||= {}; state.ticks ||= {}; state.open ||= {};
+    state.workMode ||= {};
+    delete state.boards; // drawings are not kept between visits
 
     const save = () => {
         state.score = score();
         state.total = total;
         state.marked = Object.values(state.open).some(Boolean) || Object.keys(state.mcq).length > 0;
-        localStorage.setItem(key, JSON.stringify(state));
+        try { localStorage.setItem(key, JSON.stringify(state)); }
+        catch { /* storage full or unavailable: carry on without saving */ }
     };
 
     function partScore(part) {
@@ -62,6 +65,33 @@
         const id = part.dataset.part;
         const ta = part.querySelector("[data-answer]");
         if (ta) { ta.value = state.answers[id] || ""; ta.addEventListener("input", () => { state.answers[id] = ta.value; save(); }); }
+        // Working: whiteboard (default) or typed. Drawings last only while the page is open;
+        // each part remembers whether it was last switched to typing.
+        const working = part.querySelector("[data-working]");
+        if (working) {
+            const boardHost = working.querySelector("[data-board]");
+            let board = null;
+            const setMode = mode => {
+                const isBoard = mode !== "text";
+                if (isBoard && !board && window.Whiteboard)
+                    board = new Whiteboard(boardHost, null, null);
+                boardHost.hidden = !isBoard;
+                ta.hidden = isBoard;
+                working.querySelectorAll("[data-work-mode]").forEach(b => {
+                    const on = b.dataset.workMode === (isBoard ? "board" : "text");
+                    b.classList.toggle("on", on); b.setAttribute("aria-selected", on);
+                });
+                if (!isBoard) ta.focus({ preventScroll: true });
+            };
+            working.querySelectorAll("[data-work-mode]").forEach(b => b.addEventListener("click", () => {
+                state.workMode[id] = b.dataset.workMode; save(); setMode(b.dataset.workMode);
+            }));
+            // Default to the whiteboard, unless this part was switched to typing before.
+            const initial = state.workMode[id] === "text" ? "text" : "board";
+            setMode(initial);
+            if (initial === "text") ta.blur();
+        }
+
         const fin = part.querySelector("[data-final]");
         if (fin) { fin.value = state.finals[id] || ""; fin.addEventListener("input", () => { state.finals[id] = fin.value; save(); }); }
 
