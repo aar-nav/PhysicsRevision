@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" role="img">
+<title>Two bar magnets in a line with ends X and Y facing each other and their outer ends labelled S. Field lines leave X and Y, curve away from each other and loop back to the S poles. Point P, midway between X and Y, has no field lines through it.</title>
+<rect x="40" y="135" width="180" height="30" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="340" y="135" width="180" height="30" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="52" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="start">S</text><text x="200" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="start">X</text><text x="350" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="start">Y</text><text x="500" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="start">S</text>
+<path d="M220,140 C240,80 20,80 40,140" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M220,138 C250,40 10,40 40,138" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M220,160 C240,220 20,220 40,160" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M220,162 C250,260 10,260 40,162" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M340,140 C320,80 540,80 520,140" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M340,138 C310,40 550,40 520,138" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M340,160 C320,220 540,220 520,160" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M340,162 C310,260 550,260 520,162" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M220,147 C260,147 272,130 272,20" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M340,147 C300,147 288,130 288,20" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M220,153 C260,153 272,170 272,280" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M340,153 C300,153 288,170 288,280" fill="none" stroke="#000" stroke-width="1"/>
+<polygon points="0,0 -7,-3.5 -7,3.5" fill="#000" transform="translate(130,95) rotate(180)"/>
+<polygon points="0,0 -7,-3.5 -7,3.5" fill="#000" transform="translate(130,64.5) rotate(180)"/>
+<polygon points="0,0 -7,-3.5 -7,3.5" fill="#000" transform="translate(130,205) rotate(180)"/>
+<polygon points="0,0 -7,-3.5 -7,3.5" fill="#000" transform="translate(130,235.5) rotate(180)"/>
+<polygon points="0,0 -7,-3.5 -7,3.5" fill="#000" transform="translate(430,95) rotate(0)"/>
+<polygon points="0,0 -7,-3.5 -7,3.5" fill="#000" transform="translate(430,64.5) rotate(0)"/>
+<polygon points="0,0 -7,-3.5 -7,3.5" fill="#000" transform="translate(430,205) rotate(0)"/>
+<polygon points="0,0 -7,-3.5 -7,3.5" fill="#000" transform="translate(430,235.5) rotate(0)"/>
+<polygon points="0,0 -7,-3.5 -7,3.5" fill="#000" transform="translate(261,125) rotate(-66)"/>
+<polygon points="0,0 -7,-3.5 -7,3.5" fill="#000" transform="translate(299,125) rotate(-114)"/>
+<polygon points="0,0 -7,-3.5 -7,3.5" fill="#000" transform="translate(261,175) rotate(66)"/>
+<polygon points="0,0 -7,-3.5 -7,3.5" fill="#000" transform="translate(299,175) rotate(114)"/>
+<line x1="275" y1="145" x2="285" y2="155" stroke="#000" stroke-width="1.2"/><line x1="285" y1="145" x2="275" y2="155" stroke="#000" stroke-width="1.2"/>
+<text x="280" y="140" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">P</text>
+</svg>

@@ -1,0 +1,70 @@
+@page
+@model PhysicsRevision.Pages.Recall.SheetModel
+@{
+    var d = Model.Data;
+    ViewData["Title"] = d.Topic is null ? "Revision sheet" : $"{d.Topic.Name} – revision sheet";
+    var topics = d.Topic is null ? d.Topics : [d.Topic];
+}
+
+<div class="crumbs"><a asp-page="/Recall/Index">Equations &amp; definitions</a> / Revision sheet</div>
+<div class="page-head">
+    <h1>@(d.Topic is null ? "Revision sheet" : $"{d.Topic.Number}. {d.Topic.Name}")</h1>
+    <p>Highlighted words are the key words examiners look for: use them in your answers.</p>
+    <div class="segmented" role="navigation" aria-label="Topic">
+        <a asp-page="/Recall/Sheet" class="@(d.Topic is null ? "on" : null)">All</a>
+        @foreach (var t in d.Topics)
+        {
+            <a asp-page="/Recall/Sheet" asp-route-topic="@t.Slug" class="@(d.Topic?.Id == t.Id ? "on" : null)" title="@t.Name">@t.Number</a>
+        }
+    </div>
+</div>
+
+@foreach (var t in topics)
+{
+    var eqs = d.Equations.Where(e => e.TopicId == t.Id).ToList();
+    var defs = d.Definitions.Where(x => x.TopicId == t.Id).ToList();
+    <section class="stack" style="margin-bottom:36px">
+        <div class="section-title" style="margin-top:8px">
+            <h2><span class="topic-num">@t.Number</span> @t.Name</h2>
+            <a class="btn btn-sm" asp-page="/Recall/Practice" asp-route-topic="@t.Slug">Practise</a>
+        </div>
+        @if (eqs.Count > 0)
+        {
+            <h3>Equations</h3>
+            <div class="eq-list">
+                @foreach (var e in eqs)
+                {
+                    <div class="card eq-row">
+                        <div>
+                            <div class="word">@e.WordEquation</div>
+                            <div class="sym">@e.SymbolEquation</div>
+                        </div>
+                        <div class="meta">
+                            <span class="tag">@e.SpecRef</span>
+                            @if (e.PhysicsOnly) { <span class="tag tag-p">Physics only</span> }
+                        </div>
+                        <div class="vars">
+                            @foreach (var v in e.Variables)
+                            {
+                                <span><b>@v.Symbol</b> @v.Quantity (@v.Unit)</span>
+                            }
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        @if (defs.Count > 0)
+        {
+            <h3 style="margin-top:20px">Definitions</h3>
+            <div class="def-list">
+                @foreach (var x in defs)
+                {
+                    <div class="card def-row">
+                        <div class="term">@x.Term <span class="tag">@x.SpecRef</span> @if (x.PhysicsOnly) { <span class="tag tag-p">Physics only</span> }</div>
+                        <div>@Rich.Inline(x.Text)</div>
+                    </div>
+                }
+            </div>
+        }
+    </section>
+}

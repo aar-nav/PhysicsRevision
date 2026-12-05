@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 300" width="620" height="300" role="img">
+<title>The elliptical orbit of a comet around the Sun. The Sun is very close to the left-hand end of the ellipse. Four positions on the orbit are marked: P at the point closest to the Sun, Q at the top of the orbit, R at the point furthest from the Sun on the far right, and S on the lower left part of the orbit. An arrow shows the comet moves anticlockwise.</title>
+<defs><marker id="t8cp-ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker></defs>
+<rect width="620" height="300" fill="#fff"/>
+<ellipse cx="310" cy="150" rx="250" ry="90" fill="none" stroke="#000" stroke-width="1.5"/>
+<circle cx="77" cy="150" r="9" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M410,232.6 L418,231" stroke="#000" stroke-width="1.5" marker-end="url(#t8cp-ah)"/>
+<g fill="#000"><circle cx="60" cy="150" r="4"/><circle cx="310" cy="60" r="4"/><circle cx="560" cy="150" r="4"/><circle cx="133" cy="213.6" r="4"/></g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">
+<text x="38" y="155" font-weight="bold">P</text>
+<text x="305" y="50" font-weight="bold">Q</text>
+<text x="568" y="155" font-weight="bold">R</text>
+<text x="114" y="236" font-weight="bold">S</text>
+<text x="105" y="120" font-size="13">Sun</text>
+<text x="430" y="278" font-size="13">orbit of comet</text>
+</g>
+<line x1="102" y1="124" x2="84" y2="143" stroke="#000" stroke-width="1"/>
+<line x1="450" y1="266" x2="440" y2="238" stroke="#000" stroke-width="1"/>
+</svg>

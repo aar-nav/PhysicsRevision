@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" width="480" height="380" role="img">
+<title>Hertzsprung-Russell diagram. Vertical axis: absolute magnitude from +15 at the bottom to -10 at the top (brighter upwards). Horizontal axis: surface temperature decreasing from 30 000 K on the left to 3000 K on the right. A main sequence band runs from top left to bottom right. Star A is hot and very dim (bottom left). Star B is hot and very bright (top left, on the main sequence). Star C is cool and bright (upper right). Star D is on the main sequence near the middle, at about 5800 K and absolute magnitude +5.</title>
+<polyline points="90,62 200,120 337,206 430,300" fill="none" stroke="#d9d9d9" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80,36 V320 H444" fill="none" stroke="#000" stroke-width="1.5"/>
+<g stroke="#000" stroke-width="1.5"><path d="M75,40 H80 M75,96 H80 M75,152 H80 M75,208 H80 M75,264 H80 M84,320 V325 M252,320 V325 M332,320 V325 M436,320 V325"/></g>
+<g fill="#000"><circle cx="165" cy="265" r="4"/><circle cx="130" cy="83" r="4"/><circle cx="395" cy="120" r="4"/><circle cx="337" cy="206" r="4"/></g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">
+<text x="172" y="261">A</text><text x="138" y="79">B</text><text x="403" y="116">C</text><text x="345" y="202">D</text>
+</g>
+<path d="M240,155 L268,178" stroke="#000" stroke-width="1"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">
+<text x="270" y="190">main sequence</text>
+<g text-anchor="end"><text x="70" y="44">−10</text><text x="70" y="100">−5</text><text x="70" y="156">0</text><text x="70" y="212">+5</text><text x="70" y="268">+10</text><text x="70" y="324">+15</text></g>
+<g text-anchor="middle"><text x="84" y="340">30 000</text><text x="252" y="340">10 000</text><text x="332" y="340">6000</text><text x="436" y="340">3000</text>
+<text x="262" y="364" font-size="14">surface temperature in K</text></g>
+<text x="18" y="180" font-size="14" text-anchor="middle" transform="rotate(-90 18 180)">absolute magnitude</text>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img">
+<title>Sankey diagram for a gas-fired power station. Input: 800 MJ from the gas. Outputs: useful electrical energy (value not shown), 400 MJ wasted heating the cooling water, and 80 MJ wasted in the hot exhaust gases.</title>
+<rect width="600" height="300" fill="#fff"/>
+<path d="M20 70 H220 V230 H20 Z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M220 70 H470 V56 L540 102 L470 148 V134 H220" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M220 134 H290 A100 100 0 0 1 390 234 V255 H400 L350 292 L300 255 H310 V234 A20 20 0 0 0 290 214 H220" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M220 214 H230 A26 26 0 0 1 256 240 V258 H264 L248 285 L232 258 H240 V240 A10 10 0 0 0 230 230 H220" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="120" y="140" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000">energy from gas</text>
+<text x="120" y="162" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000" font-weight="bold">800 MJ</text>
+<text x="350" y="97" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000">useful electrical output</text>
+<text x="350" y="118" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000" font-weight="bold">? MJ</text>
+<text x="408" y="250" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000" font-weight="bold">400 MJ</text>
+<text x="408" y="268" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">wasted heating</text>
+<text x="408" y="284" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">the cooling water</text>
+<text x="224" y="252" text-anchor="end" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000" font-weight="bold">80 MJ</text>
+<text x="224" y="270" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">wasted in hot</text>
+<text x="224" y="286" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">exhaust gases</text>
+</svg>

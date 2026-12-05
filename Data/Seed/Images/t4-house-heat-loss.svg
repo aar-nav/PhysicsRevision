@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" width="560" height="330" role="img">
+<title>Side view of a house with arrows showing the percentage of the energy transferred out of the house through each part: roof 25%, walls 35%, windows 10%, floor 15% and draughts 15%.</title>
+<rect width="560" height="330" fill="#fff"/>
+<defs><marker id="t4hl-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker></defs>
+<path d="M140 130 V280 H380 V130" stroke="#000" stroke-width="1.5" fill="none" />
+<path d="M130 130 L260 50 L390 130 Z" stroke="#000" stroke-width="1.5" fill="none" />
+<rect x="170" y="170" width="60" height="50" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M200 170 V220 M170 195 H230" stroke="#000" stroke-width="1" fill="none" />
+<rect x="300" y="220" width="40" height="60" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M60 280 H500" stroke="#000" stroke-width="1.5" fill="none" />
+<path d="M70 280l-8 10M82 280l-8 10M94 280l-8 10M106 280l-8 10M118 280l-8 10M130 280l-8 10M142 280l-8 10M154 280l-8 10M166 280l-8 10M178 280l-8 10M190 280l-8 10M202 280l-8 10M214 280l-8 10M226 280l-8 10M238 280l-8 10M250 280l-8 10M262 280l-8 10M274 280l-8 10M286 280l-8 10M298 280l-8 10M310 280l-8 10M322 280l-8 10M334 280l-8 10M346 280l-8 10M358 280l-8 10M370 280l-8 10M382 280l-8 10M394 280l-8 10M406 280l-8 10M418 280l-8 10M430 280l-8 10M442 280l-8 10M454 280l-8 10M466 280l-8 10M478 280l-8 10M490 280l-8 10" stroke="#000" stroke-width="1" fill="none" />
+<path d="M195 90 L160 55" stroke="#000" stroke-width="1.5" fill="none" marker-end="url(#t4hl-arr)"/>
+<text x="150" y="48" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">roof 25%</text>
+<path d="M380 165 L440 165" stroke="#000" stroke-width="1.5" fill="none" marker-end="url(#t4hl-arr)"/>
+<text x="448" y="170" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">walls 35%</text>
+<path d="M170 195 L110 195" stroke="#000" stroke-width="1.5" fill="none" marker-end="url(#t4hl-arr)"/>
+<text x="102" y="200" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">windows 10%</text>
+<path d="M260 280 L260 318" stroke="#000" stroke-width="1.5" fill="none" marker-end="url(#t4hl-arr)"/>
+<text x="270" y="316" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">floor 15%</text>
+<path d="M341 245 L440 245" stroke="#000" stroke-width="1.5" fill="none" marker-end="url(#t4hl-arr)"/>
+<text x="448" y="250" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">draughts 15%</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 260" width="460" height="260" role="img">
+<title>A rectangular metal block 5.0 cm long, 4.0 cm deep and 2.0 cm high.</title>
+<rect width="460" height="260" fill="#fff"/>
+<defs><marker id="t5bd-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#000"/></marker></defs>
+<path d="M80 120 H280 V200 H80 Z M80 120 L180 60 H380 L280 120 M380 60 V140 L280 200" fill="none" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M80 222 L280 222" stroke="#000" stroke-width="1" marker-start="url(#t5bd-arr)" marker-end="url(#t5bd-arr)"/>
+<text x="180" y="244" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000">5.0 cm</text>
+<path d="M58 120 L58 200" stroke="#000" stroke-width="1" marker-start="url(#t5bd-arr)" marker-end="url(#t5bd-arr)"/>
+<text x="50" y="165" text-anchor="end" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000">2.0 cm</text>
+<path d="M296 212 L394 153" stroke="#000" stroke-width="1" marker-start="url(#t5bd-arr)" marker-end="url(#t5bd-arr)"/>
+<text x="356" y="204" text-anchor="start" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000">4.0 cm</text>
+</svg>

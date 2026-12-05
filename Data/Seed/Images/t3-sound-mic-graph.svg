@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 305" width="370" height="305" role="img">
+<title>Graph on square grid paper of time delay in ms (0 to 10) against distance between microphones in m (0 to 3.0). Crosses are plotted at (0.5, 1.4), (1.0, 3.0), (1.5, 4.4), (2.0, 6.6), (2.5, 7.4) and (3.0, 8.8). A straight best-fit line passes through the origin and (3.0, 8.8); the cross at 2.0 m lies well above the line.</title>
+<path d="M79,20V245M88,20V245M97,20V245M106,20V245M124,20V245M133,20V245M142,20V245M151,20V245M169,20V245M178,20V245M187,20V245M196,20V245M214,20V245M223,20V245M232,20V245M241,20V245M259,20V245M268,20V245M277,20V245M286,20V245M304,20V245M313,20V245M322,20V245M331,20V245M70,29H340M70,38H340M70,47H340M70,56H340M70,74H340M70,83H340M70,92H340M70,101H340M70,119H340M70,128H340M70,137H340M70,146H340M70,164H340M70,173H340M70,182H340M70,191H340M70,209H340M70,218H340M70,227H340M70,236H340" stroke="#bfbfbf" stroke-width="0.5" fill="none"/>
+<path d="M70,20V245M115,20V245M160,20V245M205,20V245M250,20V245M295,20V245M340,20V245M70,20H340M70,65H340M70,110H340M70,155H340M70,200H340M70,245H340" stroke="#8c8c8c" stroke-width="1" fill="none"/>
+<line x1="70" y1="20" x2="70" y2="245" stroke="#000" stroke-width="1.5"/>
+<line x1="70" y1="245" x2="340" y2="245" stroke="#000" stroke-width="1.5"/>
+<path d="M111,209.5L119,217.5M111,217.5L119,209.5" stroke="#000" stroke-width="1.5"/>
+<path d="M156,173.5L164,181.5M156,181.5L164,173.5" stroke="#000" stroke-width="1.5"/>
+<path d="M201,142L209,150M201,150L209,142" stroke="#000" stroke-width="1.5"/>
+<path d="M246,92.5L254,100.5M246,100.5L254,92.5" stroke="#000" stroke-width="1.5"/>
+<path d="M291,74.5L299,82.5M291,82.5L299,74.5" stroke="#000" stroke-width="1.5"/>
+<path d="M336,43L344,51M336,51L344,43" stroke="#000" stroke-width="1.5"/>
+<line x1="70" y1="245" x2="340" y2="47" stroke="#000" stroke-width="1.5"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#000">
+<text x="70" y="263" text-anchor="middle" font-size="13">0</text>
+<text x="115" y="263" text-anchor="middle" font-size="13">0.5</text>
+<text x="160" y="263" text-anchor="middle" font-size="13">1.0</text>
+<text x="205" y="263" text-anchor="middle" font-size="13">1.5</text>
+<text x="250" y="263" text-anchor="middle" font-size="13">2.0</text>
+<text x="295" y="263" text-anchor="middle" font-size="13">2.5</text>
+<text x="340" y="263" text-anchor="middle" font-size="13">3.0</text>
+<text x="64" y="249" text-anchor="end" font-size="13">0</text>
+<text x="64" y="204" text-anchor="end" font-size="13">2</text>
+<text x="64" y="159" text-anchor="end" font-size="13">4</text>
+<text x="64" y="114" text-anchor="end" font-size="13">6</text>
+<text x="64" y="69" text-anchor="end" font-size="13">8</text>
+<text x="64" y="24" text-anchor="end" font-size="13">10</text>
+<text x="205" y="293" text-anchor="middle" font-size="14">distance between microphones in m</text>
+<text x="26" y="132.5" text-anchor="middle" font-size="14" transform="rotate(-90 26 132.5)">time delay in ms</text>
+</g>
+</svg>

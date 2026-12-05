@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" width="520" height="280" role="img">
+<title>Orbits around the Sun (not to scale). A planet moves in a near-circular orbit centred on the Sun. A comet moves in a very elongated elliptical orbit: it passes very close to the Sun at one end and travels far beyond the planet's orbit at the other end.</title>
+<g fill="none" stroke="#000" stroke-width="1.5">
+<circle cx="180" cy="140" r="60"/>
+<ellipse cx="307.5" cy="140" rx="150" ry="79" stroke-dasharray="6 4"/>
+</g>
+<circle cx="180" cy="140" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="120" cy="140" r="6" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="457.5" cy="140" r="5" fill="#000"/>
+<g stroke="#000" stroke-width="1"><path d="M180,152 V160"/><path d="M114,140 H96"/><path d="M462,138 L478,128"/><path d="M150,198 L150,214"/><path d="M307,61 L307,44"/></g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">
+<text x="180" y="174" text-anchor="middle">Sun</text>
+<text x="92" y="144" text-anchor="end">planet</text>
+<text x="481" y="128">comet</text>
+<text x="150" y="228" text-anchor="middle">orbit of planet</text>
+<text x="307" y="38" text-anchor="middle">orbit of comet</text>
+<text x="510" y="268" text-anchor="end" font-size="12">not to scale</text>
+</g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 310" width="520" height="310" role="img">
+<title>Cross-section of a dam. The water behind the dam is 40 m deep. The dam wall is much thicker at the bottom than at the top.</title>
+<rect width="520" height="310" fill="#fff"/>
+<defs><marker id="t5dam-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#000"/></marker></defs>
+<path d="M20 60 H296.4 L260 260 H20 Z" fill="#d9d9d9"/>
+<path d="M20 60 H296.4" stroke="#000" stroke-width="1.5"/>
+<path d="M300 40 H340 L420 260 H260 Z" fill="#fff" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M10 260 H500" stroke="#000" stroke-width="1.5"/>
+<path d="M10 260L10 260M10 272L22 260M19 275L34 260M31 275L46 260M43 275L58 260M55 275L70 260M67 275L82 260M79 275L94 260M91 275L106 260M103 275L118 260M115 275L130 260M127 275L142 260M139 275L154 260M151 275L166 260M163 275L178 260M175 275L190 260M187 275L202 260M199 275L214 260M211 275L226 260M223 275L238 260M235 275L250 260M247 275L262 260M259 275L274 260M271 275L286 260M283 275L298 260M295 275L310 260M307 275L322 260M319 275L334 260M331 275L346 260M343 275L358 260M355 275L370 260M367 275L382 260M379 275L394 260M391 275L406 260M403 275L418 260M415 275L430 260M427 275L442 260M439 275L454 260M451 275L466 260M463 275L478 260M475 275L490 260M487 275L500 262M499 275L500 274" stroke="#000" stroke-width="1"/>
+<path d="M60 62 L60 258" stroke="#000" stroke-width="1" marker-start="url(#t5dam-arr)" marker-end="url(#t5dam-arr)"/>
+<text x="68" y="165" text-anchor="start" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000">40 m</text>
+<path d="M150 60 L160 40" stroke="#000" stroke-width="1"/>
+<text x="164" y="38" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">surface of water</text>
+<text x="150" y="160" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">water</text>
+<path d="M390 180 L420 160" stroke="#000" stroke-width="1"/>
+<text x="424" y="158" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">dam wall</text>
+<path d="M460 268 L470 285" stroke="#000" stroke-width="1"/>
+<text x="474" y="296" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">ground</text>
+</svg>

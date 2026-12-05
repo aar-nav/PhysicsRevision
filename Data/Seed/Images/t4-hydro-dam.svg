@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 310" width="560" height="310" role="img">
+<title>Hydroelectric power station. Water in a reservoir behind a dam flows down a pipe through the dam to a turbine, which turns a generator. The water then flows out into a river. The surface of the reservoir is 80 m above the turbine.</title>
+<rect width="560" height="310" fill="#fff"/>
+<defs><marker id="t4hd-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker></defs>
+<path d="M20 70 L200 70 L200 230 L60 200 Z" fill="#d9d9d9"/>
+<path d="M0 70 H20 L60 200 L200 230" stroke="#000" stroke-width="1.5" fill="none" />
+<path d="M280 250 H560" stroke="#000" stroke-width="1.5" fill="none" />
+<path d="M360 240 H560 V250 H360 Z" fill="#d9d9d9"/>
+<path d="M212 233l-8 10M224 236l-8 10M236 239l-8 10M248 242l-8 10M260 245l-8 10M272 248l-8 10M284 250l-8 10M296 250l-8 10M308 250l-8 10M320 250l-8 10M332 250l-8 10M344 250l-8 10M356 250l-8 10M368 250l-8 10M380 250l-8 10M392 250l-8 10M404 250l-8 10M416 250l-8 10M428 250l-8 10M440 250l-8 10M452 250l-8 10M464 250l-8 10M476 250l-8 10M488 250l-8 10M500 250l-8 10M512 250l-8 10M524 250l-8 10M536 250l-8 10M548 250l-8 10" stroke="#000" stroke-width="1" fill="none" />
+<path d="M6 70l-8 10M18 70l-8 10" stroke="#000" stroke-width="1" fill="none" />
+<path d="M26 90l-8 6M35 119l-8 6M44 148l-8 6M53 177l-8 6" stroke="#000" stroke-width="1" fill="none" />
+<path d="M70 202l-6 10M82 205l-6 10M94 207l-6 10M106 210l-6 10M118 212l-6 10M130 215l-6 10M142 218l-6 10M154 220l-6 10M166 223l-6 10M178 225l-6 10M190 228l-6 10" stroke="#000" stroke-width="1" fill="none" />
+<path d="M200 60 V230 L280 250 L225 60 Z" stroke="#000" stroke-width="1.5" fill="#fff" />
+<path d="M200 200 L300 232 L330 236" stroke="#000" stroke-width="12" fill="none" />
+<path d="M200 200 L300 232 L330 236" stroke="#fff" stroke-width="9" fill="none" />
+<circle cx="345" cy="236" r="14" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M335 226 L355 246 M355 226 L335 246" stroke="#000" stroke-width="1" fill="none" />
+<path d="M345 222 V190" stroke="#000" stroke-width="1.5" fill="none" />
+<rect x="325" y="150" width="40" height="40" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="345" y="175" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">G</text>
+<path d="M359 240 H380" stroke="#000" stroke-width="3" fill="none" />
+<path d="M200 70 H440" stroke="#000" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<path d="M360 236 H440" stroke="#000" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<path d="M430 72 L430 234" stroke="#000" stroke-width="1" fill="none" marker-end="url(#t4hd-arr)" marker-start="url(#t4hd-arr)"/>
+<text x="438" y="158" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">80 m</text>
+<text x="30" y="40" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">reservoir</text>
+<path d="M70 44 L100 100" stroke="#000" stroke-width="1" fill="none" />
+<text x="240" y="35" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">dam</text>
+<path d="M248 39 L225 110" stroke="#000" stroke-width="1" fill="none" />
+<text x="190" y="300" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">pipe</text>
+<path d="M205 288 L262 225" stroke="#000" stroke-width="1" fill="none" />
+<text x="300" y="300" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">turbine</text>
+<path d="M325 288 L340 250" stroke="#000" stroke-width="1" fill="none" />
+<text x="390" y="135" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">generator</text>
+<path d="M395 139 L365 160" stroke="#000" stroke-width="1" fill="none" />
+<text x="490" y="225" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">river</text>
+<path d="M505 229 L505 244" stroke="#000" stroke-width="1" fill="none" />
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260" role="img">
+<title>Smoke detector: a small americium-241 alpha source sits inside a chamber between two metal plates. The plates are connected in a circuit with a battery and an alarm. Alpha particles ionise the air between the plates. Smoke can enter the chamber through vents.</title>
+<rect width="600" height="260" fill="#fff"/>
+<rect x="90" y="50" width="220" height="160" fill="#fff" stroke="#000" stroke-width="1.5" stroke-dasharray="8 4"/>
+<path d="M240 50L270 22" stroke="#000" stroke-width="1" fill="none"/>
+<text x="274" y="22" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">chamber with vents to let smoke in</text>
+<rect x="110" y="80" width="160" height="10" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<rect x="110" y="170" width="160" height="10" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<path d="M270 85L340 70" stroke="#000" stroke-width="1" fill="none"/>
+<text x="344" y="74" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">metal plate</text>
+<rect x="176" y="156" width="28" height="14" fill="#000"/>
+<path d="M204 163L340 154" stroke="#000" stroke-width="1" fill="none"/>
+<text x="344" y="158" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">americium-241 source</text>
+<path d="M190 156L160 100" stroke="#000" stroke-width="1" fill="none" stroke-dasharray="3 3"/>
+<path d="M190 156L190 100" stroke="#000" stroke-width="1" fill="none" stroke-dasharray="3 3"/>
+<path d="M190 156L220 100" stroke="#000" stroke-width="1" fill="none" stroke-dasharray="3 3"/>
+<path d="M215 120L340 120" stroke="#000" stroke-width="1" fill="none"/>
+<text x="344" y="116" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">alpha particles ionise</text>
+<text x="344" y="132" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">the air between the plates</text>
+<path d="M110 85H30V140" stroke="#000" stroke-width="1.5" fill="none"/>
+<path d="M30 152V240H380" stroke="#000" stroke-width="1.5" fill="none"/>
+<path d="M420 240H540V175H270" stroke="#000" stroke-width="1.5" fill="none"/>
+<path d="M18 140H42" stroke="#000" stroke-width="1.5" fill="none"/>
+<path d="M24 152H36" stroke="#000" stroke-width="2.5" fill="none"/>
+<text x="46" y="150" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000">battery</text>
+<rect x="380" y="225" width="40" height="30" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="400" y="216" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">alarm</text>
+</svg>

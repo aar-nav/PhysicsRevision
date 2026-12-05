@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 275" width="560" height="275" role="img">
+<title>Roller coaster track. A chain lift pulls the car up a straight slope from the station to the top of the first hill, 45 m above the ground. The track then drops down to ground level and rises again to a smaller hill.</title>
+<rect width="560" height="275" fill="#fff"/>
+<path d="M20 232 H545" stroke="#000" stroke-width="1.5"/>
+<path d="M30 232l-8 10M42 232l-8 10M54 232l-8 10M66 232l-8 10M78 232l-8 10M90 232l-8 10M102 232l-8 10M114 232l-8 10M126 232l-8 10M138 232l-8 10M150 232l-8 10M162 232l-8 10M174 232l-8 10M186 232l-8 10M198 232l-8 10M210 232l-8 10M222 232l-8 10M234 232l-8 10M246 232l-8 10M258 232l-8 10M270 232l-8 10M282 232l-8 10M294 232l-8 10M306 232l-8 10M318 232l-8 10M330 232l-8 10M342 232l-8 10M354 232l-8 10M366 232l-8 10M378 232l-8 10M390 232l-8 10M402 232l-8 10M414 232l-8 10M426 232l-8 10M438 232l-8 10M450 232l-8 10M462 232l-8 10M474 232l-8 10M486 232l-8 10M498 232l-8 10M510 232l-8 10M522 232l-8 10M534 232l-8 10" stroke="#000" stroke-width="1"/>
+<path d="M100 232 L240 50 Q265 20 300 90 Q345 232 410 232 Q480 232 530 150" fill="none" stroke="#000" stroke-width="2"/>
+<rect x="240" y="20" width="34" height="14" rx="3" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="248" cy="37" r="3" fill="#fff" stroke="#000" stroke-width="1.5"/><circle cx="266" cy="37" r="3" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M50 48 H236" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M50 50 V230 M45 59 L50 49 L55 59 M45 221 L50 231 L55 221" fill="none" stroke="#000" stroke-width="1"/>
+<text x="58" y="145" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000">45 m</text>
+<path d="M175 145 L215 145" stroke="#000" stroke-width="1"/>
+<text x="220" y="149" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">chain lift</text>
+<path d="M274 26 L300 14" stroke="#000" stroke-width="1"/>
+<text x="304" y="16" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">car</text>
+<path d="M410 232 L430 255" stroke="#000" stroke-width="1"/>
+<text x="434" y="262" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">bottom of the drop</text>
+<path d="M100 232 L80 255" stroke="#000" stroke-width="1"/>
+<text x="76" y="262" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">station</text>
+</svg>

@@ -1,10 +1,86 @@
-﻿@page
+@page
 @model IndexModel
 @{
     ViewData["Title"] = "Dashboard";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<section class="hero">
+    <h1>Dashboard</h1>
+    <p>Edexcel International GCSE Physics revision: learn the equations and definitions, then practise exam-style questions with full mark schemes.</p>
+</section>
+
+<div class="grid grid-2">
+    <a class="card quick" asp-page="/Recall/Index">
+        <span class="icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h7M7.5 3.5v7M14 6h6M14 15l6 6M20 15l-6 6M4 18h7"/></svg>
+        </span>
+        <h2>Equations &amp; definitions</h2>
+        <p>Flashcards and quick-fire quizzes on every equation and key definition in the specification, by topic.</p>
+        <div class="stats"><span><strong>@Model.EquationCount</strong> equations</span><span><strong>@Model.DefinitionCount</strong> definitions</span></div>
+        <span class="go">Start practising →</span>
+    </a>
+    <a class="card quick" asp-page="/Questions/Index">
+        <span class="icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6M8 4H6a1 1 0 0 0-1 1v15a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1h-2"/><path d="m9 13 2 2 4-4"/></svg>
+        </span>
+        <h2>Exam-style questions</h2>
+        <p>Paper 1 and Paper 2 style questions grouped by topic, each with a plain-English mark scheme you can tick off.</p>
+        <div class="stats">
+            <span><strong>@Model.QuestionCount</strong> questions</span><span><strong>@Model.MarkCount</strong> marks</span>
+            <span id="progress-summary" hidden><strong data-attempted>0</strong> attempted · <strong data-pct>0%</strong> scored</span>
+        </div>
+        <span class="go">Practise questions →</span>
+    </a>
 </div>
+
+<div class="section-title">
+    <h2>Practise by difficulty</h2>
+    <span class="muted small">Exam questions from every topic</span>
+</div>
+<div class="grid grid-4">
+    @foreach (var d in Levels.All)
+    {
+        <a class="card level-card" asp-page="/Questions/Index" asp-route-level="@((int)d)">
+            @Levels.Badge(d)
+            <strong>@Model.LevelCounts.GetValueOrDefault(d) questions</strong>
+            <span class="muted small">@Levels.Grades(d)</span>
+        </a>
+    }
+</div>
+
+<div class="section-title">
+    <h2>Topics</h2>
+    <span class="muted small">From the 4PH1 specification</span>
+</div>
+<div class="grid grid-3">
+    @foreach (var t in Model.Topics)
+    {
+        <div class="card topic-card">
+            <h3><span class="topic-num">@t.Number</span>@t.Name</h3>
+            <p>@t.Summary</p>
+            <div class="btn-row">
+                <a class="btn btn-sm" asp-page="/Recall/Practice" asp-route-topic="@t.Slug">Recall</a>
+                <a class="btn btn-sm" asp-page="/Questions/Topic" asp-route-slug="@t.Slug">@t.Questions questions</a>
+            </div>
+        </div>
+    }
+</div>
+
+@section Scripts {
+<script>
+    // Show overall progress saved in this browser by the question pages.
+    (() => {
+        let n = 0, got = 0, of = 0;
+        for (let i = 0; i < localStorage.length; i++) {
+            const k = localStorage.key(i);
+            if (!k.startsWith("gpp-q-")) continue;
+            try { const s = JSON.parse(localStorage.getItem(k)); if (s.marked) { n++; got += s.score || 0; of += s.total || 0; } } catch { }
+        }
+        if (!n) return;
+        const el = document.getElementById("progress-summary");
+        el.querySelector("[data-attempted]").textContent = n;
+        el.querySelector("[data-pct]").textContent = Math.round(100 * got / Math.max(of, 1)) + "%";
+        el.hidden = false;
+    })();
+</script>
+}

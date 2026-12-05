@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340" role="img">
+<title>Ray diagram: a ray of light from a ray box strikes the top surface of a rectangular glass block at angle of incidence i to the dashed normal. Inside the block the ray bends towards the normal (angle of refraction r), then leaves the bottom surface parallel to the incident ray.</title>
+<defs><marker id="arr-t3-glass-block" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#000"/></marker></defs>
+<rect x="150" y="110" width="300" height="140" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<line x1="240" y1="35" x2="240" y2="300" stroke="#000" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="169.3" y1="25.7" x2="240" y2="110" stroke="#000" stroke-width="1.5"/><line x1="169.3" y1="25.7" x2="204.7" y2="67.8" stroke="none" marker-end="url(#arr-t3-glass-block)"/>
+<line x1="240" y1="110" x2="305.3" y2="250" stroke="#000" stroke-width="1.5"/><line x1="240" y1="110" x2="272.6" y2="180.0" stroke="none" marker-end="url(#arr-t3-glass-block)"/>
+<line x1="305.3" y1="250" x2="356.7" y2="311.3" stroke="#000" stroke-width="1.5"/><line x1="305.3" y1="250" x2="331.0" y2="280.6" stroke="none" marker-end="url(#arr-t3-glass-block)"/>
+<g fill="none" stroke="#000" stroke-width="1"><path d="M240,75 A35,35 0 0 0 217.5,83.2"/><path d="M240,145 A35,35 0 0 0 254.8,141.7"/>
+<line x1="110" y1="45" x2="180" y2="38"/><line x1="290" y1="50" x2="243" y2="58"/><line x1="470" y1="200" x2="420" y2="200"/><line x1="470" y1="85" x2="430" y2="95"/><line x1="400" y1="300" x2="345" y2="298"/></g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">
+<text x="224" y="62" font-style="italic">i</text><text x="246" y="170" font-style="italic">r</text>
+<text x="20" y="42">ray from</text><text x="20" y="58">ray box</text><text x="294" y="54">normal</text><text x="474" y="204">glass</text><text x="474" y="220">block</text><text x="474" y="89">air</text><text x="404" y="304">emergent ray</text>
+</g>
+</svg>

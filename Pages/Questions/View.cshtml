@@ -1,0 +1,130 @@
+@page "/Questions/{id:int}"
+@model PhysicsRevision.Pages.Questions.ViewModel
+@{
+    var q = Model.Question;
+    ViewData["Title"] = q.Title;
+    var firstImage = true;
+}
+
+@functions {
+    // Renders a diagram figure. The first image on the page loads eagerly (it is likely above the fold), the rest lazily.
+    IHtmlContent Figure(int? imageId, ref bool first)
+    {
+        if (imageId is null || !Model.Images.TryGetValue(imageId.Value, out var img)) return HtmlString.Empty;
+        var loading = first ? "eager" : "lazy";
+        first = false;
+        return new HtmlString($"<figure class=\"figure\"><img src=\"{Rich.ImageUrl(img.Key)}\" alt=\"{System.Net.WebUtility.HtmlEncode(img.Alt)}\" loading=\"{loading}\" decoding=\"async\"></figure>");
+    }
+}
+
+<article class="question" id="question" data-qid="@q.Id" data-total="@q.TotalMarks">
+    <div class="crumbs">
+        <a asp-page="/Questions/Index">Exam questions</a> /
+        <a asp-page="/Questions/Topic" asp-route-slug="@q.Topic.Slug" asp-route-level="@Model.Level" asp-route-paper="@Model.Paper">@q.Topic.Number. @q.Topic.Name</a> /
+        Question @Model.Number of @Model.Count@(Model.Level is int lv ? $" ({Levels.Name((Difficulty)lv).ToLowerInvariant()})" : "")
+    </div>
+
+    <div class="q-head">
+        <div>
+            <h1>@q.Title</h1>
+            <div class="btn-row" style="margin-top:8px">
+                @Levels.Badge(q.Difficulty)
+                <span class="tag @(q.Paper == 2 ? "tag-p" : null)">Paper @q.Paper style</span>
+                <span class="tag">Topic @q.Topic.Number</span>
+            </div>
+        </div>
+        <div class="q-total">(Total @q.TotalMarks marks)</div>
+    </div>
+
+    <div class="prose" style="margin-top:16px">@Rich.Block(q.Intro)</div>
+    @Figure(q.ImageId, ref firstImage)
+
+    @foreach (var p in q.Parts)
+    {
+        <section class="card part" data-part="@p.Id" data-marks="@p.Marks" data-kind="@p.Kind" data-correct="@p.CorrectOption">
+            <div class="part-head">
+                <span class="part-label">@p.Label</span>
+                <div class="part-prompt prose">@Rich.Block(p.Prompt)</div>
+                <span class="part-marks">(@p.Marks)</span>
+            </div>
+            @Figure(p.ImageId, ref firstImage)
+
+            @switch (p.Kind)
+            {
+                case PartKind.MultipleChoice:
+                    <div class="mcq" role="radiogroup" aria-label="Options for @p.Label">
+                        @for (var i = 0; i < p.Options.Count; i++)
+                        {
+                            var letter = ((char)('A' + i)).ToString();
+                            <label data-letter="@letter"><input type="radio" name="mcq-@p.Id" value="@letter" /><span class="letter">@letter</span><span>@Rich.Inline(p.Options[i])</span></label>
+                        }
+                    </div>
+                    break;
+                case PartKind.Calculation:
+                    <textarea class="answer-box" data-answer placeholder="Show your working…" aria-label="Working for @p.Label"></textarea>
+                    <div class="calc-line">
+                        <label for="ans-@p.Id">answer =</label>
+                        <input id="ans-@p.Id" data-final type="text" inputmode="decimal" autocomplete="off" />
+                        <span>@(p.AnswerUnit ?? "unit: ……")</span>
+                    </div>
+                    break;
+                default:
+                    <textarea class="answer-box" data-answer rows="@Math.Clamp(p.Marks + 1, 2, 8)" placeholder="Write your answer…" aria-label="Answer for @p.Label"></textarea>
+                    break;
+            }
+
+            <div class="part-actions">
+                <span class="part-score" data-part-score></span>
+                <button class="btn btn-sm" type="button" data-toggle-scheme aria-expanded="false">@(p.Kind == PartKind.MultipleChoice ? "Check answer" : "Mark scheme")</button>
+            </div>
+
+            <div class="scheme" hidden>
+                <h4>Mark scheme</h4>
+                @if (!string.IsNullOrEmpty(p.SchemeLead))
+                {
+                    <div class="lead">@p.SchemeLead <span class="muted small">(max @p.Marks)</span></div>
+                }
+                <div class="mps">
+                    @foreach (var m in p.MarkPoints)
+                    {
+                        <label class="mp">
+                            <input type="checkbox" data-mp="@m.Id" data-mp-marks="@m.Marks" aria-label="I got this mark" />
+                            <span>@Rich.Inline(m.Text)</span>
+                            <span class="mp-marks">(@m.Marks)</span>
+                            @if (!string.IsNullOrEmpty(m.Notes))
+                            {
+                                <span class="notes">@Rich.Inline(m.Notes)</span>
+                            }
+                        </label>
+                    }
+                </div>
+                @if (!string.IsNullOrEmpty(p.Guidance))
+                {
+                    <div class="tip">@Rich.Inline(p.Guidance)</div>
+                }
+                @if (p.Kind != PartKind.MultipleChoice)
+                {
+                    <p class="legend" style="margin:10px 0 0">Tick each mark you earned. <mark class="kw">Highlighted</mark> words are required for the mark.</p>
+                }
+            </div>
+        </section>
+    }
+
+    <div class="card scorebar">
+        <div><span class="muted small">Your score</span><br /><span class="score-num" data-score>0</span> <span class="muted">/ @q.TotalMarks</span></div>
+        <div class="btn-row">
+            <button class="btn btn-sm" type="button" data-show-all>Show all mark schemes</button>
+            <button class="btn btn-sm" type="button" data-reset>Reset</button>
+        </div>
+    </div>
+
+    <nav class="q-footer" aria-label="Question navigation">
+        @if (Model.PrevId is int prev) { <a class="btn" asp-page="/Questions/View" asp-route-id="@prev" asp-route-level="@Model.Level" asp-route-paper="@Model.Paper">← Previous</a> } else { <span></span> }
+        <a class="btn" asp-page="/Questions/Topic" asp-route-slug="@q.Topic.Slug" asp-route-level="@Model.Level" asp-route-paper="@Model.Paper">All @q.Topic.Name questions</a>
+        @if (Model.NextId is int next) { <a class="btn btn-primary" asp-page="/Questions/View" asp-route-id="@next" asp-route-level="@Model.Level" asp-route-paper="@Model.Paper">Next question →</a> } else { <span></span> }
+    </nav>
+</article>
+
+@section Scripts {
+    <script src="~/js/question.js" asp-append-version="true" defer></script>
+}

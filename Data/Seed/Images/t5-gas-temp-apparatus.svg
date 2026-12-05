@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320" width="520" height="320" role="img">
+<title>A flask of air is held under water in a beaker on a heater. A short tube connects the flask to a pressure gauge. A thermometer measures the temperature of the water.</title>
+<rect width="520" height="320" fill="#fff"/>
+<rect x="100" y="100" width="240" height="180" fill="#d9d9d9"/>
+<path d="M100 80 V280 H340 V80" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M210 145 V62 H230 V145 A55 55 0 1 1 210 145 Z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="220" y="205" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">air</text>
+<path d="M216 62 V40 H396 M224 62 V48 H396" fill="none" stroke="#000" stroke-width="1.5"/>
+<circle cx="420" cy="45" r="25" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M402 52 l5 -2 M420 26 v5 M438 52 l-5 -2 M420 45 L432 32" stroke="#000" stroke-width="1"/>
+<circle cx="420" cy="45" r="2" fill="#000"/>
+<path d="M300 70 V250" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+<path d="M300 70 V250" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<circle cx="300" cy="256" r="7" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="90" y="282" width="260" height="14" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M420 70 L420 88" stroke="#000" stroke-width="1"/>
+<text x="420" y="104" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">pressure gauge</text>
+<path d="M304 130 L370 134" stroke="#000" stroke-width="1"/>
+<text x="374" y="138" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">thermometer</text>
+<path d="M330 230 L370 230" stroke="#000" stroke-width="1"/>
+<text x="374" y="234" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">water</text>
+<path d="M350 289 L370 300" stroke="#000" stroke-width="1"/>
+<text x="374" y="304" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">heater</text>
+<path d="M166 190 L90 170" stroke="#000" stroke-width="1"/>
+<text x="86" y="174" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">flask</text>
+<path d="M212 50 L90 60" stroke="#000" stroke-width="1"/>
+<text x="86" y="64" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">short tube</text>
+</svg>

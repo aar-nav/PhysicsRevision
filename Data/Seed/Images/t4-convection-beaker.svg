@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 330" width="460" height="330" role="img">
+<title>A beaker of water on a gauze and tripod. A small crystal of potassium permanganate sits on the bottom of the beaker at the left-hand side. A Bunsen burner flame heats the beaker directly under the crystal.</title>
+<rect width="460" height="330" fill="#fff"/>
+<path d="M141 80 H299 V229 H141 Z" fill="#d9d9d9"/>
+<path d="M132 55 L140 60 V230 H300 V60 L308 55" stroke="#000" stroke-width="1.5" fill="none" />
+<path d="M141 80 H299" stroke="#000" stroke-width="1" fill="none" />
+<path d="M160 228 L166 220 L172 224 L170 229 Z" fill="#000"/>
+<rect x="115" y="231" width="210" height="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M135 235 L110 320 M305 235 L330 320 M220 235 V320" stroke="#000" stroke-width="1.5" fill="none" />
+<rect x="162" y="275" width="16" height="45" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="145" y="318" width="50" height="6" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M170 275 C160 265 162 252 170 240 C178 252 180 265 170 275 Z" stroke="#000" stroke-width="1.2" fill="none" />
+<text x="340" y="72" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">beaker</text>
+<path d="M338 68 L302 90" stroke="#000" stroke-width="1" fill="none" />
+<text x="340" y="125" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">water</text>
+<path d="M338 121 L290 140" stroke="#000" stroke-width="1" fill="none" />
+<text x="10" y="172" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">potassium</text>
+<text x="10" y="188" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">permanganate crystal</text>
+<path d="M138 192 L162 222" stroke="#000" stroke-width="1" fill="none" />
+<text x="345" y="238" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">gauze</text>
+<path d="M343 234 L325 234" stroke="#000" stroke-width="1" fill="none" />
+<text x="345" y="290" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">tripod</text>
+<path d="M343 286 L322 292" stroke="#000" stroke-width="1" fill="none" />
+<text x="10" y="300" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">Bunsen burner</text>
+<path d="M100 296 L160 296" stroke="#000" stroke-width="1" fill="none" />
+</svg>

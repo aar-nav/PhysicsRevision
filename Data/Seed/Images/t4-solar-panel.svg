@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" role="img">
+<title>Solar water heating system. A panel with black pipes behind a glass cover absorbs radiation from the Sun. A pump circulates water from the bottom of a hot water tank through the pipes in the panel and back into the top of the tank. Cold water enters the tank at the bottom and hot water leaves at the top.</title>
+<rect width="560" height="300" fill="#fff"/>
+<defs><marker id="t4sp-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker></defs>
+<rect x="40" y="60" width="160" height="160" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="46" y="66" width="148" height="148" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M60 210 V80 H85 V200 H110 V80 H135 V200 H160 V80 H180 V70" stroke="#000" stroke-width="3" fill="none" />
+<path d="M180 70 H380 M200 210 H276 M304 210 H380 M60 210 V228 H200 V210" stroke="#000" stroke-width="2" fill="none" />
+<circle cx="290" cy="210" r="14" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M282 203 L300 210 L282 217" stroke="#000" stroke-width="1" fill="none" />
+<rect x="380" y="50" width="80" height="210" rx="20" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M460 80 H530 M460 240 H530" stroke="#000" stroke-width="2" fill="none" />
+<path d="M495 80 L535 80" stroke="#000" stroke-width="1" fill="none" marker-end="url(#t4sp-arr)"/>
+<path d="M530 240 L470 240" stroke="#000" stroke-width="1" fill="none" marker-end="url(#t4sp-arr)"/>
+<path d="M20 20 L60 50" stroke="#000" stroke-width="1" fill="none" marker-end="url(#t4sp-arr)"/>
+<path d="M70 10 L100 45" stroke="#000" stroke-width="1" fill="none" marker-end="url(#t4sp-arr)"/>
+<text x="110" y="22" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">radiation from the Sun</text>
+<text x="470" y="70" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">hot water out</text>
+<text x="470" y="230" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">cold water in</text>
+<text x="30" y="260" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">glass cover</text>
+<path d="M80 248 L120 214" stroke="#000" stroke-width="1" fill="none" />
+<text x="150" y="260" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">black pipes</text>
+<path d="M170 248 L156 205" stroke="#000" stroke-width="1" fill="none" />
+<text x="290" y="180" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">pump</text>
+<path d="M290 184 L290 196" stroke="#000" stroke-width="1" fill="none" />
+<text x="380" y="290" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">hot water tank</text>
+<path d="M420 278 L420 262" stroke="#000" stroke-width="1" fill="none" />
+</svg>

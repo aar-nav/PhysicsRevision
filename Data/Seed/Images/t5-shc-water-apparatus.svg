@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" role="img">
+<title>A beaker of water surrounded by insulation. An immersion heater and a thermometer are placed in the water. The heater is connected through a joulemeter to a power supply.</title>
+<rect width="560" height="320" fill="#fff"/>
+<rect x="60" y="130" width="160" height="150" fill="#d9d9d9"/>
+<path d="M40 90L40 90M40 100L50 90M40 110L60 90M40 120L60 100M40 130L60 110M40 140L60 120M40 150L60 130M40 160L60 140M40 170L60 150M40 180L60 160M40 190L60 170M40 200L60 180M40 210L60 190M40 220L60 200M40 230L60 210M40 240L60 220M40 250L60 230M40 260L60 240M40 270L60 250M40 280L60 260M40 290L60 270M40 300L60 280M50 300L60 290" stroke="#000" stroke-width="1"/>
+<path d="M220 90L220 90M220 100L230 90M220 110L240 90M220 120L240 100M220 130L240 110M220 140L240 120M220 150L240 130M220 160L240 140M220 170L240 150M220 180L240 160M220 190L240 170M220 200L240 180M220 210L240 190M220 220L240 200M220 230L240 210M220 240L240 220M220 250L240 230M220 260L240 240M220 270L240 250M220 280L240 260M220 290L240 270M220 300L240 280M230 300L240 290" stroke="#000" stroke-width="1"/>
+<path d="M60 280L60 280M60 290L70 280M60 300L80 280M70 300L90 280M80 300L100 280M90 300L110 280M100 300L120 280M110 300L130 280M120 300L140 280M130 300L150 280M140 300L160 280M150 300L170 280M160 300L180 280M170 300L190 280M180 300L200 280M190 300L210 280M200 300L220 280M210 300L220 290" stroke="#000" stroke-width="1"/>
+<path d="M40 90 V300 H240 V90" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M60 90 V280 H220 V90" fill="none" stroke="#000" stroke-width="1.5"/>
+<rect x="150" y="60" width="15" height="200" rx="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M80 40 V256" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+<path d="M80 40 V256" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<circle cx="80" cy="262" r="7" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M155 60 V30 H300 M161 60 V48 H300 M400 30 H440 M400 48 H440" fill="none" stroke="#000" stroke-width="1.5"/>
+<rect x="300" y="15" width="100" height="45" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="350" y="42" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">joulemeter</text>
+<rect x="440" y="15" width="110" height="45" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="495" y="42" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">power supply</text>
+<path d="M76 50 L60 30" stroke="#000" stroke-width="1"/>
+<text x="8" y="25" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">thermometer</text>
+<path d="M165 100 L262 110" stroke="#000" stroke-width="1"/>
+<text x="266" y="114" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">immersion heater</text>
+<path d="M205 200 L262 200" stroke="#000" stroke-width="1"/>
+<text x="266" y="204" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">water</text>
+<path d="M232 255 L262 262" stroke="#000" stroke-width="1"/>
+<text x="266" y="266" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">insulation</text>
+</svg>

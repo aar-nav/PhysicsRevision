@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" width="400" height="470" role="img">
+<title>Graph of extension in cm against force in N for a spring. Measured points lie on a straight line through the origin up to 4.0 N and 8.0 cm, then the line curves upwards through 11.0 cm at 5.0 N and 15.5 cm at 6.0 N.</title>
+<rect width="400" height="470" fill="#fff"/>
+<path d="M80 20V420M90 20V420M100 20V420M110 20V420M130 20V420M140 20V420M150 20V420M160 20V420M180 20V420M190 20V420M200 20V420M210 20V420M230 20V420M240 20V420M250 20V420M260 20V420M280 20V420M290 20V420M300 20V420M310 20V420M330 20V420M340 20V420M350 20V420M360 20V420M70 410H370M70 400H370M70 390H370M70 380H370M70 360H370M70 350H370M70 340H370M70 330H370M70 310H370M70 300H370M70 290H370M70 280H370M70 260H370M70 250H370M70 240H370M70 230H370M70 210H370M70 200H370M70 190H370M70 180H370M70 160H370M70 150H370M70 140H370M70 130H370M70 110H370M70 100H370M70 90H370M70 80H370M70 60H370M70 50H370M70 40H370M70 30H370" stroke="#bfbfbf" stroke-width="0.6" fill="none"/>
+<path d="M70 20V420M120 20V420M170 20V420M220 20V420M270 20V420M320 20V420M370 20V420M70 420H370M70 370H370M70 320H370M70 270H370M70 220H370M70 170H370M70 120H370M70 70H370M70 20H370" stroke="#8c8c8c" stroke-width="1" fill="none"/>
+<path d="M70 12V420H380" stroke="#000" stroke-width="1.5" fill="none"/>
+<path d="M70 420L270 220C295 195 305 165 320 145S355 70 370 32.5" stroke="#000" stroke-width="1.5" fill="none"/>
+<path d="M66 416l8 8M66 424l8 -8M116 366l8 8M116 374l8 -8M166 316l8 8M166 324l8 -8M216 266l8 8M216 274l8 -8M266 216l8 8M266 224l8 -8M316 141l8 8M316 149l8 -8M366 28.5l8 8M366 36.5l8 -8" stroke="#000" stroke-width="1.5" fill="none"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle"><text x="70" y="438">0.0</text><text x="120" y="438">1.0</text><text x="170" y="438">2.0</text><text x="220" y="438">3.0</text><text x="270" y="438">4.0</text><text x="320" y="438">5.0</text><text x="370" y="438">6.0</text></g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="end"><text x="62" y="425">0</text><text x="62" y="375">2</text><text x="62" y="325">4</text><text x="62" y="275">6</text><text x="62" y="225">8</text><text x="62" y="175">10</text><text x="62" y="125">12</text><text x="62" y="75">14</text><text x="62" y="25">16</text></g>
+<text x="220" y="460" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000" text-anchor="middle">force in N</text>
+<text transform="translate(24 220) rotate(-90)" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000" text-anchor="middle">extension in cm</text>
+</svg>

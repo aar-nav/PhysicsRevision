@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 380" width="500" height="380" role="img">
+<title>Graph on graph paper of pressure in kPa (0 to 140) against temperature in °C (−300 to 100). Crosses at 0, 20, 40, 60, 80 and 100 °C; the cross at 60 °C lies below the line. A solid best-fit straight line from 0 °C (91 kPa) to 100 °C (124 kPa) is extended as a dashed line back to meet the temperature axis.</title>
+<rect width="500" height="380" fill="#fff"/>
+<path d="M80 40V320M90 40V320M100 40V320M110 40V320M130 40V320M140 40V320M150 40V320M160 40V320M180 40V320M190 40V320M200 40V320M210 40V320M230 40V320M240 40V320M250 40V320M260 40V320M280 40V320M290 40V320M300 40V320M310 40V320M330 40V320M340 40V320M350 40V320M360 40V320M380 40V320M390 40V320M400 40V320M410 40V320M430 40V320M440 40V320M450 40V320M460 40V320M70 310H470M70 300H470M70 290H470M70 280H470M70 260H470M70 250H470M70 240H470M70 230H470M70 210H470M70 200H470M70 190H470M70 180H470M70 160H470M70 150H470M70 140H470M70 130H470M70 110H470M70 100H470M70 90H470M70 80H470M70 60H470M70 50H470M70 40H470" stroke="#bfbfbf" stroke-width="0.5" fill="none"/>
+<path d="M70 40V320M120 40V320M170 40V320M220 40V320M270 40V320M320 40V320M370 40V320M420 40V320M470 40V320M70 320H470M70 270H470M70 220H470M70 170H470M70 120H470M70 70H470" stroke="#8c8c8c" stroke-width="1" fill="none"/>
+<path d="M370 40V320M70 320H470" stroke="#000" stroke-width="1.5" fill="none"/>
+<text x="70" y="338" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">−300</text>
+<text x="120" y="338" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">−250</text>
+<text x="170" y="338" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">−200</text>
+<text x="220" y="338" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">−150</text>
+<text x="270" y="338" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">−100</text>
+<text x="320" y="338" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">−50</text>
+<text x="370" y="338" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">0</text>
+<text x="420" y="338" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">50</text>
+<text x="470" y="338" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">100</text>
+<text x="363" y="324" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">0</text>
+<text x="363" y="274" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">25</text>
+<text x="363" y="224" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">50</text>
+<text x="363" y="174" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">75</text>
+<text x="363" y="124" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">100</text>
+<text x="363" y="74" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">125</text>
+<text x="270" y="362" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000">temperature in °C</text>
+<text x="18" y="180" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000" transform="rotate(-90 18 180)">pressure in kPa</text>
+<polyline points="370.0,138.0 470.0,71.3" fill="none" stroke="#000" stroke-width="1.5"/>
+<polyline points="97.0,320.0 370.0,138.0" fill="none" stroke="#000" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M366.5 134.5l7 7M366.5 141.5l7 -7M386.5 121.1l7 7M386.5 128.1l7 -7M406.5 107.9l7 7M406.5 114.9l7 -7M426.5 100.5l7 7M426.5 107.5l7 -7M446.5 81.1l7 7M446.5 88.1l7 -7M466.5 67.9l7 7M466.5 74.9l7 -7" stroke="#000" stroke-width="1.2"/>
+</svg>

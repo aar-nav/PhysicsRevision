@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200" role="img">
+<title>Apparatus to investigate penetrating power: a radioactive source points towards a Geiger-Muller tube connected to a counter. An absorber sheet is placed between them. The distance between the source and the tube is kept fixed.</title>
+<rect width="560" height="200" fill="#fff"/>
+<rect x="30" y="88" width="70" height="24" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M65 88V62" stroke="#000" stroke-width="1"/>
+<text x="65" y="56" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">radioactive source</text>
+<rect x="200" y="60" width="8" height="80" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<path d="M208 70L236 42" stroke="#000" stroke-width="1"/>
+<text x="240" y="42" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">absorber</text>
+<rect x="300" y="88" width="120" height="24" rx="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="304" y1="88" x2="304" y2="112" stroke="#000" stroke-width="1.5"/>
+<path d="M360 88L378 62" stroke="#000" stroke-width="1"/>
+<text x="382" y="60" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">Geiger–Müller tube</text>
+<path d="M420 100H470" stroke="#000" stroke-width="1.5"/>
+<rect x="470" y="78" width="70" height="44" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="478" y="88" width="54" height="22" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="505" y="104" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">0254</text>
+<text x="505" y="142" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">counter</text>
+<path d="M100 116V172M300 116V172" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M100 165H300" stroke="#000" stroke-width="1"/>
+<path d="M100 165l8 -4v8zM300 165l-8 -4v8z" fill="#000"/>
+<text x="200" y="188" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">fixed distance</text>
+</svg>

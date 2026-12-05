@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" width="560" height="240" role="img">
+<title>A uniform bridge of length 20 m rests on two supports, A and B, at its ends. A lorry is on the bridge with its centre of gravity a horizontal distance x from support A.</title>
+<defs><marker id="t1bl-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#000"/></marker></defs>
+<rect width="560" height="240" fill="#fff"/>
+<rect x="40" y="120" width="480" height="14" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M40 134L24 162H56Z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M520 134L504 162H536Z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M14 162H66M494 162H546" stroke="#000" stroke-width="1.5"/>
+<rect x="120" y="72" width="80" height="38" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M200 110V84H222L230 98V110Z" fill="none" stroke="#000" stroke-width="1.5"/>
+<circle cx="138" cy="114" r="6" fill="#fff" stroke="#000" stroke-width="1.5"/><circle cx="182" cy="114" r="6" fill="#fff" stroke="#000" stroke-width="1.5"/><circle cx="218" cy="114" r="6" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M170 60V190M40 166V225M520 166V225" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M42 184H168M42 214H518" stroke="#000" stroke-width="1" marker-start="url(#t1bl-ah)" marker-end="url(#t1bl-ah)"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">
+<text x="100" y="178">x</text><text x="268" y="208">20 m</text>
+<text x="20" y="180" font-weight="bold">A</text><text x="530" y="180" font-weight="bold">B</text>
+<text x="235" y="60">lorry</text><text x="330" y="100">bridge</text>
+</g>
+<path d="M233 62L215 80M345 104V120" stroke="#000" stroke-width="1"/>
+</svg>

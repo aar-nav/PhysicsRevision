@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320" role="img">
+<title>Pie chart of the sources of background radiation in a country: radon gas 50 percent, ground and buildings 14 percent, medical 14 percent, food and drink 11 percent, cosmic rays 10 percent, other (including nuclear power and weapons testing) 1 percent.</title>
+<rect width="600" height="320" fill="#fff"/>
+<path d="M290 160L290.0 40.0A120 120 0 0 1 290.0 280.0z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="364" y="165" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">50%</text>
+<path d="M410.0 160.0L434.0 230.0" stroke="#000" stroke-width="1" fill="none"/>
+<text x="440" y="234" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">radon gas</text>
+<path d="M290 160L290.0 280.0A120 120 0 0 1 197.5 236.5z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="258" y="232" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">14%</text>
+<path d="M238.9 268.6L146.0 268.6" stroke="#000" stroke-width="1" fill="none"/>
+<text x="140" y="273" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">ground and buildings</text>
+<path d="M290 160L197.5 236.5A120 120 0 0 1 172.1 137.5z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="218" y="184" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">14%</text>
+<path d="M173.8 189.8L146.0 189.8" stroke="#000" stroke-width="1" fill="none"/>
+<text x="140" y="194" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">medical</text>
+<path d="M290 160L172.1 137.5A120 120 0 0 1 213.5 67.5z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="226" y="127" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">11%</text>
+<path d="M186.7 98.9L146.0 98.9" stroke="#000" stroke-width="1" fill="none"/>
+<text x="140" y="103" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">food and drink</text>
+<path d="M290 160L213.5 67.5A120 120 0 0 1 282.5 40.2z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="263" y="96" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">10%</text>
+<path d="M245.8 48.4L146.0 48.4" stroke="#000" stroke-width="1" fill="none"/>
+<text x="140" y="52" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">cosmic rays</text>
+<path d="M290 160L282.5 40.2A120 120 0 0 1 290.0 40.0z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M286.2 40.1L434.0 26.1" stroke="#000" stroke-width="1" fill="none"/>
+<text x="440" y="30" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">other 1%</text>
+</svg>

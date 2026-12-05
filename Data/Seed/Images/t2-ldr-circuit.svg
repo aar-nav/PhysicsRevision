@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250" width="440" height="250" role="img">
+<title>Series circuit: a 9.0 V battery, an ammeter, a 300 ohm fixed resistor and a light-dependent resistor (LDR) connected in a single loop.</title>
+<defs><marker id="t2ldr-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker></defs>
+<g stroke="#000" stroke-width="1.5" fill="none">
+<path d="M205,60 H60 V180 H116 M164,180 H250 M310,180 H380 V134 M380,106 V60 H215"/>
+<line x1="205" y1="44" x2="205" y2="76"/>
+<line x1="215" y1="52" x2="215" y2="68" stroke-width="4"/>
+<circle cx="380" cy="120" r="14" fill="#fff"/>
+<rect x="250" y="172" width="60" height="16" fill="#fff"/>
+<circle cx="140" cy="180" r="24" fill="#fff"/>
+<rect x="122" y="173" width="36" height="14" fill="#fff"/>
+<line x1="92" y1="122" x2="116" y2="152" marker-end="url(#t2ldr-ah)"/>
+<line x1="110" y1="114" x2="134" y2="146" marker-end="url(#t2ldr-ah)"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000" text-anchor="middle">
+<text x="380" y="125">A</text><text x="210" y="34">9.0 V</text><text x="280" y="212">300 Ω</text><text x="140" y="226">LDR</text><text x="80" y="108">light</text>
+</g>
+</svg>

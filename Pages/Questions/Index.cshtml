@@ -1,0 +1,67 @@
+@page
+@model PhysicsRevision.Pages.Questions.IndexModel
+@{
+    ViewData["Title"] = "Exam-style questions";
+}
+
+<div class="page-head">
+    <h1>Exam-style questions</h1>
+    <p>Original questions written in the style of Edexcel International GCSE Physics Paper 1 and Paper 2, grouped by topic.
+        Write your answer, then open the mark scheme and tick off each mark you earned. <mark class="kw">Highlighted</mark> words in the mark scheme must appear in your answer to get the mark.
+        Your progress is saved in this browser.</p>
+    <div class="filters">
+        <span class="label">Difficulty</span>
+        <div class="segmented" aria-label="Filter by difficulty">
+            <a asp-route-paper="@Model.Paper" class="@(Model.Level is null ? "on" : null)">All<span class="count">@Model.AllCount</span></a>
+            @foreach (var d in Levels.All)
+            {
+                <a asp-route-paper="@Model.Paper" asp-route-level="@((int)d)" class="@(Model.Level == (int)d ? "on" : null)" title="@Levels.Grades(d)">@Levels.Name(d)<span class="count">@Model.LevelCounts.GetValueOrDefault(d)</span></a>
+            }
+        </div>
+        <span class="label">Paper</span>
+        <div class="segmented" aria-label="Filter by paper">
+            <a asp-route-level="@Model.Level" class="@(Model.Paper is null ? "on" : null)">Both</a>
+            <a asp-route-level="@Model.Level" asp-route-paper="1" class="@(Model.Paper == 1 ? "on" : null)">Paper 1</a>
+            <a asp-route-level="@Model.Level" asp-route-paper="2" class="@(Model.Paper == 2 ? "on" : null)">Paper 2</a>
+        </div>
+    </div>
+</div>
+
+<div class="grid grid-3">
+    @foreach (var t in Model.Topics)
+    {
+        var match = Model.Matching(t).ToList();
+        <a class="card topic-card" asp-page="/Questions/Topic" asp-route-slug="@t.Slug" asp-route-level="@Model.Level" asp-route-paper="@Model.Paper"
+           style="color:inherit;text-decoration:none" data-qids="@string.Join(",", match.Select(q => q.Id))">
+            <h3><span class="topic-num">@t.Number</span>@t.Name</h3>
+            <p>@t.Summary</p>
+            <div class="stats small">
+                <span><strong>@match.Count</strong> questions</span>
+                <span><strong>@match.Sum(q => q.Marks)</strong> marks</span>
+            </div>
+            @if (Model.Level is null)
+            {
+                <div class="level-mix">
+                    @foreach (var d in Levels.All)
+                    {
+                        var c = match.Count(q => q.Difficulty == d);
+                        if (c > 0) { <span>@Levels.Badge(d) <span>× @c</span></span> }
+                    }
+                </div>
+            }
+            <div class="progress" title="Marks scored on attempted questions"><span></span></div>
+        </a>
+    }
+</div>
+
+@section Scripts {
+<script>
+    document.querySelectorAll("[data-qids]").forEach(card => {
+        let got = 0, of = 0;
+        for (const id of card.dataset.qids.split(",").filter(Boolean)) {
+            try { const s = JSON.parse(localStorage.getItem("gpp-q-" + id)); if (s && s.marked) { got += s.score; of += s.total; } } catch { }
+        }
+        if (of) card.querySelector(".progress > span").style.width = (100 * got / of) + "%";
+    });
+</script>
+}

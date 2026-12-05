@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 430" width="345" height="430" role="img">
+<title>Graph on square grid paper of sin i on the vertical axis from 0 to 1.0 against sin r on the horizontal axis from 0 to 0.70. Six crosses are plotted at (0.23, 0.34), (0.33, 0.50), (0.43, 0.64), (0.51, 0.77), (0.58, 0.87) and (0.63, 0.94). A straight best-fit line passes through the origin and through (0.60, 0.90).</title>
+<path d="M77,20V370M84,20V370M91,20V370M98,20V370M112,20V370M119,20V370M126,20V370M133,20V370M147,20V370M154,20V370M161,20V370M168,20V370M182,20V370M189,20V370M196,20V370M203,20V370M217,20V370M224,20V370M231,20V370M238,20V370M252,20V370M259,20V370M266,20V370M273,20V370M287,20V370M294,20V370M301,20V370M308,20V370M70,27H315M70,34H315M70,41H315M70,48H315M70,62H315M70,69H315M70,76H315M70,83H315M70,97H315M70,104H315M70,111H315M70,118H315M70,132H315M70,139H315M70,146H315M70,153H315M70,167H315M70,174H315M70,181H315M70,188H315M70,202H315M70,209H315M70,216H315M70,223H315M70,237H315M70,244H315M70,251H315M70,258H315M70,272H315M70,279H315M70,286H315M70,293H315M70,307H315M70,314H315M70,321H315M70,328H315M70,342H315M70,349H315M70,356H315M70,363H315" stroke="#bfbfbf" stroke-width="0.5" fill="none"/>
+<path d="M70,20V370M105,20V370M140,20V370M175,20V370M210,20V370M245,20V370M280,20V370M315,20V370M70,20H315M70,55H315M70,90H315M70,125H315M70,160H315M70,195H315M70,230H315M70,265H315M70,300H315M70,335H315M70,370H315" stroke="#8c8c8c" stroke-width="1" fill="none"/>
+<line x1="70" y1="20" x2="70" y2="370" stroke="#000" stroke-width="1.5"/>
+<line x1="70" y1="370" x2="315" y2="370" stroke="#000" stroke-width="1.5"/>
+<path d="M146.5,247L154.5,255M146.5,255L154.5,247" stroke="#000" stroke-width="1.5"/>
+<path d="M181.5,191L189.5,199M181.5,199L189.5,191" stroke="#000" stroke-width="1.5"/>
+<path d="M216.5,142L224.5,150M216.5,150L224.5,142" stroke="#000" stroke-width="1.5"/>
+<path d="M244.5,96.5L252.5,104.5M244.5,104.5L252.5,96.5" stroke="#000" stroke-width="1.5"/>
+<path d="M269,61.5L277,69.5M269,69.5L277,61.5" stroke="#000" stroke-width="1.5"/>
+<path d="M286.5,37L294.5,45M286.5,45L294.5,37" stroke="#000" stroke-width="1.5"/>
+<line x1="70" y1="370" x2="303.3" y2="20" stroke="#000" stroke-width="1.5"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#000">
+<text x="70" y="388" text-anchor="middle" font-size="13">0</text>
+<text x="105" y="388" text-anchor="middle" font-size="13">0.1</text>
+<text x="140" y="388" text-anchor="middle" font-size="13">0.2</text>
+<text x="175" y="388" text-anchor="middle" font-size="13">0.3</text>
+<text x="210" y="388" text-anchor="middle" font-size="13">0.4</text>
+<text x="245" y="388" text-anchor="middle" font-size="13">0.5</text>
+<text x="280" y="388" text-anchor="middle" font-size="13">0.6</text>
+<text x="315" y="388" text-anchor="middle" font-size="13">0.7</text>
+<text x="64" y="374" text-anchor="end" font-size="13">0</text>
+<text x="64" y="339" text-anchor="end" font-size="13">0.1</text>
+<text x="64" y="304" text-anchor="end" font-size="13">0.2</text>
+<text x="64" y="269" text-anchor="end" font-size="13">0.3</text>
+<text x="64" y="234" text-anchor="end" font-size="13">0.4</text>
+<text x="64" y="199" text-anchor="end" font-size="13">0.5</text>
+<text x="64" y="164" text-anchor="end" font-size="13">0.6</text>
+<text x="64" y="129" text-anchor="end" font-size="13">0.7</text>
+<text x="64" y="94" text-anchor="end" font-size="13">0.8</text>
+<text x="64" y="59" text-anchor="end" font-size="13">0.9</text>
+<text x="64" y="24" text-anchor="end" font-size="13">1.0</text>
+<text x="192.5" y="418" text-anchor="middle" font-size="14">sin <tspan font-style="italic">r</tspan></text>
+<text x="26" y="195" text-anchor="middle" font-size="14" transform="rotate(-90 26 195)">sin <tspan font-style="italic">i</tspan></text>
+</g>
+</svg>

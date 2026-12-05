@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 370" width="620" height="370" role="img">
+<title>Wavefronts of sound drawn as circles from a moving car. The car moves to the right. The circles were emitted at different positions, so the wavefronts are bunched closer together on the right, ahead of the car, and spread further apart on the left, behind the car. Observer X stands to the right of the car and observer Y stands to the left.</title>
+<defs><marker id="arr-t3-doppler-wavefronts" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#000"/></marker></defs>
+<circle cx="320.4" cy="180" r="32" fill="none" stroke="#000" stroke-width="1.2"/>
+<circle cx="310.8" cy="180" r="64" fill="none" stroke="#000" stroke-width="1.2"/>
+<circle cx="301.2" cy="180" r="96" fill="none" stroke="#000" stroke-width="1.2"/>
+<circle cx="291.6" cy="180" r="128" fill="none" stroke="#000" stroke-width="1.2"/>
+<circle cx="282" cy="180" r="160" fill="none" stroke="#000" stroke-width="1.2"/>
+<rect x="320" y="174" width="20" height="12" fill="#000"/>
+<line x1="430" y1="355" x2="500" y2="355" stroke="#000" stroke-width="1.5" marker-end="url(#arr-t3-doppler-wavefronts)"/>
+<circle cx="575" cy="180" r="5" fill="#000"/><circle cx="45" cy="180" r="5" fill="#000"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#000">
+<text x="575" y="166" text-anchor="middle" font-size="14">X</text>
+<text x="575" y="206" text-anchor="middle" font-size="14">observer</text>
+<text x="45" y="166" text-anchor="middle" font-size="14">Y</text>
+<text x="45" y="206" text-anchor="middle" font-size="14">observer</text>
+<text x="20" y="30" font-size="14">(not to scale)</text>
+<text x="420" y="360" text-anchor="end" font-size="14">direction car moves</text>
+<text x="370" y="182" font-size="14">car</text>
+<line x1="368" y1="178" x2="342" y2="180" stroke="#000" stroke-width="1"/>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" width="640" height="220" role="img">
+<title>A straight section of glass optical fibre drawn as a long shaded rectangle surrounded by air. A ray of light travels along inside the fibre, reflecting off the top and bottom surfaces in a zig-zag. At one reflection on the top surface a dashed normal is drawn and the angle between the ray and the normal is 70 degrees.</title>
+<defs><marker id="arr-t3-optical-fibre" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#000"/></marker></defs>
+<rect x="30" y="80" width="590" height="80" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<line x1="30" y1="120" x2="139.9" y2="160" stroke="#000" stroke-width="1.5"/><line x1="30" y1="120" x2="84.9" y2="140" stroke="none" marker-end="url(#arr-t3-optical-fibre)"/>
+<line x1="139.9" y1="160" x2="359.7" y2="80" stroke="#000" stroke-width="1.5"/><line x1="139.9" y1="160" x2="249.8" y2="120" stroke="none" marker-end="url(#arr-t3-optical-fibre)"/>
+<line x1="359.7" y1="80" x2="579.5" y2="160" stroke="#000" stroke-width="1.5"/><line x1="359.7" y1="80" x2="469.6" y2="120" stroke="none" marker-end="url(#arr-t3-optical-fibre)"/>
+<line x1="579.5" y1="160" x2="620" y2="145.3" stroke="#000" stroke-width="1.5"/><line x1="579.5" y1="160" x2="599.7" y2="152.6" stroke="none" marker-end="url(#arr-t3-optical-fibre)"/>
+<line x1="359.7" y1="80" x2="359.7" y2="155" stroke="#000" stroke-width="1" stroke-dasharray="6 4"/>
+<path d="M359.7,126 A46,46 0 0 1 316.5,95.7" fill="none" stroke="#000" stroke-width="1"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#000">
+<text x="325.7" y="140" font-size="14">70°</text>
+<text x="40" y="60" font-size="14">air</text>
+<text x="40" y="195" font-size="14">air</text>
+<text x="470" y="50" font-size="14">glass fibre</text>
+<line x1="500" y1="56" x2="520" y2="100" stroke="#000" stroke-width="1"/>
+</g>
+</svg>

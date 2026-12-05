@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 230" width="460" height="230" role="img">
+<title>A spanner turning a nut. A downward force of 40 N acts on the end of the handle, at right angles to it. The perpendicular distance from the centre of the nut to the line of the force is 0.25 m.</title>
+<defs><marker id="t1sp-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#000"/></marker></defs>
+<rect width="460" height="230" fill="#fff"/>
+<circle cx="90" cy="110" r="30" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M118 100H340V120H118" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M104 110L97 122H83L76 110L83 98H97Z" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<circle cx="90" cy="110" r="2" fill="#000"/>
+<path d="M330 30V96" stroke="#000" stroke-width="1.5" marker-end="url(#t1sp-ah)"/>
+<path d="M90 140V185M330 124V185" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M92 175H328" stroke="#000" stroke-width="1" marker-start="url(#t1sp-ah)" marker-end="url(#t1sp-ah)"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">
+<text x="340" y="50">40 N</text>
+<text x="190" y="196">0.25 m</text>
+<text x="20" y="40">nut</text>
+<text x="230" y="70">spanner</text>
+</g>
+<path d="M45 42L84 103M252 74V98" stroke="#000" stroke-width="1"/>
+</svg>

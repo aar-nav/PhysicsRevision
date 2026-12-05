@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 290" width="580" height="290" role="img">
+<title>A toy car with a card fixed on top is released from the top of a ramp resting on wooden blocks. The height h of the top of the ramp above the bench is measured. A light gate connected to a data logger is placed at the bottom of the ramp.</title>
+<defs><marker id="t1rp-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#000"/></marker></defs>
+<rect width="580" height="290" fill="#fff"/>
+<path d="M10 240H570" stroke="#000" stroke-width="1.5"/>
+<rect x="45" y="200" width="40" height="40" fill="none" stroke="#000" stroke-width="1.5"/>
+<rect x="45" y="160" width="40" height="40" fill="none" stroke="#000" stroke-width="1.5"/>
+<rect x="45" y="126" width="40" height="34" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M50 120L380 240L384 233L52 113Z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<g transform="translate(118 140) rotate(20)" stroke="#000" stroke-width="1.5" fill="#fff">
+<rect x="-20" y="-17" width="40" height="13"/><circle cx="-12" cy="-3" r="3.5"/><circle cx="12" cy="-3" r="3.5"/><rect x="-3" y="-35" width="6" height="18"/>
+</g>
+<path d="M405 240V175H455V240" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M430 175V80H470" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="470" y="60" width="95" height="40" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M22 122V238" stroke="#000" stroke-width="1" marker-start="url(#t1rp-ah)" marker-end="url(#t1rp-ah)"/>
+<path d="M14 120H50" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">
+<text x="27" y="185">h</text>
+<text x="478" y="85">data logger</text>
+<text x="340" y="160">light gate</text>
+<text x="150" y="60">card</text>
+<text x="190" y="105">toy car</text>
+<text x="250" y="230">ramp</text>
+<text x="95" y="275">wooden blocks</text>
+<text x="500" y="265">bench</text>
+</g>
+<path d="M160 64L127 106M188 101L135 130M398 164L412 176M262 218L262 205M120 263L86 230" stroke="#000" stroke-width="1"/>
+</svg>

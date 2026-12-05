@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" width="520" height="260" role="img">
+<title>A plane mirror drawn as a horizontal line with hatching behind it. A ray of light from the upper left hits the mirror at point P. A dashed vertical line X is drawn at P at 90 degrees to the mirror. The angle between the incident ray and the surface of the mirror is 50 degrees. The reflected ray is not drawn.</title>
+<defs><marker id="arr-t3-plane-mirror" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#000"/></marker></defs>
+<line x1="80" y1="200" x2="480" y2="200" stroke="#000" stroke-width="1.5"/>
+<path d="M94,200l-10,14M108,200l-10,14M122,200l-10,14M136,200l-10,14M150,200l-10,14M164,200l-10,14M178,200l-10,14M192,200l-10,14M206,200l-10,14M220,200l-10,14M234,200l-10,14M248,200l-10,14M262,200l-10,14M276,200l-10,14M290,200l-10,14M304,200l-10,14M318,200l-10,14M332,200l-10,14M346,200l-10,14M360,200l-10,14M374,200l-10,14M388,200l-10,14M402,200l-10,14M416,200l-10,14M430,200l-10,14M444,200l-10,14M458,200l-10,14M472,200l-10,14" stroke="#000" stroke-width="1" fill="none"/>
+<line x1="280" y1="50" x2="280" y2="200" stroke="#000" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="151.4" y1="46.8" x2="280" y2="200" stroke="#000" stroke-width="1.5"/><line x1="151.4" y1="46.8" x2="215.7" y2="123.4" stroke="none" marker-end="url(#arr-t3-plane-mirror)"/>
+<path d="M240,200 A40,40 0 0 1 254.3,169.4" fill="none" stroke="#000" stroke-width="1"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#000">
+<text x="214" y="192" font-size="14">50°</text>
+<text x="276" y="42" font-size="14" font-style="italic">X</text>
+<text x="284" y="222" font-size="14">P</text>
+<text x="40" y="40" font-size="14">incident ray</text>
+<line x1="80" y1="46" x2="170" y2="72" stroke="#000" stroke-width="1"/>
+<text x="420" y="190" font-size="14">mirror</text>
+</g>
+</svg>

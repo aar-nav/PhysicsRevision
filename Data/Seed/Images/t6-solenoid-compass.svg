@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240" role="img">
+<title>A solenoid connected to a cell, with end X on the left and end Y on the right. Plotting compass P is to the left of end X; its north end, shaded, points away from the solenoid to the left. Plotting compass Q, with no needle drawn, is above the middle of the solenoid.</title>
+<ellipse cx="160" cy="110" rx="6" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<ellipse cx="174" cy="110" rx="6" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<ellipse cx="188" cy="110" rx="6" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<ellipse cx="202" cy="110" rx="6" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<ellipse cx="216" cy="110" rx="6" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<ellipse cx="230" cy="110" rx="6" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<ellipse cx="244" cy="110" rx="6" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<ellipse cx="258" cy="110" rx="6" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<ellipse cx="272" cy="110" rx="6" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<ellipse cx="286" cy="110" rx="6" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<ellipse cx="300" cy="110" rx="6" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<ellipse cx="314" cy="110" rx="6" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<ellipse cx="328" cy="110" rx="6" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<line x1="160" y1="140" x2="160" y2="200" stroke="#000" stroke-width="1.5"/><line x1="160" y1="200" x2="230" y2="200" stroke="#000" stroke-width="1.5"/><line x1="230" y1="188" x2="230" y2="212" stroke="#000" stroke-width="1.5"/><line x1="238" y1="193" x2="238" y2="207" stroke="#000" stroke-width="3"/><line x1="238" y1="200" x2="312" y2="200" stroke="#000" stroke-width="1.5"/><line x1="312" y1="200" x2="312" y2="140" stroke="#000" stroke-width="1.5"/>
+<text x="234" y="228" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">cell</text>
+<text x="140" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">end X</text><text x="335" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">end Y</text>
+<circle cx="95" cy="110" r="16" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<polygon points="83,110 95,106 107,110 95,114" fill="#fff" stroke="#000" stroke-width="1"/>
+<polygon points="83,110 95,106 95,114" fill="#000"/>
+<text x="95" y="145" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">P</text><text x="95" y="160" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#000" text-anchor="middle">(shaded end = N)</text>
+<circle cx="236" cy="40" r="16" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="262" y="44" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="start">Q</text>
+</svg>

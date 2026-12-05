@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 330" width="500" height="330" role="img">
+<title>Cooling curve on graph paper: temperature in °C (40 to 90) against time in minutes (0 to 20) for stearic acid, crosses every minute. Starts at 82 °C, falls to 74 °C at 2 minutes, levels off at 70 °C from 4 to 10 minutes, then falls ever more slowly to 50 °C at 20 minutes.</title>
+<rect width="500" height="330" fill="#fff"/>
+<path d="M80 20V270M90 20V270M100 20V270M110 20V270M130 20V270M140 20V270M150 20V270M160 20V270M180 20V270M190 20V270M200 20V270M210 20V270M230 20V270M240 20V270M250 20V270M260 20V270M280 20V270M290 20V270M300 20V270M310 20V270M330 20V270M340 20V270M350 20V270M360 20V270M380 20V270M390 20V270M400 20V270M410 20V270M430 20V270M440 20V270M450 20V270M460 20V270M70 260H470M70 250H470M70 240H470M70 230H470M70 210H470M70 200H470M70 190H470M70 180H470M70 160H470M70 150H470M70 140H470M70 130H470M70 110H470M70 100H470M70 90H470M70 80H470M70 60H470M70 50H470M70 40H470M70 30H470" stroke="#bfbfbf" stroke-width="0.5" fill="none"/>
+<path d="M70 20V270M120 20V270M170 20V270M220 20V270M270 20V270M320 20V270M370 20V270M420 20V270M470 20V270M70 270H470M70 220H470M70 170H470M70 120H470M70 70H470M70 20H470" stroke="#8c8c8c" stroke-width="1" fill="none"/>
+<path d="M70 20V270M70 270H470" stroke="#000" stroke-width="1.5" fill="none"/>
+<text x="70" y="288" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">0</text>
+<text x="170" y="288" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">5</text>
+<text x="270" y="288" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">10</text>
+<text x="370" y="288" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">15</text>
+<text x="470" y="288" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">20</text>
+<text x="63" y="274" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">40</text>
+<text x="63" y="224" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">50</text>
+<text x="63" y="174" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">60</text>
+<text x="63" y="124" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">70</text>
+<text x="63" y="74" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">80</text>
+<text x="63" y="24" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">90</text>
+<text x="270" y="312" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000">time in minutes</text>
+<text x="18" y="145" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000" transform="rotate(-90 18 145)">temperature in °C</text>
+<polyline points="70.0,60.0 90.0,80.0 110.0,100.0 120.0,108.5 130.0,115.0 140.0,118.5 150.0,120.0 270.0,120.0 280.0,127.0 290.0,135.0 310.0,150.0 330.0,162.5 350.0,175.0 370.0,185.0 390.0,195.0 410.0,202.5 430.0,210.0 450.0,215.0 470.0,220.0" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M66.5 56.5l7 7M66.5 63.5l7 -7M86.5 76.5l7 7M86.5 83.5l7 -7M106.5 96.5l7 7M106.5 103.5l7 -7M126.5 111.5l7 7M126.5 118.5l7 -7M146.5 116.5l7 7M146.5 123.5l7 -7M166.5 116.5l7 7M166.5 123.5l7 -7M186.5 116.5l7 7M186.5 123.5l7 -7M206.5 116.5l7 7M206.5 123.5l7 -7M226.5 116.5l7 7M226.5 123.5l7 -7M246.5 116.5l7 7M246.5 123.5l7 -7M266.5 116.5l7 7M266.5 123.5l7 -7M286.5 131.5l7 7M286.5 138.5l7 -7M306.5 146.5l7 7M306.5 153.5l7 -7M326.5 159.0l7 7M326.5 166.0l7 -7M346.5 171.5l7 7M346.5 178.5l7 -7M366.5 181.5l7 7M366.5 188.5l7 -7M386.5 191.5l7 7M386.5 198.5l7 -7M406.5 199.0l7 7M406.5 206.0l7 -7M426.5 206.5l7 7M426.5 213.5l7 -7M446.5 211.5l7 7M446.5 218.5l7 -7M466.5 216.5l7 7M466.5 223.5l7 -7" stroke="#000" stroke-width="1.2"/>
+</svg>

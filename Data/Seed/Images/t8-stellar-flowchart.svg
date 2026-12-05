@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290" role="img">
+<title>Flow chart of the life cycles of stars. A nebula becomes a main sequence star. For a star with a mass similar to the Sun the next stages are boxes A then B. For a star with a much larger mass than the Sun the next stages are boxes C, then D, then E. Boxes A to E are blank.</title>
+<defs><marker id="t8sf-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker></defs>
+<rect width="640" height="290" fill="#fff"/>
+<g fill="#fff" stroke="#000" stroke-width="1.5">
+<rect x="10" y="125" width="90" height="40"/>
+<rect x="135" y="125" width="110" height="40"/>
+<rect x="330" y="30" width="90" height="40"/>
+<rect x="480" y="30" width="90" height="40"/>
+<rect x="310" y="220" width="90" height="40"/>
+<rect x="430" y="220" width="90" height="40"/>
+<rect x="545" y="220" width="85" height="40"/>
+</g>
+<g stroke="#000" stroke-width="1.5" fill="none" marker-end="url(#t8sf-ah)">
+<path d="M100,145 H133"/>
+<path d="M245,135 L328,55"/>
+<path d="M420,50 H478"/>
+<path d="M245,155 L308,235"/>
+<path d="M400,240 H428"/>
+<path d="M520,240 H543"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">
+<text x="55" y="150">nebula</text>
+<text x="190" y="142">main sequence</text><text x="190" y="158">star</text>
+<g font-size="16" font-weight="bold"><text x="375" y="56">A</text><text x="525" y="56">B</text><text x="355" y="246">C</text><text x="475" y="246">D</text><text x="587" y="246">E</text></g>
+<text x="268" y="70" text-anchor="end">mass similar</text><text x="268" y="86" text-anchor="end">to the Sun</text>
+<text x="292" y="180" text-anchor="start">mass much larger</text><text x="292" y="196" text-anchor="start">than the Sun</text>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" width="440" height="300" role="img">
+<title>Diagram of an atom: a nucleus containing three protons, each marked with a plus sign, and four neutrons, with three electrons in orbits around it. A label A points to a proton, B to a neutron and C to an electron.</title>
+<rect width="440" height="300" fill="#fff"/>
+<circle cx="200" cy="150" r="70" fill="none" stroke="#000" stroke-width="1"/>
+<circle cx="200" cy="150" r="120" fill="none" stroke="#000" stroke-width="1"/>
+<circle cx="191" cy="135" r="9" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<path d="M187 135h8M191 131v8" stroke="#000" stroke-width="1.2" fill="none"/>
+<circle cx="209" cy="135" r="9" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="184" cy="151" r="9" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="200" cy="150" r="9" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<path d="M196 150h8M200 146v8" stroke="#000" stroke-width="1.2" fill="none"/>
+<circle cx="216" cy="151" r="9" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="193" cy="165" r="9" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="209" cy="165" r="9" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<path d="M205 165h8M209 161v8" stroke="#000" stroke-width="1.2" fill="none"/>
+<circle cx="134.2" cy="126.1" r="5" fill="#000"/>
+<circle cx="265.8" cy="173.9" r="5" fill="#000"/>
+<circle cx="260.0" cy="46.1" r="5" fill="#000"/>
+<path d="M209 165L340 230" stroke="#000" stroke-width="1" fill="none"/>
+<text x="346" y="234" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">A</text>
+<path d="M209 135L340 60" stroke="#000" stroke-width="1" fill="none"/>
+<text x="346" y="64" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">B</text>
+<path d="M265.0 43.1L340 24" stroke="#000" stroke-width="1" fill="none"/>
+<text x="346" y="28" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">C</text>
+<path d="M174 154L62 230" stroke="#000" stroke-width="1" fill="none"/>
+<text x="30" y="246" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">nucleus</text>
+</svg>

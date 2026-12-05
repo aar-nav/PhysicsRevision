@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" role="img">
+<title>Transformer: a square laminated iron core. A primary coil with many turns is wound on the left side of the core and connected to a 230 V a.c. input. A secondary coil with fewer turns is wound on the right side and connected to the output.</title>
+<path d="M170,50 H390 V250 H170 Z M200,80 V220 H360 V80 Z" fill="#d9d9d9" fill-rule="evenodd" stroke="#000" stroke-width="1.5"/>
+<g fill="none" stroke="#000" stroke-width="1.5"><ellipse cx="185" cy="95" rx="26" ry="6"/><ellipse cx="185" cy="109" rx="26" ry="6"/><ellipse cx="185" cy="123" rx="26" ry="6"/><ellipse cx="185" cy="137" rx="26" ry="6"/><ellipse cx="185" cy="151" rx="26" ry="6"/><ellipse cx="185" cy="165" rx="26" ry="6"/><ellipse cx="185" cy="179" rx="26" ry="6"/><ellipse cx="185" cy="193" rx="26" ry="6"/><ellipse cx="185" cy="207" rx="26" ry="6"/>
+<ellipse cx="375" cy="125" rx="26" ry="6"/><ellipse cx="375" cy="145" rx="26" ry="6"/><ellipse cx="375" cy="165" rx="26" ry="6"/>
+<path d="M159,95 H80 M159,207 H80 M401,125 H480 M401,165 H480"/></g>
+<g fill="#fff" stroke="#000" stroke-width="1.5"><circle cx="76" cy="95" r="4"/><circle cx="76" cy="207" r="4"/><circle cx="484" cy="125" r="4"/><circle cx="484" cy="165" r="4"/></g>
+<g stroke="#000" stroke-width="1"><line x1="150" y1="265" x2="170" y2="215"/><line x1="410" y1="265" x2="392" y2="172"/><line x1="320" y1="30" x2="300" y2="50"/></g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000"><text x="20" y="148">input</text><text x="20" y="166">230 V a.c.</text><text x="494" y="150">output</text><text x="150" y="282" text-anchor="middle">primary coil</text><text x="410" y="282" text-anchor="middle">secondary coil</text><text x="324" y="30">laminated iron core</text></g>
+</svg>

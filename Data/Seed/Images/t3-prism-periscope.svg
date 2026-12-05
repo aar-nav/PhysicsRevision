@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="400" height="360" role="img">
+<title>A periscope made from two right-angled isosceles glass prisms. Light from an object travels horizontally to the left, enters the vertical face of the top prism along the normal, is totally internally reflected at the long face and travels straight down. At the bottom prism it is totally internally reflected again at the long face and leaves horizontally to the left towards an eye. At the top long face the angle of incidence is marked as 45 degrees from the dashed normal.</title>
+<defs><marker id="arr-t3-prism-periscope" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#000"/></marker></defs>
+<path d="M200,40 V120 H120 Z M120,260 H200 L120,340 Z" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<line x1="340" y1="80" x2="200" y2="80" stroke="#000" stroke-width="1.5"/><line x1="340" y1="80" x2="270" y2="80" stroke="none" marker-end="url(#arr-t3-prism-periscope)"/>
+<line x1="200" y1="80" x2="160" y2="80" stroke="#000" stroke-width="1.5"/>
+<line x1="160" y1="80" x2="160" y2="300" stroke="#000" stroke-width="1.5"/><line x1="160" y1="80" x2="160" y2="190" stroke="none" marker-end="url(#arr-t3-prism-periscope)"/>
+<line x1="160" y1="300" x2="40" y2="300" stroke="#000" stroke-width="1.5"/><line x1="160" y1="300" x2="100" y2="300" stroke="none" marker-end="url(#arr-t3-prism-periscope)"/>
+<line x1="130" y1="50" x2="200" y2="120" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M190,80 A30,30 0 0 1 181.2,101.2" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M24,288 q16,2 22,12 q-6,10 -22,12" fill="none" stroke="#000" stroke-width="1.5"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#000">
+<text x="176" y="114" font-size="13">45°</text>
+<text x="230" y="70" font-size="14">light from object</text>
+<text x="14" y="332" font-size="14">eye</text>
+<text x="250" y="190" font-size="14">glass</text>
+<text x="250" y="206" font-size="14">prisms</text>
+<line x1="246" y1="186" x2="194" y2="60" stroke="#000" stroke-width="1"/>
+<line x1="246" y1="200" x2="176" y2="276" stroke="#000" stroke-width="1"/>
+</g>
+</svg>

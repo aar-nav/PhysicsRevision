@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img">
+<title>Cross-section of a moving-coil loudspeaker. A permanent magnet has a central north pole surrounded by a south pole. A coil of wire on a tube sits in the gap between the poles and is fixed to a paper cone. Wires from the coil go to an amplifier.</title>
+<rect x="60" y="60" width="20" height="180" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<rect x="80" y="60" width="70" height="35" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<rect x="80" y="205" width="70" height="35" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<rect x="80" y="130" width="85" height="40" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<text x="115" y="83" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">S</text><text x="115" y="228" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">S</text><text x="125" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">N</text>
+<rect x="150" y="112" width="70" height="8" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<rect x="150" y="180" width="70" height="8" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<circle cx="156" cy="105" r="3.5" fill="none" stroke="#000" stroke-width="1"/>
+<circle cx="156" cy="195" r="3.5" fill="none" stroke="#000" stroke-width="1"/>
+<circle cx="164" cy="105" r="3.5" fill="none" stroke="#000" stroke-width="1"/>
+<circle cx="164" cy="195" r="3.5" fill="none" stroke="#000" stroke-width="1"/>
+<circle cx="172" cy="105" r="3.5" fill="none" stroke="#000" stroke-width="1"/>
+<circle cx="172" cy="195" r="3.5" fill="none" stroke="#000" stroke-width="1"/>
+<circle cx="180" cy="105" r="3.5" fill="none" stroke="#000" stroke-width="1"/>
+<circle cx="180" cy="195" r="3.5" fill="none" stroke="#000" stroke-width="1"/>
+<circle cx="188" cy="105" r="3.5" fill="none" stroke="#000" stroke-width="1"/>
+<circle cx="188" cy="195" r="3.5" fill="none" stroke="#000" stroke-width="1"/>
+<line x1="220" y1="112" x2="330" y2="40" stroke="#000" stroke-width="1.5"/><line x1="220" y1="188" x2="330" y2="260" stroke="#000" stroke-width="1.5"/>
+<path d="M330,40 q10,-8 18,2" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M330,260 q10,8 18,-2" fill="none" stroke="#000" stroke-width="1.5"/>
+<line x1="220" y1="112" x2="220" y2="188" stroke="#000" stroke-width="1.5"/>
+<line x1="192" y1="195" x2="192" y2="275" stroke="#000" stroke-width="1"/><line x1="184" y1="195" x2="184" y2="275" stroke="#000" stroke-width="1"/>
+<text x="188" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">wires to amplifier (a.c.)</text>
+<line x1="300" y1="60" x2="380" y2="60" stroke="#000" stroke-width="1"/><text x="386" y="64" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="start">paper cone</text>
+<line x1="186" y1="101" x2="260" y2="20" stroke="#000" stroke-width="1"/><text x="266" y="22" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="start">coil</text>
+<line x1="70" y1="60" x2="40" y2="30" stroke="#000" stroke-width="1"/><text x="20" y="22" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="start">permanent magnet</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260" role="img">
+<title>Circuit diagram: a battery, a variable resistor, an ammeter and a filament lamp connected in series, with a voltmeter connected in parallel across the lamp.</title>
+<defs><marker id="t2iv-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker></defs>
+<g stroke="#000" stroke-width="1.5" fill="none">
+<path d="M115,60 H60 V180 H196 M224,180 H360 V134 M360,106 V60 H280 M220,60 H125"/>
+<line x1="115" y1="44" x2="115" y2="76"/>
+<line x1="125" y1="52" x2="125" y2="68" stroke-width="4"/>
+<rect x="220" y="52" width="60" height="16" fill="#fff"/>
+<line x1="212" y1="84" x2="288" y2="38" marker-end="url(#t2iv-ah)"/>
+<circle cx="360" cy="120" r="14" fill="#fff"/>
+<circle cx="210" cy="180" r="14" fill="#fff"/>
+<line x1="200" y1="170" x2="220" y2="190"/><line x1="220" y1="170" x2="200" y2="190"/>
+<path d="M170,180 V230 H196 M224,230 H250 V180"/>
+<circle cx="210" cy="230" r="14" fill="#fff"/>
+</g>
+<g fill="#000"><circle cx="170" cy="180" r="3"/><circle cx="250" cy="180" r="3"/></g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000" text-anchor="middle">
+<text x="360" y="125">A</text><text x="210" y="235">V</text>
+<text x="120" y="34">battery</text><text x="250" y="24">variable resistor</text><text x="210" y="158">lamp</text>
+</g>
+</svg>

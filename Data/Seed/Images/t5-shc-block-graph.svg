@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 440" width="500" height="440" role="img">
+<title>Graph on graph paper of temperature in °C (0 to 70) against time in s (0 to 400) for a copper block heated by an electric heater. Crosses at (0, 20), (50, 23), (100, 28), (150, 34), (200, 40), (250, 46), (300, 52), (350, 58) and (400, 64). The line curves upwards at first and is straight from 100 s to 400 s.</title>
+<rect width="500" height="440" fill="#fff"/>
+<path d="M80 30V380M90 30V380M100 30V380M110 30V380M130 30V380M140 30V380M150 30V380M160 30V380M180 30V380M190 30V380M200 30V380M210 30V380M230 30V380M240 30V380M250 30V380M260 30V380M280 30V380M290 30V380M300 30V380M310 30V380M330 30V380M340 30V380M350 30V380M360 30V380M380 30V380M390 30V380M400 30V380M410 30V380M430 30V380M440 30V380M450 30V380M460 30V380M70 370H470M70 360H470M70 350H470M70 340H470M70 320H470M70 310H470M70 300H470M70 290H470M70 270H470M70 260H470M70 250H470M70 240H470M70 220H470M70 210H470M70 200H470M70 190H470M70 170H470M70 160H470M70 150H470M70 140H470M70 120H470M70 110H470M70 100H470M70 90H470M70 70H470M70 60H470M70 50H470M70 40H470" stroke="#bfbfbf" stroke-width="0.5" fill="none"/>
+<path d="M70 30V380M120 30V380M170 30V380M220 30V380M270 30V380M320 30V380M370 30V380M420 30V380M470 30V380M70 380H470M70 330H470M70 280H470M70 230H470M70 180H470M70 130H470M70 80H470M70 30H470" stroke="#8c8c8c" stroke-width="1" fill="none"/>
+<path d="M70 30V380M70 380H470" stroke="#000" stroke-width="1.5" fill="none"/>
+<text x="70" y="398" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">0</text>
+<text x="120" y="398" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">50</text>
+<text x="170" y="398" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">100</text>
+<text x="220" y="398" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">150</text>
+<text x="270" y="398" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">200</text>
+<text x="320" y="398" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">250</text>
+<text x="370" y="398" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">300</text>
+<text x="420" y="398" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">350</text>
+<text x="470" y="398" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">400</text>
+<text x="63" y="384" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">0</text>
+<text x="63" y="334" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">10</text>
+<text x="63" y="284" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">20</text>
+<text x="63" y="234" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">30</text>
+<text x="63" y="184" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">40</text>
+<text x="63" y="134" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">50</text>
+<text x="63" y="84" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">60</text>
+<text x="63" y="34" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">70</text>
+<text x="270" y="422" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000">time in s</text>
+<text x="18" y="205" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000" transform="rotate(-90 18 205)">temperature in °C</text>
+<polyline points="70.0,280.0 75.0,279.4 80.0,278.6 85.0,277.6 90.0,276.5 95.0,275.2 100.0,273.7 105.0,272.0 110.0,270.2 115.0,268.3 120.0,266.2 125.0,264.1 130.0,261.8 135.0,259.3 140.0,256.8 145.0,254.2 150.0,251.5 155.0,248.7 160.0,245.9 165.0,243.0 170.0,240.0 470.0,60.0" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M66.5 276.5l7 7M66.5 283.5l7 -7M116.5 261.5l7 7M116.5 268.5l7 -7M166.5 236.5l7 7M166.5 243.5l7 -7M216.5 206.5l7 7M216.5 213.5l7 -7M266.5 176.5l7 7M266.5 183.5l7 -7M316.5 146.5l7 7M316.5 153.5l7 -7M366.5 116.5l7 7M366.5 123.5l7 -7M416.5 86.5l7 7M416.5 93.5l7 -7M466.5 56.5l7 7M466.5 63.5l7 -7" stroke="#000" stroke-width="1.2"/>
+</svg>

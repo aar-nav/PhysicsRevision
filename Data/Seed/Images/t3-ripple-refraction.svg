@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img">
+<title>Top view of straight water waves in a ripple tank. On the left is deep water and on the right, beyond a vertical boundary, is shallow water over a glass plate, shaded grey. The waves approach the boundary at an angle. In the deep water the wavefronts are further apart; in the shallow water they are closer together and have changed direction, travelling closer to the normal to the boundary. Arrows show the direction of travel in each region.</title>
+<defs><marker id="arr-t3-ripple-refraction" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#000"/></marker></defs>
+<rect x="300" y="30" width="270" height="280" fill="#d9d9d9" stroke="none"/>
+<path d="M39.9,30L30,41.7M98.6,30L30,111.8M157.3,30L30,181.8M216.1,30L30,251.8M274.8,30L39.9,310M98.6,310L300,70M319,30L300,70M157.4,310L300,140M352.2,30L300,140M216.1,310L300,210M385.4,30L300,210M274.9,310L300,280M418.6,30L300,280M451.8,30L319,310M485,30L352.2,310M518.2,30L385.4,310M551.4,30L418.6,310M451.8,310L570,60.8M485,310L570,130.8M518.2,310L570,200.8M551.4,310L570,270.8" stroke="#000" stroke-width="1.5" fill="none"/>
+<rect x="30" y="30" width="540" height="280" fill="none" stroke="#000" stroke-width="1.5"/>
+<line x1="300" y1="30" x2="300" y2="310" stroke="#000" stroke-width="2"/>
+<line x1="96.4" y1="195" x2="150" y2="240" stroke="#000" stroke-width="2.5" marker-end="url(#arr-t3-ripple-refraction)"/>
+<line x1="420" y1="230" x2="483.2" y2="260" stroke="#000" stroke-width="2.5" marker-end="url(#arr-t3-ripple-refraction)"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#000">
+<text x="165" y="22" text-anchor="middle" font-size="14">deep water</text>
+<text x="435" y="22" text-anchor="middle" font-size="14">shallow water</text>
+<text x="300" y="330" text-anchor="middle" font-size="14">boundary</text>
+</g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img">
+<title>Diagram of a chain reaction. A neutron strikes a uranium-235 nucleus, which splits into two daughter nuclei and releases three neutrons. Each of these neutrons travels towards another uranium-235 nucleus.</title>
+<rect width="600" height="300" fill="#fff"/>
+<circle cx="30" cy="150" r="5" fill="#000"/>
+<path d="M38 150L92 150" stroke="#000" stroke-width="1.5" fill="none"/>
+<path d="M92.0 150.0L85.0 146.8L85.0 153.2z" fill="#000"/>
+<text x="20" y="132" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">neutron</text>
+<circle cx="130" cy="150" r="30" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<text x="130" y="202" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">uranium-235</text>
+<circle cx="260" cy="95" r="20" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="260" cy="205" r="22" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M158 135L236 102" stroke="#000" stroke-width="1.5" fill="none"/>
+<path d="M236.0 102.0L228.3 101.8L230.8 107.6z" fill="#000"/>
+<path d="M158 165L236 196" stroke="#000" stroke-width="1.5" fill="none"/>
+<path d="M236.0 196.0L230.7 190.5L228.3 196.3z" fill="#000"/>
+<path d="M274 80L310 40" stroke="#000" stroke-width="1" fill="none"/>
+<path d="M276 222L310 262" stroke="#000" stroke-width="1" fill="none"/>
+<text x="314" y="40" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">daughter nucleus</text>
+<text x="314" y="266" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">daughter nucleus</text>
+<circle cx="300" cy="115" r="5" fill="#000"/>
+<path d="M308 115L471.0 77.8" stroke="#000" stroke-width="1.5" fill="none"/>
+<path d="M471.0 77.8L463.5 76.3L464.9 82.4z" fill="#000"/>
+<circle cx="500" cy="70" r="26" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<circle cx="300" cy="150" r="5" fill="#000"/>
+<path d="M308 150L470.0 150.0" stroke="#000" stroke-width="1.5" fill="none"/>
+<path d="M470.0 150.0L463.0 146.8L463.0 153.2z" fill="#000"/>
+<circle cx="500" cy="150" r="26" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<circle cx="300" cy="185" r="5" fill="#000"/>
+<path d="M308 185L471.0 222.2" stroke="#000" stroke-width="1.5" fill="none"/>
+<path d="M471.0 222.2L464.9 217.6L463.5 223.7z" fill="#000"/>
+<circle cx="500" cy="230" r="26" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<text x="500" y="284" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">uranium-235 nuclei</text>
+</svg>

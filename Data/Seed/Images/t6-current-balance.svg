@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" role="img">
+<title>Front view of a top-pan balance reading 152.40 g. On the pan is a U-shaped steel cradle holding two magnets, N on the left and S on the right, facing each other. A copper rod passes through the gap between the magnets at right angles to the page; it is held in a clamp and does not touch the magnets.</title>
+<rect x="110" y="220" width="260" height="50" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="200" y="235" width="80" height="22" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="240" y="251" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">152.40 g</text>
+<rect x="150" y="208" width="180" height="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M170,208 L170,100 L190,100 L190,188 L290,188 L290,100 L310,100 L310,208 Z" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<rect x="190" y="110" width="22" height="55" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="268" y="110" width="22" height="55" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="201" y="142" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">N</text><text x="279" y="142" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">S</text>
+<circle cx="240" cy="138" r="6" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="240" y1="131" x2="240" y2="40" stroke="#000" stroke-width="1"/><text x="240" y="30" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">copper rod, held in a clamp, at right angles to the page</text>
+<line x1="198" y1="112" x2="130" y2="76" stroke="#000" stroke-width="1"/><line x1="282" y1="112" x2="350" y2="76" stroke="#000" stroke-width="1"/><text x="122" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">magnet</text><text x="358" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">magnet</text>
+<line x1="170" y1="170" x2="110" y2="150" stroke="#000" stroke-width="1"/><text x="60" y="146" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">steel cradle</text>
+<line x1="120" y1="270" x2="70" y2="290" stroke="#000" stroke-width="1"/><text x="20" y="304" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="start">top-pan balance</text>
+</svg>

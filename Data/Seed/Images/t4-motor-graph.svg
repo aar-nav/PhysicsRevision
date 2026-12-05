@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 445" width="470" height="445" role="img">
+<title>Graph of energy supplied to an electric motor in J against time in s. The points lie on a straight line through the origin, rising from 0 J at 0 s to 120 J at 12 s.</title>
+<rect width="470" height="445" fill="#fff"/>
+<path d="M76 30V390M82 30V390M88 30V390M94 30V390M106 30V390M112 30V390M118 30V390M124 30V390M136 30V390M142 30V390M148 30V390M154 30V390M166 30V390M172 30V390M178 30V390M184 30V390M196 30V390M202 30V390M208 30V390M214 30V390M226 30V390M232 30V390M238 30V390M244 30V390M256 30V390M262 30V390M268 30V390M274 30V390M286 30V390M292 30V390M298 30V390M304 30V390M316 30V390M322 30V390M328 30V390M334 30V390M346 30V390M352 30V390M358 30V390M364 30V390M376 30V390M382 30V390M388 30V390M394 30V390M406 30V390M412 30V390M418 30V390M424 30V390M70 36H430M70 42H430M70 48H430M70 54H430M70 66H430M70 72H430M70 78H430M70 84H430M70 96H430M70 102H430M70 108H430M70 114H430M70 126H430M70 132H430M70 138H430M70 144H430M70 156H430M70 162H430M70 168H430M70 174H430M70 186H430M70 192H430M70 198H430M70 204H430M70 216H430M70 222H430M70 228H430M70 234H430M70 246H430M70 252H430M70 258H430M70 264H430M70 276H430M70 282H430M70 288H430M70 294H430M70 306H430M70 312H430M70 318H430M70 324H430M70 336H430M70 342H430M70 348H430M70 354H430M70 366H430M70 372H430M70 378H430M70 384H430" stroke="#bfbfbf" stroke-width="0.5" fill="none" />
+<path d="M70 30V390M100 30V390M130 30V390M160 30V390M190 30V390M220 30V390M250 30V390M280 30V390M310 30V390M340 30V390M370 30V390M400 30V390M430 30V390M70 30H430M70 60H430M70 90H430M70 120H430M70 150H430M70 180H430M70 210H430M70 240H430M70 270H430M70 300H430M70 330H430M70 360H430M70 390H430" stroke="#8c8c8c" stroke-width="1" fill="none" />
+<path d="M70 30 V390 H430" stroke="#000" stroke-width="1.5" fill="none" />
+<text x="70" y="408" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">0</text>
+<text x="130" y="408" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">2</text>
+<text x="190" y="408" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">4</text>
+<text x="250" y="408" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">6</text>
+<text x="310" y="408" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">8</text>
+<text x="370" y="408" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">10</text>
+<text x="430" y="408" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">12</text>
+<text x="63" y="394" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">0</text>
+<text x="63" y="334" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">20</text>
+<text x="63" y="274" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">40</text>
+<text x="63" y="214" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">60</text>
+<text x="63" y="154" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">80</text>
+<text x="63" y="94" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">100</text>
+<text x="63" y="34" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">120</text>
+<text x="250" y="432" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000">time in s</text>
+<text x="22" y="210" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000" transform="rotate(-90 22 210)">energy supplied in J</text>
+<path d="M70 390 L430 30" stroke="#000" stroke-width="1.5" fill="none" />
+<path d="M66 386l8 8M66 394l8 -8M126 326l8 8M126 334l8 -8M186 266l8 8M186 274l8 -8M246 206l8 8M246 214l8 -8M306 146l8 8M306 154l8 -8M366 86l8 8M366 94l8 -8M426 26l8 8M426 34l8 -8" stroke="#000" stroke-width="1.2" fill="none" />
+</svg>

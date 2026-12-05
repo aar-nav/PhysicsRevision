@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 370" width="440" height="370" role="img">
+<title>Two plane mirrors joined at 90 degrees: mirror 1 horizontal along the bottom and mirror 2 vertical on the left, with hatching behind each. A ray from the upper right hits mirror 1 at an angle of incidence of 35 degrees to the dashed normal, reflects to mirror 2, and reflects again, leaving towards the upper right.</title>
+<defs><marker id="arr-t3-corner-reflector" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#000"/></marker></defs>
+<line x1="80" y1="330" x2="420" y2="330" stroke="#000" stroke-width="1.5"/>
+<line x1="80" y1="330" x2="80" y2="30" stroke="#000" stroke-width="1.5"/>
+<path d="M94,330l-10,14M108,330l-10,14M122,330l-10,14M136,330l-10,14M150,330l-10,14M164,330l-10,14M178,330l-10,14M192,330l-10,14M206,330l-10,14M220,330l-10,14M234,330l-10,14M248,330l-10,14M262,330l-10,14M276,330l-10,14M290,330l-10,14M304,330l-10,14M318,330l-10,14M332,330l-10,14M346,330l-10,14M360,330l-10,14M374,330l-10,14M388,330l-10,14M402,330l-10,14M416,330l-10,14M80,36l-14,10M80,50l-14,10M80,64l-14,10M80,78l-14,10M80,92l-14,10M80,106l-14,10M80,120l-14,10M80,134l-14,10M80,148l-14,10M80,162l-14,10M80,176l-14,10M80,190l-14,10M80,204l-14,10M80,218l-14,10M80,232l-14,10M80,246l-14,10M80,260l-14,10M80,274l-14,10M80,288l-14,10M80,302l-14,10M80,316l-14,10M80,330l-14,10" stroke="#000" stroke-width="1" fill="none"/>
+<line x1="366.3" y1="92.4" x2="200" y2="330" stroke="#000" stroke-width="1.5"/><line x1="366.3" y1="92.4" x2="283.2" y2="211.2" stroke="none" marker-end="url(#arr-t3-corner-reflector)"/>
+<line x1="200" y1="330" x2="80" y2="158.6" stroke="#000" stroke-width="1.5"/><line x1="200" y1="330" x2="140" y2="244.3" stroke="none" marker-end="url(#arr-t3-corner-reflector)"/>
+<line x1="80" y1="158.6" x2="171.8" y2="27.6" stroke="#000" stroke-width="1.5"/><line x1="80" y1="158.6" x2="125.9" y2="93.1" stroke="none" marker-end="url(#arr-t3-corner-reflector)"/>
+<line x1="200" y1="210" x2="200" y2="330" stroke="#000" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="80" y1="158.6" x2="190" y2="158.6" stroke="#000" stroke-width="1" stroke-dasharray="6 4"/>
+<path d="M200,286 A44,44 0 0 1 225.2,294" fill="none" stroke="#000" stroke-width="1"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#000">
+<text x="208" y="276" font-size="14">35°</text>
+<text x="330" y="356" font-size="14">mirror 1</text>
+<text x="90" y="355" font-size="14"></text>
+<text x="14" y="24" font-size="14">mirror 2</text>
+</g>
+</svg>

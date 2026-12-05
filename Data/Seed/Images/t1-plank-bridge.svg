@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" width="560" height="250" role="img">
+<title>A uniform plank 3.0 m long and of weight 120 N rests on supports P and Q at its ends. A box of weight 600 N sits on the plank 1.0 m from P.</title>
+<rect width="560" height="250" fill="#fff"/>
+<rect x="30" y="170" width="500" height="8" fill="#d9d9d9"/>
+<line x1="30" y1="170" x2="530" y2="170" stroke="#000" stroke-width="1.5"/>
+<rect x="74" y="120" width="412" height="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M80 132L66 170H94ZM480 132L466 170H494Z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="188" y="80" width="50" height="40" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="213" y="105" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">600 N</text>
+<path d="M238 92L262 76" stroke="#000" stroke-width="1"/>
+<text x="266" y="76" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">box</text>
+<text x="56" y="158" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">P</text>
+<text x="504" y="158" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">Q</text>
+<path d="M280 132V154" stroke="#000" stroke-width="1.5"/>
+<path d="M275 152L280 163L285 152Z" fill="#000"/>
+<text x="290" y="156" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">120 N</text>
+<path d="M80 52V118M213 52V78M80 182V228M480 182V228" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M80 60H213M80 220H480" stroke="#000" stroke-width="1"/>
+<path d="M80 60l8 -4v8zM213 60l-8 -4v8zM80 220l8 -4v8zM480 220l-8 -4v8z" fill="#000"/>
+<text x="146" y="50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">1.0 m</text>
+<text x="280" y="242" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">3.0 m</text>
+</svg>

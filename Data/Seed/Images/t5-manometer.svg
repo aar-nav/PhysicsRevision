@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 360" width="440" height="360" role="img">
+<title>A U-tube manometer containing water. One side is connected to the gas supply and the other side is open to the air. The water level on the open side is 12 cm higher than on the gas side.</title>
+<rect width="440" height="360" fill="#fff"/>
+<defs><marker id="t5man-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#000"/></marker></defs>
+<path d="M150 200 H170 V280 A40 40 0 0 0 250 280 V140 H270 V280 A60 60 0 0 1 150 280 Z" fill="#d9d9d9"/>
+<path d="M150 70 V280 A60 60 0 0 0 270 280 V60 M170 70 V280 A40 40 0 0 0 250 280 V60" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M150 200 H170 M250 140 H270" stroke="#000" stroke-width="1.5"/>
+<path d="M160 72 V30 H70" fill="none" stroke="#000" stroke-width="20"/>
+<path d="M160 74 V30 H70" fill="none" stroke="#fff" stroke-width="17"/>
+<rect x="40" y="18" width="30" height="24" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="20" y="66" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">gas supply</text>
+<path d="M55 54 L55 42" stroke="#000" stroke-width="1"/>
+<text x="260" y="48" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">open to the air</text>
+<path d="M100 140 H250 M100 200 H150" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M110 141 L110 199" stroke="#000" stroke-width="1" marker-start="url(#t5man-arr)" marker-end="url(#t5man-arr)"/>
+<text x="104" y="175" text-anchor="end" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000">12 cm</text>
+<path d="M262 250 L320 260" stroke="#000" stroke-width="1"/>
+<text x="324" y="264" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">water</text>
+<path d="M270 100 L320 110" stroke="#000" stroke-width="1"/>
+<text x="324" y="114" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">glass U-tube</text>
+</svg>

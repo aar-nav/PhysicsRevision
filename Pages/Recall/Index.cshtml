@@ -1,0 +1,61 @@
+@page
+@model PhysicsRevision.Pages.Recall.IndexModel
+@{
+    ViewData["Title"] = "Equations & definitions";
+}
+
+<div class="page-head">
+    <h1>Equations &amp; definitions</h1>
+    <p>Every equation and key definition from the specification. Practise with flashcards, test yourself with a quick quiz, or read the revision sheet.
+        Learn every equation off by heart: even the ones printed on the formula sheet are much quicker to use if you know them.
+        <span class="tag tag-p">Physics only</span> content only comes up on Paper 2.</p>
+</div>
+
+<form class="card stack" method="get" asp-page="/Recall/Practice">
+    <h2>Build a practice set</h2>
+    <div class="grid grid-2">
+        <label class="stack-sm">
+            <span class="muted small">Topic</span><br />
+            <select name="topic" class="select">
+                <option value="all">All topics</option>
+                @foreach (var t in Model.Topics)
+                {
+                    <option value="@t.Slug">@t.Number. @t.Name</option>
+                }
+            </select>
+        </label>
+        <label>
+            <span class="muted small">Include</span><br />
+            <select name="set" class="select">
+                <option value="both">Equations and definitions</option>
+                <option value="equations">Equations only</option>
+                <option value="definitions">Definitions only</option>
+            </select>
+        </label>
+    </div>
+    <label class="check"><input type="checkbox" name="p2" value="false" /> Leave out Physics-only (Paper 2) content</label>
+    <div class="btn-row">
+        <button class="btn btn-primary" type="submit" name="mode" value="cards">Flashcards</button>
+        <button class="btn" type="submit" name="mode" value="quiz">Quiz</button>
+    </div>
+</form>
+
+<div class="section-title"><h2>By topic</h2></div>
+<div class="grid grid-3">
+    @foreach (var t in Model.Topics)
+    {
+        <div class="card topic-card">
+            <h3><span class="topic-num">@t.Number</span>@t.Name</h3>
+            <p>
+                @if (t.Equations > 0) { <text>@t.Equations equations · </text> }
+                @t.Definitions definitions
+            </p>
+            <div class="btn-row">
+                <a class="btn btn-sm btn-primary" asp-page="/Recall/Practice" asp-route-topic="@t.Slug" asp-route-mode="cards">Flashcards</a>
+                <a class="btn btn-sm" asp-page="/Recall/Practice" asp-route-topic="@t.Slug" asp-route-mode="quiz">Quiz</a>
+                <a class="btn btn-sm" asp-page="/Recall/Sheet" asp-route-topic="@t.Slug">Sheet</a>
+            </div>
+        </div>
+    }
+</div>
+<p class="muted small" style="margin-top:20px"><a asp-page="/Recall/Sheet">View the full revision sheet for all topics →</a></p>

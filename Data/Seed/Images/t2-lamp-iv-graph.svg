@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340" role="img">
+<title>Graph of current against voltage for a filament lamp. The curve starts at the origin and gets less steep as voltage increases: 0.10 A at 1.0 V, 0.16 A at 2.0 V, 0.20 A at 3.0 V, 0.24 A at 4.0 V, 0.27 A at 5.0 V and 0.30 A at 6.0 V.</title>
+<g><line x1="70.0" y1="45" x2="70.0" y2="290" stroke="#8c8c8c" stroke-width="0.8"/>
+<line x1="82.0" y1="45" x2="82.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="94.0" y1="45" x2="94.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="106.0" y1="45" x2="106.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="118.0" y1="45" x2="118.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="130.0" y1="45" x2="130.0" y2="290" stroke="#8c8c8c" stroke-width="0.8"/>
+<line x1="142.0" y1="45" x2="142.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="154.0" y1="45" x2="154.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="166.0" y1="45" x2="166.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="178.0" y1="45" x2="178.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="190.0" y1="45" x2="190.0" y2="290" stroke="#8c8c8c" stroke-width="0.8"/>
+<line x1="202.0" y1="45" x2="202.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="214.0" y1="45" x2="214.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="226.0" y1="45" x2="226.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="238.0" y1="45" x2="238.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="250.0" y1="45" x2="250.0" y2="290" stroke="#8c8c8c" stroke-width="0.8"/>
+<line x1="262.0" y1="45" x2="262.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="274.0" y1="45" x2="274.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="286.0" y1="45" x2="286.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="298.0" y1="45" x2="298.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="310.0" y1="45" x2="310.0" y2="290" stroke="#8c8c8c" stroke-width="0.8"/>
+<line x1="322.0" y1="45" x2="322.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="334.0" y1="45" x2="334.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="346.0" y1="45" x2="346.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="358.0" y1="45" x2="358.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="370.0" y1="45" x2="370.0" y2="290" stroke="#8c8c8c" stroke-width="0.8"/>
+<line x1="382.0" y1="45" x2="382.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="394.0" y1="45" x2="394.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="406.0" y1="45" x2="406.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="418.0" y1="45" x2="418.0" y2="290" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="430.0" y1="45" x2="430.0" y2="290" stroke="#8c8c8c" stroke-width="0.8"/>
+<line x1="70" y1="290.0" x2="430" y2="290.0" stroke="#8c8c8c" stroke-width="0.8"/>
+<line x1="70" y1="283.0" x2="430" y2="283.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="276.0" x2="430" y2="276.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="269.0" x2="430" y2="269.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="262.0" x2="430" y2="262.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="255.0" x2="430" y2="255.0" stroke="#8c8c8c" stroke-width="0.8"/>
+<line x1="70" y1="248.0" x2="430" y2="248.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="241.0" x2="430" y2="241.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="234.0" x2="430" y2="234.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="227.0" x2="430" y2="227.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="220.0" x2="430" y2="220.0" stroke="#8c8c8c" stroke-width="0.8"/>
+<line x1="70" y1="213.0" x2="430" y2="213.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="206.0" x2="430" y2="206.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="199.0" x2="430" y2="199.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="192.0" x2="430" y2="192.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="185.0" x2="430" y2="185.0" stroke="#8c8c8c" stroke-width="0.8"/>
+<line x1="70" y1="178.0" x2="430" y2="178.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="171.0" x2="430" y2="171.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="164.0" x2="430" y2="164.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="157.0" x2="430" y2="157.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="150.0" x2="430" y2="150.0" stroke="#8c8c8c" stroke-width="0.8"/>
+<line x1="70" y1="143.0" x2="430" y2="143.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="136.0" x2="430" y2="136.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="129.0" x2="430" y2="129.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="122.0" x2="430" y2="122.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="115.0" x2="430" y2="115.0" stroke="#8c8c8c" stroke-width="0.8"/>
+<line x1="70" y1="108.0" x2="430" y2="108.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="101.0" x2="430" y2="101.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="94.0" x2="430" y2="94.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="87.0" x2="430" y2="87.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="80.0" x2="430" y2="80.0" stroke="#8c8c8c" stroke-width="0.8"/>
+<line x1="70" y1="73.0" x2="430" y2="73.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="66.0" x2="430" y2="66.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="59.0" x2="430" y2="59.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="52.0" x2="430" y2="52.0" stroke="#bfbfbf" stroke-width="0.4"/>
+<line x1="70" y1="45.0" x2="430" y2="45.0" stroke="#8c8c8c" stroke-width="0.8"/></g>
+<g stroke="#000" stroke-width="1.5" fill="none">
+<path d="M70,40 V290 H440"/>
+<path d="M70,290 C80,278.3 110,238.7 130,220 C150,201.3 170,189.7 190,178 C210,166.3 230,159.3 250,150 C270,140.7 290,130.2 310,122 C330,113.8 350,108 370,101 C390,94 420,83.5 430,80"/>
+</g>
+<g stroke="#000" stroke-width="1.2"><path d="M126,216 l8,8 M126,224 l8,-8"/><path d="M186,174 l8,8 M186,182 l8,-8"/><path d="M246,146 l8,8 M246,154 l8,-8"/><path d="M306,118 l8,8 M306,126 l8,-8"/><path d="M366,97 l8,8 M366,105 l8,-8"/><path d="M426,76 l8,8 M426,84 l8,-8"/></g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">
+<text x="70" y="308">0</text><text x="130" y="308">1.0</text><text x="190" y="308">2.0</text><text x="250" y="308">3.0</text><text x="310" y="308">4.0</text><text x="370" y="308">5.0</text><text x="430" y="308">6.0</text>
+<text x="250" y="330" font-size="14">voltage in V</text>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="end">
+<text x="62" y="294">0</text><text x="62" y="259">0.05</text><text x="62" y="224">0.10</text><text x="62" y="189">0.15</text><text x="62" y="154">0.20</text><text x="62" y="119">0.25</text><text x="62" y="84">0.30</text><text x="62" y="49">0.35</text>
+</g>
+<text x="16" y="168" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000" text-anchor="middle" transform="rotate(-90 16 168)">current in A</text>
+</svg>

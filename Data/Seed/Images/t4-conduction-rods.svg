@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 270" width="540" height="270" role="img">
+<title>Four rods of the same size, made of copper, aluminium, steel and glass, stick out from the side of a trough of hot water. A drawing pin is stuck with wax underneath each rod, 20 cm from the side of the trough.</title>
+<rect width="540" height="270" fill="#fff"/>
+<defs><marker id="t4cr-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker></defs>
+<path d="M32 60 H108 V218 H32 Z" fill="#d9d9d9"/>
+<path d="M30 40 V220 H110 V40" stroke="#000" stroke-width="1.5" fill="none" />
+<path d="M32 60 H108" stroke="#000" stroke-width="1" fill="none" />
+<rect x="70" y="80" width="370" height="8" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<ellipse cx="400" cy="91" rx="7" ry="4" fill="#d9d9d9" stroke="#000" stroke-width="1"/>
+<path d="M393 96 H407 M400 96 V89" stroke="#000" stroke-width="1.5" fill="none" />
+<text x="455" y="89" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">copper</text>
+<rect x="70" y="120" width="370" height="8" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<ellipse cx="400" cy="131" rx="7" ry="4" fill="#d9d9d9" stroke="#000" stroke-width="1"/>
+<path d="M393 136 H407 M400 136 V129" stroke="#000" stroke-width="1.5" fill="none" />
+<text x="455" y="129" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">aluminium</text>
+<rect x="70" y="160" width="370" height="8" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<ellipse cx="400" cy="171" rx="7" ry="4" fill="#d9d9d9" stroke="#000" stroke-width="1"/>
+<path d="M393 176 H407 M400 176 V169" stroke="#000" stroke-width="1.5" fill="none" />
+<text x="455" y="169" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">steel</text>
+<rect x="70" y="200" width="370" height="8" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<ellipse cx="400" cy="211" rx="7" ry="4" fill="#d9d9d9" stroke="#000" stroke-width="1"/>
+<path d="M393 216 H407 M400 216 V209" stroke="#000" stroke-width="1.5" fill="none" />
+<text x="455" y="209" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">glass</text>
+<path d="M110 25 V75 M400 25 V75" stroke="#000" stroke-width="1" fill="none" stroke-dasharray="4 3"/>
+<path d="M112 25 L398 25" stroke="#000" stroke-width="1" fill="none" marker-end="url(#t4cr-arr)" marker-start="url(#t4cr-arr)"/>
+<text x="255" y="18" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">20 cm</text>
+<text x="10" y="258" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">hot water</text>
+<path d="M40 246 L60 190" stroke="#000" stroke-width="1" fill="none" />
+<text x="320" y="258" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">wax</text>
+<path d="M345 248 L393 212" stroke="#000" stroke-width="1" fill="none" />
+<text x="420" y="258" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">drawing pin</text>
+<path d="M440 246 L403 217" stroke="#000" stroke-width="1" fill="none" />
+</svg>

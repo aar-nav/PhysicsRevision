@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 275" width="520" height="275" role="img">
+<title>A Leslie cube full of hot water. The front face is matt black and the right-hand face is shiny silver. An infrared detector on a stand points at the shiny silver face from a distance of 10 cm and is connected to a meter.</title>
+<rect width="520" height="275" fill="#fff"/>
+<defs><marker id="t4lc-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker></defs>
+<path d="M80 100 H200 V220 H80 Z" fill="#000"/>
+<path d="M80 100 H200 V220 H80 Z" stroke="#000" stroke-width="1.5" fill="none" />
+<path d="M80 100 L110 75 H230 L200 100 M200 220 L230 195 V75" stroke="#000" stroke-width="1.5" fill="none" />
+<ellipse cx="155" cy="87" rx="14" ry="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="310" y="128" width="70" height="20" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M380 138 H395 V200" stroke="#000" stroke-width="1.5" fill="none" />
+<path d="M395 200 V260 M370 260 H420" stroke="#000" stroke-width="1.5" fill="none" />
+<path d="M380 133 C420 133 410 110 430 110" stroke="#000" stroke-width="1" fill="none" />
+<rect x="430" y="90" width="70" height="50" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M445 130 A20 20 0 0 1 485 130 M465 130 L478 108" stroke="#000" stroke-width="1" fill="none" />
+<path d="M230 160 V245 M310 148 V245" stroke="#000" stroke-width="1" fill="none" stroke-dasharray="4 3"/>
+<path d="M232 240 L308 240" stroke="#000" stroke-width="1" fill="none" marker-end="url(#t4lc-arr)" marker-start="url(#t4lc-arr)"/>
+<text x="270" y="258" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">10 cm</text>
+<text x="20" y="50" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">hot water</text>
+<path d="M70 54 L145 86" stroke="#000" stroke-width="1" fill="none" />
+<text x="20" y="255" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">matt black face</text>
+<path d="M70 243 L110 210" stroke="#000" stroke-width="1" fill="none" />
+<text x="250" y="60" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">shiny silver face</text>
+<path d="M270 64 L222 120" stroke="#000" stroke-width="1" fill="none" />
+<text x="290" y="112" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">infrared detector</text>
+<path d="M330 116 L335 127" stroke="#000" stroke-width="1" fill="none" />
+<text x="445" y="80" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">meter</text>
+</svg>

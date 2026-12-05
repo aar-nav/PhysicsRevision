@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 320" width="540" height="320" role="img">
+<title>Geothermal power station. Cold water is pumped down one well to hot rocks deep underground. The water is heated as it flows through the hot rocks and rises up a second well as hot water and steam to a power station containing a turbine and generator on the surface.</title>
+<rect width="540" height="320" fill="#fff"/>
+<defs><marker id="t4gt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#000"/></marker></defs>
+<path d="M100 250 H440 V310 H100 Z" fill="#d9d9d9"/>
+<path d="M100 250 H440 V310 H100 Z" stroke="#000" stroke-width="1" fill="none" />
+<path d="M0 110 H200 M340 110 H540" stroke="#000" stroke-width="1.5" fill="none" />
+<path d="M10 110l-8 10M22 110l-8 10M34 110l-8 10M46 110l-8 10M58 110l-8 10M70 110l-8 10M82 110l-8 10M94 110l-8 10M106 110l-8 10M118 110l-8 10M130 110l-8 10M410 110l-8 10M422 110l-8 10M434 110l-8 10M446 110l-8 10M458 110l-8 10M470 110l-8 10M482 110l-8 10M494 110l-8 10M506 110l-8 10M518 110l-8 10M530 110l-8 10" stroke="#000" stroke-width="1" fill="none" />
+<path d="M145 110 V270 M155 110 V260 M385 110 V270 M395 110 V260" stroke="#000" stroke-width="1.5" fill="none" />
+<path d="M145 270 H155 V260 M385 270 H395 V260" stroke="#000" stroke-width="1" fill="none" />
+<rect x="200" y="40" width="140" height="70" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M395 110 V70 H340 M385 110 V80 H340 M200 70 H145 V110 M200 80 H155 V110" stroke="#000" stroke-width="1.5" fill="none" />
+<path d="M150 150 L150 220" stroke="#000" stroke-width="1.5" fill="none" marker-end="url(#t4gt-arr)"/>
+<path d="M390 220 L390 150" stroke="#000" stroke-width="1.5" fill="none" marker-end="url(#t4gt-arr)"/>
+<path d="M175 285 L360 285" stroke="#000" stroke-width="1" fill="none" stroke-dasharray="6 4" marker-end="url(#t4gt-arr)"/>
+<text x="270" y="30" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">power station (turbine and generator)</text>
+<text x="10" y="170" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">cold water</text>
+<text x="10" y="186" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">pumped down</text>
+<path d="M95 178 L143 185" stroke="#000" stroke-width="1" fill="none" />
+<text x="420" y="170" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">hot water and</text>
+<text x="420" y="186" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">steam rise up</text>
+<path d="M418 178 L397 185" stroke="#000" stroke-width="1" fill="none" />
+<text x="455" y="290" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">hot rocks</text>
+<path d="M453 286 L438 280" stroke="#000" stroke-width="1" fill="none" />
+<text x="10" y="96" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">ground</text>
+<path d="M30 100 L40 110" stroke="#000" stroke-width="1" fill="none" />
+</svg>

@@ -1,0 +1,242 @@
+using static PhysicsRevision.Data.Seed.Build;
+
+namespace PhysicsRevision.Data.Seed.Questions;
+
+public static class Topic5QuestionsMore1
+{
+    public static IEnumerable<Question> All() =>
+    [
+        Q(1, "Units on a weather station",
+            "A school weather station records the temperature, the pressure and the density of the air.",
+            Mcq("(a)", "Which of these is the unit of pressure?",
+                ["joule (J)", "newton (N)", "pascal (Pa)", "kilogram (kg)"], 'C',
+                "Pressure is measured in pascals (1 Pa = 1 N/m²). A is the unit of energy, B is the unit of force and D is the unit of mass."),
+            Mcq("(b)", "Which unit is used for density?",
+                ["kg/m²", "kg/m³", "N/m²", "m³/kg"], 'B',
+                "Density = mass ÷ volume, so the unit is kilograms per cubic metre (kg/m³). A divides by an area, not a volume. C is the unit of pressure. D is volume ÷ mass – the wrong way round."),
+            Calc("(c)", "At noon the air temperature is 22 °C.\n\nConvert this temperature to kelvin.", 1, "K",
+                M("22 + 273 = [[295 K]]")),
+            Calc("(d)", "High above the weather station the air temperature is 250 K.\n\nConvert this temperature to degrees Celsius.", 1, "°C",
+                M("250 − 273 = [[−23 °C]]", "the minus sign is needed; do not accept 23 °C")
+            ).Tip("Kelvin → Celsius: subtract 273. Celsius → kelvin: add 273."),
+            Part("(e)", "State the value of absolute zero in degrees Celsius.", 1,
+                M("[[−273 °C]]", "allow −273.15 °C; the minus sign is needed"))
+        ).Lv(Easy),
+
+        Q(2, "Particles in three states",
+            "The diagram shows the arrangement of the particles in a solid, a liquid and a gas. The boxes are labelled X, Y and Z.",
+            Mcq("(a)", "Which box shows the particles in a liquid?",
+                ["X", "Y", "Z", "none of them"], 'C',
+                "In a liquid the particles are close together (mostly touching) but in an irregular arrangement – box Z. X shows a gas (particles far apart). Y shows a solid (particles touching in a regular pattern)."),
+            Part("(b)", "Describe the arrangement of the particles in the solid.", 1,
+                M("Close together / touching in a [[regular]] pattern (in rows)", "both ideas needed: close together AND regular")),
+            Part("(c)", "Describe the motion of the particles in a gas.", 2,
+                M("They move [[randomly]] / in all directions"),
+                M("They move at high speed / quickly"),
+                M("They move in straight lines between collisions"),
+                M("They collide with each other and with the walls of the container")
+            ).Lead("Any two from:"),
+            Part("(d)", "Explain why a gas can be compressed (squashed) easily but a solid cannot.", 2,
+                M("Gas particles are [[far apart]] / have large spaces between them, so they can be pushed closer together"),
+                M("Solid particles are already touching / have no space to move closer together", "allow 'are very close together'"))
+        ).Img("t5-particle-boxes").Lv(Easy),
+
+        Q(1, "Density of a metal block",
+            "A student has a rectangular block of metal. The diagram shows the dimensions of the block.\n\nThe mass of the block is 420 g.",
+            Part("(a)", "Name a measuring instrument the student could use to measure the dimensions of the block.", 1,
+                M("[[ruler]]", "allow metre rule, vernier calipers or micrometer")),
+            Calc("(b)", "Calculate the volume of the block in cm³.", 1, "cm³",
+                M("5.0 × 4.0 × 2.0 = [[40 cm³]]")),
+            Part("(c)", "State the equation linking density, mass and volume.", 1,
+                M("density = mass ÷ volume", "allow ρ = m ÷ V; allow rearrangements")),
+            Calc("(d)", "Calculate the density of the metal in g/cm³.", 2, "g/cm³",
+                M("Substitution: density = 420 ÷ 40", "ECF from (b)"),
+                M("Evaluation: density = [[10.5 g/cm³]]", "allow full credit for correct answer with no working")),
+            Mcq("(e)", "The block is cut into two equal halves. What is the density of each half?",
+                ["5.25 g/cm³", "10.5 g/cm³", "21.0 g/cm³", "2.6 g/cm³"], 'B',
+                "Both the mass and the volume are halved, so mass ÷ volume stays the same. Density is a property of the material, not of the size of the piece. A, C and D wrongly change the density."
+            ).Tip("Density does not change when you cut an object up – the material is the same.")
+        ).Img("t5-block-dimensions").Lv(Easy),
+
+        Q(1, "Walking on snow",
+            "A hiker walks across deep, soft snow. The weight of the hiker is 720 N.",
+            Part("(a)", "State the equation linking pressure, force and area.", 1,
+                M("pressure = force ÷ area", "allow p = F ÷ A; allow rearrangements")),
+            Calc("(b)", "When the hiker stands in ordinary boots, the total area of the boots touching the snow is 0.040 m².\n\nCalculate the pressure the hiker exerts on the snow.", 2, "Pa",
+                M("Substitution: pressure = 720 ÷ 0.040"),
+                M("Evaluation: pressure = [[18 000 Pa]]", "allow 18 kPa; allow full credit for correct answer with no working")),
+            Calc("(c)", "The hiker puts on snowshoes. The total area touching the snow is now 0.24 m².\n\nCalculate the new pressure on the snow.", 1, "Pa",
+                M("720 ÷ 0.24 = [[3000 Pa]]")),
+            Part("(d)", "Explain why the hiker sinks less far into the snow when wearing snowshoes.", 2,
+                M("The weight (force) is the same but it is spread over a [[larger area]]"),
+                M("So the [[pressure]] on the snow is [[smaller]]", "do not accept 'less force'"))
+        ).Lv(Easy),
+
+        Q(1, "Absolute zero and the Kelvin scale",
+            "A sealed metal can contains air. The can is cooled in a freezer and then left to warm up in a room.",
+            Mcq("(a)", "Which word best describes how the molecules of air in the can move?",
+                ["randomly", "all in the same direction", "only up and down", "they do not move"], 'A',
+                "Gas molecules move randomly, in all directions, at high speed. They do not all move in one direction (B) or one line (C), and they are always moving above absolute zero (D)."),
+            Part("(b)", "Absolute zero is the lowest possible temperature.\n\nState what happens to the particles of a substance at absolute zero.", 1,
+                M("They have the [[lowest possible]] (zero) kinetic energy / they stop moving", "allow 'particles have no kinetic energy'")),
+            Part("(c)", "Explain why it is not possible to have a temperature lower than absolute zero.", 2,
+                M("Temperature depends on the average [[kinetic energy]] of the particles", "allow temperature is a measure of how fast the particles move"),
+                M("At absolute zero the kinetic energy cannot be reduced any further / the particles cannot move any slower")),
+            Calc("(d)", "The temperature of the room is 27 °C.\n\nConvert this temperature to kelvin.", 1, "K",
+                M("27 + 273 = [[300 K]]")),
+            Part("(e)", "Describe two features of the Kelvin temperature scale.", 2,
+                M("0 K is [[absolute zero]] (−273 °C)"),
+                M("A change of 1 K is the same size as a change of 1 °C", "allow 'the degrees are the same size'"),
+                M("There are no negative temperatures on the Kelvin scale"),
+                M("Temperature in K = temperature in °C + 273")
+            ).Lead("Any two from:")
+        ).Lv(Easy),
+
+        Q(2, "Evaporation, boiling and sweating",
+            "During a race, an athlete sweats. Sweat is mostly water. It evaporates from the athlete's skin.",
+            Part("(a)", "Describe what happens to the water particles when the sweat evaporates.", 2,
+                M("Particles at the [[surface]] of the liquid escape into the air"),
+                M("Only particles with enough energy (the fastest) can escape / overcome the attractive forces"),
+                M("In the gas, the particles are far apart and move randomly at high speed")
+            ).Lead("Any two from:"),
+            Part("(b)", "Give two differences between evaporation and boiling.", 2,
+                M("Evaporation happens at any temperature; boiling only happens at the [[boiling point]]"),
+                M("Evaporation happens only at the [[surface]]; boiling happens throughout the liquid (bubbles of gas form inside it)"),
+                M("Boiling is much faster than evaporation / boiling needs energy to be supplied continuously")
+            ).Lead("Any two from:").Tip("Give both sides of each difference – say what happens in evaporation AND in boiling."),
+            Part("(c)", "Explain how the evaporation of sweat cools the athlete.", 3,
+                M("The particles with the [[most energy]] (fastest) escape from the sweat"),
+                M("The [[average kinetic energy]] of the particles left behind decreases"),
+                M("So the temperature of the remaining sweat falls"),
+                M("Energy is then transferred from the (warmer) skin to the sweat, so the skin cools")
+            ).Lead("Any three from:"),
+            Part("(d)", "Sweat evaporates faster on a windy day.\n\nSuggest one other condition that would make the sweat evaporate faster.", 1,
+                M("A higher air (or skin) temperature / drier air (lower humidity) / a larger area of wet skin", "any one"))
+        ).Lv(Medium),
+
+        Q(2, "Specific heat capacity of water",
+            "A student uses the apparatus shown to find the specific heat capacity of water.",
+            Part("(a)", "Describe how the student should use this apparatus to find the specific heat capacity of water.", 4,
+                M("Measure the [[mass]] of the water using a balance", "allow find the mass of the empty beaker and the beaker with water and subtract"),
+                M("Record the starting temperature of the water"),
+                M("Reset the joulemeter to zero and switch on the heater"),
+                M("[[Stir]] the water while it is heated"),
+                M("After a temperature rise of about 20–30 °C, switch off and record the joulemeter reading and the highest temperature reached"),
+                M("Calculate c = energy ÷ (mass × temperature change)")
+            ).Lead("Any four from:"),
+            Calc("(b)", "The mass of the water is 0.50 kg. The joulemeter reading increases by 63 000 J. The temperature of the water rises from 18 °C to 48 °C.\n\nUse the formula<br><strong>ΔQ = m × c × ΔT</strong><br>to calculate the specific heat capacity of water.", 3, "J/kg °C",
+                M("Temperature change: ΔT = 48 − 18 = [[30 °C]]"),
+                M("Substitution: 63 000 = 0.50 × c × 30"),
+                M("Rearrangement and evaluation: c = 63 000 ÷ 15 = [[4200 J/kg °C]]", "allow full credit for correct answer with no working")),
+            Part("(c)", "Suggest why the student stirs the water.", 1,
+                M("So that all the water is at the [[same temperature]] / the thermometer reads the average temperature")),
+            Mcq("(d)", "The student repeats the experiment with 0.50 kg of copper instead of water. Copper has a much lower specific heat capacity than water. The same amount of energy is supplied.\n\nWhich statement is correct?",
+                ["the copper has a smaller temperature rise than the water",
+                 "the copper has a larger temperature rise than the water",
+                 "the copper and the water have the same temperature rise",
+                 "the temperature of the copper does not change"], 'B',
+                "ΔT = ΔQ ÷ (m × c). With the same energy and mass, a smaller c gives a larger temperature rise. A is the wrong way round; C would only be true if the specific heat capacities were equal; D is wrong because the energy raises the copper's temperature.")
+        ).Img("t5-shc-water-apparatus").Lv(Medium),
+
+        Q(1, "Compressing air in a syringe",
+            "A student traps some air in a syringe. The syringe is connected to a pressure gauge.\n\nThe student pushes the plunger in slowly and records the pressure of the air for different volumes. The temperature of the air stays constant.\n\nThe graph shows the results.",
+            Part("(a)", "Suggest why the student pushes the plunger in slowly.", 1,
+                M("So that the [[temperature]] of the air stays constant", "allow so the air has time to return to room temperature")),
+            Part("(b)", "Use the graph to find the pressure of the air when its volume is 24 cm³.", 1,
+                M("[[100 kPa]]", "allow 98–102 kPa")),
+            Part("(c)", "Use two points from the graph to show that the results obey the relationship p<sub>1</sub> × V<sub>1</sub> = p<sub>2</sub> × V<sub>2</sub>.", 2,
+                M("Calculates p × V for one point, e.g. 240 × 10 = 2400 (kPa cm³)"),
+                M("Calculates p × V for a second point, e.g. 60 × 40 = 2400, and states that the two products are the [[same]]", "any two plotted points may be used, e.g. 120 × 20 or 80 × 30")),
+            Calc("(d)", "The student keeps pushing the plunger until the volume of the air is 8.0 cm³.\n\nUse the formula<br><strong>p<sub>1</sub> × V<sub>1</sub> = p<sub>2</sub> × V<sub>2</sub></strong><br>to calculate the new pressure of the air.", 2, "kPa",
+                M("Substitution: e.g. 120 × 20 = p<sub>2</sub> × 8.0", "any point from the graph may be used"),
+                M("Evaluation: p<sub>2</sub> = [[300 kPa]]", "allow full credit for correct answer with no working")),
+            Part("(e)", "Explain, in terms of molecules, why the pressure of the air increases when its volume decreases at constant temperature.", 4,
+                M("The same number of molecules are in a [[smaller volume]] (more molecules in each cm³)"),
+                M("The molecules hit the walls [[more often]] / more collisions per second"),
+                M("The temperature is constant, so the average speed (kinetic energy) of the molecules does not change"),
+                M("So each collision exerts the same force as before"),
+                M("A larger total [[force]] acts on each unit of area of the wall, so the pressure is greater")
+            ).Lead("Any four from:").Tip("At constant temperature the molecules do NOT move faster – the pressure rises only because collisions happen more often.")
+        ).Img("t5-boyle-graph").Lv(Hard),
+
+        Q(2, "Cooling curve of stearic acid",
+            "A student heats some solid stearic acid in a boiling tube until it has all melted. She then lets it cool and measures its temperature every minute.\n\nThe graph shows her results.",
+            Part("(a)", "Describe how the student could obtain these results.", 4,
+                M("Heat the boiling tube of stearic acid in a beaker of hot water (water bath) until it has all melted"),
+                M("Place a [[thermometer]] in the stearic acid"),
+                M("Take the tube out of the hot water and stand it in a rack (or an empty beaker) to cool"),
+                M("Start a [[stopwatch]] and record the temperature every minute", "allow every 30 seconds"),
+                M("Keep taking readings until the stearic acid has solidified and cooled well below its melting point"),
+                M("Plot a graph of temperature against time")
+            ).Lead("Any four from:"),
+            Part("(b)", "Use the graph to determine the melting point of stearic acid.", 1,
+                M("[[70 °C]]", "allow 69–71 °C")),
+            Calc("(c)", "Calculate the average rate of cooling, in °C per minute, during the first 2 minutes.", 2, "°C/min",
+                M("Substitution: (82 − 74) ÷ 2"),
+                M("Evaluation: rate of cooling = [[4.0 °C/min]]", "allow 4 °C/min")),
+            Part("(d)", "Between 4 minutes and 10 minutes the temperature stays constant, even though the stearic acid is still transferring energy to the surroundings.\n\nExplain why.", 3,
+                M("The stearic acid is [[changing state]] from liquid to solid (freezing / solidifying)"),
+                M("Attractive forces pull the particles into fixed positions / bonds form between the particles"),
+                M("This [[releases energy]], which replaces the energy transferred to the surroundings"),
+                M("So the average kinetic energy of the particles (the temperature) stays the same")
+            ).Lead("Any three from:"),
+            Part("(e)", "After 10 minutes the graph becomes less steep.\n\nExplain why.", 2,
+                M("The temperature difference between the stearic acid and the surroundings gets [[smaller]]"),
+                M("So energy is transferred to the surroundings more slowly / the rate of cooling decreases"))
+        ).Img("t5-cooling-curve").Lv(Hard),
+
+        Q(1, "Finding absolute zero with a flask of air",
+            "A student uses the apparatus shown to investigate how the pressure of a fixed mass of air changes with temperature when its volume is kept constant.\n\nHe heats the water and records the pressure at different temperatures. The table shows his results.\n\n<table><tr><th>temperature in °C</th><td>0</td><td>20</td><td>40</td><td>60</td><td>80</td><td>100</td></tr><tr><th>pressure in kPa</th><td>91.0</td><td>97.7</td><td>104.3</td><td>108.0</td><td>117.7</td><td>124.3</td></tr></table>",
+            Part("(a)", "Explain why the tube between the flask and the pressure gauge should be as short as possible.", 2,
+                M("The air in the tube is [[not in the water]] / is not at the temperature of the water"),
+                M("So less of the air is at a different temperature from the thermometer reading", "allow so (almost) all of the air is at the temperature of the water")),
+            Part("(b)", "The graph shows the student's results.\n\nIdentify the anomalous result and suggest a reason for it.", 2,
+                M("The reading at [[60 °C]] (108.0 kPa) – the pressure is too low"),
+                M("The reading was taken before the air in the flask had reached the temperature of the water", "allow the water was not stirred; allow the gauge was misread")
+            ).Img("t5-pressure-temp-graph"),
+            Part("(c)", "The student extended his line of best fit (shown dashed) back to where the pressure would be zero.\n\nUse the graph to estimate the value of absolute zero in °C.", 1,
+                M("[[−273 °C]]", "allow −265 °C to −280 °C")),
+            Part("(d)", "Explain, in terms of molecules, why the pressure of the air increases as its temperature increases at constant volume.", 4,
+                M("At a higher temperature the molecules have a greater average [[kinetic energy]] / move faster"),
+                M("The molecules hit the walls of the flask [[more often]]"),
+                M("Each collision is harder / exerts a [[larger force]]"),
+                M("So the total force on the walls increases"),
+                M("The area of the walls is the same, so pressure (= force ÷ area) increases")
+            ).Lead("Any four from:"),
+            Part("(e)", "Explain why there is an absolute zero of temperature.", 2,
+                M("As the temperature falls the molecules move more slowly / have less kinetic energy, so the pressure falls"),
+                M("At absolute zero the molecules have the [[minimum]] (zero) kinetic energy and cannot slow down any more, so no lower temperature is possible", "allow the pressure cannot fall below zero")),
+            Calc("(f)", "The student repeats the experiment with a different amount of air in the same flask. At 27 °C the pressure of the air is 100 kPa.\n\nUse the formula<br><strong>p<sub>1</sub> ÷ T<sub>1</sub> = p<sub>2</sub> ÷ T<sub>2</sub></strong><br>to calculate the temperature, in °C, at which the pressure would be 150 kPa.", 3, "°C",
+                M("Converts to kelvin: T<sub>1</sub> = 27 + 273 = [[300 K]]"),
+                M("Substitution and rearrangement: T<sub>2</sub> = 150 × 300 ÷ 100 = 450 K"),
+                M("Evaluation: 450 − 273 = [[177 °C]]", "450 (not converted back to °C) scores 2 marks; using 27 °C in the formula gives 40.5 °C and scores 0")
+            ).Tip("Work in kelvin, then convert back to °C at the very end if the question asks for °C.")
+        ).Img("t5-gas-temp-apparatus").Lv(VeryHard),
+
+        Q(2, "Efficiency of an electric kettle",
+            "An electric kettle has a power of 2.2 kW and is connected to the 230 V mains supply.\n\nA student fills the kettle with 1.5 litres of water at 15 °C. The kettle takes 4 minutes 30 seconds to heat the water to 100 °C.\n\nDensity of water = 1000 kg/m³<br>Specific heat capacity of water = 4200 J/kg °C<br>1 litre = 1000 cm³",
+            Calc("(a)", "Calculate the current in the kettle.", 2, "A",
+                M("Substitution: 2200 = I × 230", "you must recall power = current × voltage; 2.2 kW = 2200 W"),
+                M("Evaluation: I = [[9.6 A]]", "allow 9.57 A; 0.0096 A (power not converted) scores 1 mark")),
+            Calc("(b)", "Show that the mass of water in the kettle is 1.5 kg.", 2, null,
+                M("Unit conversion: 1.5 litres = 1500 cm³ = [[0.0015 m³]]"),
+                M("mass = density × volume = 1000 × 0.0015 = 1.5 (kg)", "you must recall density = mass ÷ volume")),
+            Calc("(c)", "Calculate the energy needed to raise the temperature of the water from 15 °C to 100 °C.\n\nUse the formula<br><strong>ΔQ = m × c × ΔT</strong>", 2, "J",
+                M("Substitution: ΔQ = 1.5 × 4200 × 85", "ΔT = 100 − 15 = 85 °C"),
+                M("Evaluation: ΔQ = [[535 500 J]]", "allow 5.4 × 10⁵ J or 540 000 J")),
+            Calc("(d)", "Calculate the efficiency of the kettle.", 3, null,
+                M("Energy supplied: E = P × t = 2200 × 270 = [[594 000 J]]", "4 min 30 s = 270 s; you must recall energy transferred = power × time"),
+                M("Substitution: efficiency = useful energy ÷ total energy supplied = 535 500 ÷ 594 000", "ECF from (c)"),
+                M("Evaluation: efficiency = [[0.90]] or [[90%]]", "allow 0.9 or 90.2%")
+            ).Tip("Convert minutes and seconds to seconds only (4 × 60 + 30 = 270 s) before using E = P × t."),
+            Part("(e)", "Suggest one reason why the efficiency of the kettle is less than 100%.", 1,
+                M("Energy heats the kettle itself (element, body) / energy is transferred to the surrounding air / some water evaporates", "any one")),
+            Part("(f)", "The student leaves the kettle switched on after the water reaches 100 °C, so the water boils.\n\nDescribe what happens to the water particles while the water boils.", 2,
+                M("Particles gain enough energy to [[overcome the forces]] of attraction between them"),
+                M("Particles escape from all through the liquid, forming bubbles of gas (steam)"),
+                M("In the steam the particles are far apart and move randomly at high speed"),
+                M("The energy increases the potential energy of the particles, not their kinetic energy, so the temperature stays at 100 °C")
+            ).Lead("Any two from:")
+        ).Lv(VeryHard),
+    ];
+}

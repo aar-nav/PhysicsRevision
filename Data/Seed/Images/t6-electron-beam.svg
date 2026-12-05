@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" width="480" height="250" role="img">
+<title>A beam of electrons from an electron gun enters a region where the magnetic field points into the page, shown by crosses. Three possible paths are drawn: A curves upwards, B goes straight on, C curves downwards.</title>
+<rect x="200" y="40" width="220" height="180" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5,4"/>
+<path d="M220,58 L228,66 M228,58 L220,66" stroke="#000" stroke-width="1"/>
+<path d="M220,94 L228,102 M228,94 L220,102" stroke="#000" stroke-width="1"/>
+<path d="M220,130 L228,138 M228,130 L220,138" stroke="#000" stroke-width="1"/>
+<path d="M220,166 L228,174 M228,166 L220,174" stroke="#000" stroke-width="1"/>
+<path d="M220,202 L228,210 M228,202 L220,210" stroke="#000" stroke-width="1"/>
+<path d="M256,58 L264,66 M264,58 L256,66" stroke="#000" stroke-width="1"/>
+<path d="M256,94 L264,102 M264,94 L256,102" stroke="#000" stroke-width="1"/>
+<path d="M256,130 L264,138 M264,130 L256,138" stroke="#000" stroke-width="1"/>
+<path d="M256,166 L264,174 M264,166 L256,174" stroke="#000" stroke-width="1"/>
+<path d="M256,202 L264,210 M264,202 L256,210" stroke="#000" stroke-width="1"/>
+<path d="M292,58 L300,66 M300,58 L292,66" stroke="#000" stroke-width="1"/>
+<path d="M292,94 L300,102 M300,94 L292,102" stroke="#000" stroke-width="1"/>
+<path d="M292,130 L300,138 M300,130 L292,138" stroke="#000" stroke-width="1"/>
+<path d="M292,166 L300,174 M300,166 L292,174" stroke="#000" stroke-width="1"/>
+<path d="M292,202 L300,210 M300,202 L292,210" stroke="#000" stroke-width="1"/>
+<path d="M328,58 L336,66 M336,58 L328,66" stroke="#000" stroke-width="1"/>
+<path d="M328,94 L336,102 M336,94 L328,102" stroke="#000" stroke-width="1"/>
+<path d="M328,130 L336,138 M336,130 L328,138" stroke="#000" stroke-width="1"/>
+<path d="M328,166 L336,174 M336,166 L328,174" stroke="#000" stroke-width="1"/>
+<path d="M328,202 L336,210 M336,202 L328,210" stroke="#000" stroke-width="1"/>
+<path d="M364,58 L372,66 M372,58 L364,66" stroke="#000" stroke-width="1"/>
+<path d="M364,94 L372,102 M372,94 L364,102" stroke="#000" stroke-width="1"/>
+<path d="M364,130 L372,138 M372,130 L364,138" stroke="#000" stroke-width="1"/>
+<path d="M364,166 L372,174 M372,166 L364,174" stroke="#000" stroke-width="1"/>
+<path d="M364,202 L372,210 M372,202 L364,210" stroke="#000" stroke-width="1"/>
+<path d="M400,58 L408,66 M408,58 L400,66" stroke="#000" stroke-width="1"/>
+<path d="M400,94 L408,102 M408,94 L400,102" stroke="#000" stroke-width="1"/>
+<path d="M400,130 L408,138 M408,130 L400,138" stroke="#000" stroke-width="1"/>
+<path d="M400,166 L408,174 M408,166 L400,174" stroke="#000" stroke-width="1"/>
+<path d="M400,202 L408,210 M408,202 L400,210" stroke="#000" stroke-width="1"/>
+<rect x="30" y="118" width="60" height="24" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<line x1="90" y1="130" x2="200" y2="130" stroke="#000" stroke-width="1.5"/><polygon points="0,0 -8,-4.0 -8,4.0" fill="#000" transform="translate(150,130) rotate(0)"/>
+<path d="M200,130 Q300,130 395,48" fill="none" stroke="#000" stroke-width="1.5"/>
+<line x1="200" y1="130" x2="420" y2="130" stroke="#000" stroke-width="1.5"/>
+<path d="M200,130 Q300,130 395,212" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="432" y="50" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="start">A</text><text x="432" y="135" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="start">B</text><text x="432" y="218" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="start">C</text>
+<text x="60" y="165" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">electron gun</text><text x="145" y="120" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">electrons</text>
+<text x="310" y="28" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle">magnetic field into the page</text>
+</svg>

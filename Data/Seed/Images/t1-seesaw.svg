@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" width="560" height="250" role="img">
+<title>A uniform seesaw balanced on a pivot at its centre. Child X, weight 300 N, sits 1.6 m to the left of the pivot. Child Y, weight 400 N, sits a distance d to the right of the pivot.</title>
+<rect width="560" height="250" fill="#fff"/>
+<rect x="30" y="170" width="500" height="8" fill="#d9d9d9"/>
+<line x1="30" y1="170" x2="530" y2="170" stroke="#000" stroke-width="1.5"/>
+<rect x="60" y="120" width="440" height="10" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M280 130L266 170H294Z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="104" y="86" width="32" height="34" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="384" y="86" width="32" height="34" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M120 30V76M400 30V76" stroke="#000" stroke-width="1.5"/>
+<path d="M115 74L120 85L125 74ZM395 74L400 85L405 74Z" fill="#000"/>
+<text x="130" y="52" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">300 N</text>
+<text x="410" y="52" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">400 N</text>
+<path d="M104 100L70 80M416 100L450 80M287 150L320 150" stroke="#000" stroke-width="1"/>
+<text x="66" y="78" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">child X</text>
+<text x="454" y="78" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">child Y</text>
+<text x="324" y="154" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">pivot</text>
+<path d="M120 134V218M280 182V218M400 134V218" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M120 210H400" stroke="#000" stroke-width="1"/>
+<path d="M120 210l8 -4v8zM280 210l-8 -4v8zM280 210l8 -4v8zM400 210l-8 -4v8z" fill="#000"/>
+<text x="200" y="234" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">1.6 m</text>
+<text x="340" y="234" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" font-style="italic">d</text>
+</svg>

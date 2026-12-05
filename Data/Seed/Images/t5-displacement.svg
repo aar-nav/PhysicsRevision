@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 305" width="480" height="305" role="img">
+<title>Two measuring cylinders marked in cm³. Before: water level at 40 cm³. After the pebble is added: water level at 60 cm³ with the pebble at the bottom.</title>
+<rect width="480" height="305" fill="#fff"/>
+<rect x="110" y="180" width="60" height="80" fill="#d9d9d9"/>
+<path d="M110 50 V262 H170 V50" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M95 262 H185 V270 H95 Z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M110 250h5M110 240h9M110 230h5M110 220h14M110 210h5M110 200h9M110 190h5M110 180h14M110 170h5M110 160h9M110 150h5M110 140h14M110 130h5M110 120h9M110 110h5M110 100h14M110 90h5M110 80h9M110 70h5M110 60h14" stroke="#000" stroke-width="1"/>
+<text x="104" y="224" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">20</text>
+<text x="104" y="184" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">40</text>
+<text x="104" y="144" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">60</text>
+<text x="104" y="104" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">80</text>
+<text x="104" y="64" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">100</text>
+<path d="M110 180h60" stroke="#000" stroke-width="1.5"/>
+<text x="104" y="38" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">cm³</text>
+<text x="140" y="292" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000">before</text>
+<rect x="300" y="140" width="60" height="120" fill="#d9d9d9"/>
+<path d="M300 50 V262 H360 V50" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M285 262 H375 V270 H285 Z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M300 250h5M300 240h9M300 230h5M300 220h14M300 210h5M300 200h9M300 190h5M300 180h14M300 170h5M300 160h9M300 150h5M300 140h14M300 130h5M300 120h9M300 110h5M300 100h14M300 90h5M300 80h9M300 70h5M300 60h14" stroke="#000" stroke-width="1"/>
+<text x="294" y="224" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">20</text>
+<text x="294" y="184" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">40</text>
+<text x="294" y="144" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">60</text>
+<text x="294" y="104" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">80</text>
+<text x="294" y="64" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">100</text>
+<path d="M300 140h60" stroke="#000" stroke-width="1.5"/>
+<text x="294" y="38" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">cm³</text>
+<text x="330" y="292" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000">after adding the pebble</text>
+<path d="M314 258 Q318 238 334 240 Q350 236 346 252 Q344 260 330 259 Z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M406 236 L345 246" stroke="#000" stroke-width="1"/>
+<text x="410" y="240" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">pebble</text>
+<path d="M170 190 L200 200" stroke="#000" stroke-width="1"/>
+<text x="204" y="205" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">water</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" role="img">
+<title>Sankey diagram drawn on a grid of small squares. The electrical energy input arrow is 10 small squares wide. It splits into a light arrow 2 squares wide, which continues straight on, and a thermal energy (wasted) arrow 8 squares wide, which bends downwards.</title>
+<rect width="480" height="300" fill="#fff"/>
+<path d="M50 20V290M60 20V290M70 20V290M80 20V290M100 20V290M110 20V290M120 20V290M130 20V290M150 20V290M160 20V290M170 20V290M180 20V290M200 20V290M210 20V290M220 20V290M230 20V290M250 20V290M260 20V290M270 20V290M280 20V290M300 20V290M310 20V290M320 20V290M330 20V290M350 20V290M360 20V290M370 20V290M380 20V290M400 20V290M410 20V290M420 20V290M430 20V290M40 30H440M40 40H440M40 50H440M40 60H440M40 80H440M40 90H440M40 100H440M40 110H440M40 130H440M40 140H440M40 150H440M40 160H440M40 180H440M40 190H440M40 200H440M40 210H440M40 230H440M40 240H440M40 250H440M40 260H440M40 280H440M40 290H440" stroke="#bfbfbf" stroke-width="0.5" fill="none" />
+<path d="M40 20V290M90 20V290M140 20V290M190 20V290M240 20V290M290 20V290M340 20V290M390 20V290M440 20V290M40 20H440M40 70H440M40 120H440M40 170H440M40 220H440M40 270H440" stroke="#8c8c8c" stroke-width="1" fill="none" />
+<path d="M40 100 H390 V92 L415 110 L390 128 V120 H200 A100 100 0 0 1 300 220 V260 H310 L260 285 L210 260 H220 V220 A20 20 0 0 0 200 200 H40 Z" stroke="#000" stroke-width="1.5" fill="none" />
+<rect x="48" y="143" width="116" height="16" fill="#fff"/><text x="50" y="155" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">electrical energy</text>
+<rect x="298" y="76" width="36" height="16" fill="#fff"/><text x="300" y="88" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">light</text>
+<rect x="316" y="233" width="156" height="16" fill="#fff"/><text x="318" y="245" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">thermal energy (wasted)</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 310" width="620" height="310" role="img">
+<title>Left: a brass block hangs on a thread in a beaker of boiling water on a heater. Arrow: transfer quickly. Right: the block is at the bottom of a polystyrene cup of cold water with a lid and a thermometer.</title>
+<rect width="620" height="310" fill="#fff"/>
+<defs><marker id="t5mix-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#000"/></marker></defs>
+<rect x="40" y="130" width="160" height="130" fill="#d9d9d9"/>
+<path d="M40 100 V260 H200 V100" fill="none" stroke="#000" stroke-width="1.5"/>
+<rect x="30" y="262" width="180" height="14" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M120 50 V200" stroke="#000" stroke-width="1"/>
+<rect x="102" y="200" width="36" height="30" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M124 80 L150 70" stroke="#000" stroke-width="1"/>
+<text x="154" y="74" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">thread</text>
+<path d="M60 160 L40 70" stroke="#000" stroke-width="1"/>
+<text x="10" y="64" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">boiling water</text>
+<text x="120" y="296" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">heater</text>
+<path d="M225 170 H325" stroke="#000" stroke-width="1.5" marker-end="url(#t5mix-arr)"/>
+<text x="275" y="160" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">transfer quickly</text>
+<path d="M365 140 H495 L482 258 H378 Z" fill="#d9d9d9"/>
+<path d="M360 110 L375 262 H485 L500 110" fill="none" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M365 140 H495" stroke="#000" stroke-width="1.5"/>
+<rect x="352" y="100" width="156" height="10" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M455 40 V236" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+<path d="M455 40 V236" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<circle cx="455" cy="242" r="7" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="395" y="228" width="36" height="30" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M460 60 L490 50" stroke="#000" stroke-width="1"/>
+<text x="494" y="54" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">thermometer</text>
+<path d="M505 105 L525 95" stroke="#000" stroke-width="1"/>
+<text x="529" y="99" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">lid</text>
+<path d="M495 200 L525 200" stroke="#000" stroke-width="1"/>
+<text x="529" y="204" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">cold water</text>
+<path d="M488 245 L525 255" stroke="#000" stroke-width="1"/>
+<text x="529" y="259" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">polystyrene</text>
+<text x="529" y="274" text-anchor="start" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">cup</text>
+<path d="M400 243 L345 290" stroke="#000" stroke-width="1"/>
+<text x="340" y="296" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">brass block</text>
+</svg>

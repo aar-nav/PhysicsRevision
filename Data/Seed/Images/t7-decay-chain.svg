@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" width="520" height="440" role="img">
+<title>Graph of neutron number N (134 to 144) against proton number Z (86 to 92). Five nuclei are marked: P at Z 90, N 142; Q at Z 88, N 140; R at Z 89, N 139; S at Z 90, N 138; T at Z 88, N 136. Arrows show the decays P to Q, Q to R, R to S and S to T.</title>
+<rect width="520" height="440" fill="#fff"/>
+<path d="M90 380V60M150 380V60M210 380V60M270 380V60M330 380V60M390 380V60M450 380V60M90 380H450M90 348H450M90 316H450M90 284H450M90 252H450M90 220H450M90 188H450M90 156H450M90 124H450M90 92H450M90 60H450" stroke="#bfbfbf" stroke-width="1" fill="none"/>
+<path d="M90 52V380H458" stroke="#000" stroke-width="1.5" fill="none"/>
+<text x="90" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">86</text>
+<text x="150" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">87</text>
+<text x="210" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">88</text>
+<text x="270" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">89</text>
+<text x="330" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">90</text>
+<text x="390" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">91</text>
+<text x="450" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">92</text>
+<text x="82" y="385" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">134</text>
+<text x="82" y="321" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">136</text>
+<text x="82" y="257" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">138</text>
+<text x="82" y="193" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">140</text>
+<text x="82" y="129" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">142</text>
+<text x="82" y="65" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">144</text>
+<text x="270" y="424" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">proton number Z</text>
+<text transform="translate(40 220) rotate(-90)" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">neutron number N</text>
+<path d="M322.1 128.2L217.9 183.8" stroke="#000" stroke-width="1.5" fill="none"/>
+<path d="M217.9 183.8L226.7 183.2L223.3 176.8z" fill="#000"/>
+<path d="M217.9 192.2L262.1 215.8" stroke="#000" stroke-width="1.5" fill="none"/>
+<path d="M262.1 215.8L256.7 208.8L253.3 215.2z" fill="#000"/>
+<path d="M277.9 224.2L322.1 247.8" stroke="#000" stroke-width="1.5" fill="none"/>
+<path d="M322.1 247.8L316.7 240.8L313.3 247.2z" fill="#000"/>
+<path d="M322.1 256.2L217.9 311.8" stroke="#000" stroke-width="1.5" fill="none"/>
+<path d="M217.9 311.8L226.7 311.2L223.3 304.8z" fill="#000"/>
+<circle cx="330" cy="124" r="5" fill="#000"/>
+<text x="340" y="116" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000" font-weight="bold">P</text>
+<circle cx="210" cy="188" r="5" fill="#000"/>
+<text x="186" y="208" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000" font-weight="bold">Q</text>
+<circle cx="270" cy="220" r="5" fill="#000"/>
+<text x="280" y="212" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000" font-weight="bold">R</text>
+<circle cx="330" cy="252" r="5" fill="#000"/>
+<text x="340" y="244" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000" font-weight="bold">S</text>
+<circle cx="210" cy="316" r="5" fill="#000"/>
+<text x="186" y="336" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000" font-weight="bold">T</text>
+</svg>

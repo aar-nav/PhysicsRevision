@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 400" width="440" height="400" role="img">
+<title>Diagram, not to scale, of two satellites in circular orbits around the Earth. Satellite A is in a low orbit of radius 7.0 × 10^6 m. Satellite B is in a much larger geostationary orbit of radius 4.2 × 10^7 m. Both satellites move anticlockwise.</title>
+<defs><marker id="t8so-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker></defs>
+<rect width="440" height="400" fill="#fff"/>
+<circle cx="210" cy="200" r="45" fill="none" stroke="#000" stroke-width="1.5"/>
+<circle cx="210" cy="200" r="80" fill="none" stroke="#000" stroke-width="1"/>
+<circle cx="210" cy="200" r="165" fill="none" stroke="#000" stroke-width="1"/>
+<circle cx="210" cy="200" r="2" fill="#000"/>
+<rect x="271" y="151" width="12" height="12" fill="#fff" stroke="#000" stroke-width="1.5" transform="rotate(30 277 157)"/>
+<rect x="346" y="111" width="14" height="14" fill="#fff" stroke="#000" stroke-width="1.5" transform="rotate(20 353 118)"/>
+<line x1="210" y1="200" x2="269" y2="162" stroke="#000" stroke-width="1" marker-start="url(#t8so-ah)" marker-end="url(#t8so-ah)"/>
+<line x1="210" y1="200" x2="210" y2="37" stroke="#000" stroke-width="1" marker-start="url(#t8so-ah)" marker-end="url(#t8so-ah)"/>
+<path d="M286,223 A80,80 0 0 0 288,182" fill="none" stroke="#000" stroke-width="1.5" marker-end="url(#t8so-ah)"/>
+<path d="M98,322 A165,165 0 0 0 150,354" fill="none" stroke="#000" stroke-width="1.5" marker-end="url(#t8so-ah)"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">
+<text x="190" y="235">Earth</text>
+<text x="290" y="144">satellite A</text>
+<text x="364" y="106">satellite B</text>
+<text x="216" y="110">4.2 × 10<tspan dy="-5" font-size="10">7</tspan><tspan dy="5"> m</tspan></text>
+<text x="300" y="252">7.0 × 10<tspan dy="-5" font-size="10">6</tspan><tspan dy="5"> m</tspan></text>
+<text x="330" y="390" font-style="italic">not to scale</text>
+</g>
+<line x1="318" y1="240" x2="255" y2="172" stroke="#000" stroke-width="1"/>
+</svg>

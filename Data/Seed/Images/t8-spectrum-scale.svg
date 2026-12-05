@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" width="600" height="250" role="img">
+<title>Two absorption spectra with wavelength scales from 400 nm to 700 nm, with small ticks every 10 nm. Hydrogen in the laboratory has dark lines at 434 nm, 486 nm and 656 nm. Light from galaxy G has the same pattern of lines at 451 nm, 505 nm and 682 nm.</title>
+<rect width="600" height="250" fill="#fff"/>
+<rect x="60" y="36" width="480" height="40" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M114.4 36v40M197.6 36v40M469.6 36v40" stroke="#000" stroke-width="3"/>
+<path d="M60.0 76v8M76.0 76v4M92.0 76v4M108.0 76v4M124.0 76v4M140.0 76v8M156.0 76v4M172.0 76v4M188.0 76v4M204.0 76v4M220.0 76v8M236.0 76v4M252.0 76v4M268.0 76v4M284.0 76v4M300.0 76v8M316.0 76v4M332.0 76v4M348.0 76v4M364.0 76v4M380.0 76v8M396.0 76v4M412.0 76v4M428.0 76v4M444.0 76v4M460.0 76v8M476.0 76v4M492.0 76v4M508.0 76v4M524.0 76v4M540.0 76v8" stroke="#000" stroke-width="1"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle"><text x="60" y="98">400</text><text x="140" y="98">450</text><text x="220" y="98">500</text><text x="300" y="98">550</text><text x="380" y="98">600</text><text x="460" y="98">650</text><text x="540" y="98">700</text></g>
+<text font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000" x="60" y="28">hydrogen in the laboratory</text>
+<rect x="60" y="146" width="480" height="40" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M141.6 146v40M228.0 146v40M511.2 146v40" stroke="#000" stroke-width="3"/>
+<path d="M60.0 186v8M76.0 186v4M92.0 186v4M108.0 186v4M124.0 186v4M140.0 186v8M156.0 186v4M172.0 186v4M188.0 186v4M204.0 186v4M220.0 186v8M236.0 186v4M252.0 186v4M268.0 186v4M284.0 186v4M300.0 186v8M316.0 186v4M332.0 186v4M348.0 186v4M364.0 186v4M380.0 186v8M396.0 186v4M412.0 186v4M428.0 186v4M444.0 186v4M460.0 186v8M476.0 186v4M492.0 186v4M508.0 186v4M524.0 186v4M540.0 186v8" stroke="#000" stroke-width="1"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000" text-anchor="middle"><text x="60" y="208">400</text><text x="140" y="208">450</text><text x="220" y="208">500</text><text x="300" y="208">550</text><text x="380" y="208">600</text><text x="460" y="208">650</text><text x="540" y="208">700</text></g>
+<text font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000" x="60" y="138">light from galaxy G</text>
+<text font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000" text-anchor="middle" x="300" y="240">wavelength in nm</text>
+</svg>

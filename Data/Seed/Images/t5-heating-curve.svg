@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 390" width="500" height="390" role="img">
+<title>Heating curve on graph paper: temperature in °C against time in minutes for ice heated at a constant rate, points marked every minute. A at 0 min, −20 °C; B at 1 min, 0 °C; flat to C at 7 min, 0 °C; rising steadily to D at 15 min, 100 °C; flat to E at 20 min, 100 °C.</title>
+<rect width="500" height="390" fill="#fff"/>
+<path d="M80 20v300M90 20v300M100 20v300M110 20v300M130 20v300M140 20v300M150 20v300M160 20v300M180 20v300M190 20v300M200 20v300M210 20v300M230 20v300M240 20v300M250 20v300M260 20v300M280 20v300M290 20v300M300 20v300M310 20v300M330 20v300M340 20v300M350 20v300M360 20v300M380 20v300M390 20v300M400 20v300M410 20v300M430 20v300M440 20v300M450 20v300M460 20v300M70 30h400M70 40h400M70 50h400M70 60h400M70 80h400M70 90h400M70 100h400M70 110h400M70 130h400M70 140h400M70 150h400M70 160h400M70 180h400M70 190h400M70 200h400M70 210h400M70 230h400M70 240h400M70 250h400M70 260h400M70 280h400M70 290h400M70 300h400M70 310h400" stroke="#bfbfbf" stroke-width="0.5" fill="none"/>
+<path d="M70 20v300M120 20v300M170 20v300M220 20v300M270 20v300M320 20v300M370 20v300M420 20v300M470 20v300M70 20h400M70 70h400M70 120h400M70 170h400M70 220h400M70 270h400M70 320h400" stroke="#8c8c8c" stroke-width="1" fill="none"/>
+<path d="M70 20 V320 H470" stroke="#000" stroke-width="1.5" fill="none"/>
+<text x="70" y="338" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">0</text>
+<text x="170" y="338" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">5</text>
+<text x="270" y="338" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">10</text>
+<text x="370" y="338" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">15</text>
+<text x="470" y="338" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">20</text>
+<text x="63" y="324" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">-25</text>
+<text x="63" y="274" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">0</text>
+<text x="63" y="224" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">25</text>
+<text x="63" y="174" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">50</text>
+<text x="63" y="124" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">75</text>
+<text x="63" y="74" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">100</text>
+<text x="63" y="24" text-anchor="end" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">125</text>
+<text x="270" y="362" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000">time in minutes</text>
+<text x="22" y="170" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000" transform="rotate(-90 22 170)">temperature in °C</text>
+<polyline points="70,310 90,270 210,270 370,70 470,70" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M66.5 306.5l7.0 7.0M66.5 313.5l7.0 -7.0M86.5 266.5l7.0 7.0M86.5 273.5l7.0 -7.0M106.5 266.5l7.0 7.0M106.5 273.5l7.0 -7.0M126.5 266.5l7.0 7.0M126.5 273.5l7.0 -7.0M146.5 266.5l7.0 7.0M146.5 273.5l7.0 -7.0M166.5 266.5l7.0 7.0M166.5 273.5l7.0 -7.0M186.5 266.5l7.0 7.0M186.5 273.5l7.0 -7.0M206.5 266.5l7.0 7.0M206.5 273.5l7.0 -7.0M226.5 241.5l7.0 7.0M226.5 248.5l7.0 -7.0M246.5 216.5l7.0 7.0M246.5 223.5l7.0 -7.0M266.5 191.5l7.0 7.0M266.5 198.5l7.0 -7.0M286.5 166.5l7.0 7.0M286.5 173.5l7.0 -7.0M306.5 141.5l7.0 7.0M306.5 148.5l7.0 -7.0M326.5 116.5l7.0 7.0M326.5 123.5l7.0 -7.0M346.5 91.5l7.0 7.0M346.5 98.5l7.0 -7.0M366.5 66.5l7.0 7.0M366.5 73.5l7.0 -7.0M386.5 66.5l7.0 7.0M386.5 73.5l7.0 -7.0M406.5 66.5l7.0 7.0M406.5 73.5l7.0 -7.0M426.5 66.5l7.0 7.0M426.5 73.5l7.0 -7.0M446.5 66.5l7.0 7.0M446.5 73.5l7.0 -7.0M466.5 66.5l7.0 7.0M466.5 73.5l7.0 -7.0" stroke="#000" stroke-width="1.2"/>
+<text x="80" y="312" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000" font-weight="bold">A</text>
+<text x="82" y="260" text-anchor="end" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000" font-weight="bold">B</text>
+<text x="210" y="292" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000" font-weight="bold">C</text>
+<text x="362" y="60" text-anchor="end" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000" font-weight="bold">D</text>
+<text x="470" y="60" text-anchor="middle" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000" font-weight="bold">E</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" width="440" height="280" role="img">
+<title>A diver 15 m below the surface of a lake releases an air bubble of volume 2.0 cm³. The bubble rises to the surface, where atmospheric pressure is 100 kPa.</title>
+<rect width="440" height="280" fill="#fff"/>
+<rect x="20" y="60" width="400" height="190" fill="#d9d9d9"/>
+<path d="M20 60 H420" stroke="#000" stroke-width="1.5"/>
+<path d="M20 250 H420" stroke="#000" stroke-width="1.5"/>
+<path d="M30 250l-8 10M42 250l-8 10M54 250l-8 10M66 250l-8 10M78 250l-8 10M90 250l-8 10M102 250l-8 10M114 250l-8 10M126 250l-8 10M138 250l-8 10M150 250l-8 10M162 250l-8 10M174 250l-8 10M186 250l-8 10M198 250l-8 10M210 250l-8 10M222 250l-8 10M234 250l-8 10M246 250l-8 10M258 250l-8 10M270 250l-8 10M282 250l-8 10M294 250l-8 10M306 250l-8 10M318 250l-8 10M330 250l-8 10M342 250l-8 10M354 250l-8 10M366 250l-8 10M378 250l-8 10M390 250l-8 10M402 250l-8 10M414 250l-8 10" stroke="#000" stroke-width="1"/>
+<text x="220" y="30" text-anchor="middle" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">atmospheric pressure = 100 kPa</text>
+<path d="M372 60 L385 44" stroke="#000" stroke-width="1"/>
+<text x="388" y="42" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">surface</text>
+<path d="M60 62 V224 M55 71 L60 61 L65 71 M55 215 L60 225 L65 215" fill="none" stroke="#000" stroke-width="1"/>
+<text x="68" y="150" font-size="14" font-family="Arial, Helvetica, sans-serif" fill="#000">15 m</text>
+<path d="M56 226 H212" stroke="#000" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="220" cy="226" r="6" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M226 222 L250 206" stroke="#000" stroke-width="1"/>
+<text x="254" y="206" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">bubble, 2.0 cm³</text>
+<path d="M220 212 V102 M215 112 L220 102 L225 112" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="220" cy="80" r="10" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M230 82 L250 92" stroke="#000" stroke-width="1"/>
+<text x="254" y="98" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">bubble near the surface</text>
+<path d="M300 226 q10 -14 30 -10 l40 0 l10 -8 l0 26 l-10 -8 l-40 0 q-20 4 -30 0 Z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="292" cy="224" r="9" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M350 236 L362 244" stroke="#000" stroke-width="1"/>
+<text x="366" y="248" font-size="13" font-family="Arial, Helvetica, sans-serif" fill="#000">diver</text>
+</svg>

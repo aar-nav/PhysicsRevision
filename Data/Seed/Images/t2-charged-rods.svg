@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" width="480" height="260" role="img">
+<title>A charged polythene rod hangs horizontally in a paper stirrup from a thread attached to a clamp stand. A rod made of a test material is held close to the right-hand end of the polythene rod.</title>
+<g stroke="#000" stroke-width="1.5" fill="none">
+<rect x="30" y="230" width="110" height="10" fill="#d9d9d9"/>
+<path d="M60,230 V30 H250"/>
+<path d="M250,30 V92 L236,106 M250,92 L264,106"/>
+<path d="M236,106 V126 H264 V106"/>
+<rect x="150" y="111" width="200" height="10" fill="#fff"/>
+<rect x="372" y="111" width="90" height="10" fill="#fff"/>
+</g>
+<g stroke="#000" stroke-width="1">
+<path d="M253,62 L290,62"/><path d="M236,122 L200,145"/><path d="M250,121 L250,155"/><path d="M417,121 L417,140"/><path d="M60,205 L82,211"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">
+<text x="300" y="108" font-size="14">− − − −</text>
+<text x="294" y="66">thread</text>
+<text x="196" y="155" text-anchor="end">paper stirrup</text>
+<text x="250" y="170" text-anchor="middle">charged polythene rod</text>
+<text x="417" y="154" text-anchor="middle">rod of</text>
+<text x="417" y="170" text-anchor="middle">test material</text>
+<text x="86" y="215">clamp stand</text>
+</g>
+</svg>

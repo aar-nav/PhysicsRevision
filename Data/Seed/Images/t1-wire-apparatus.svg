@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 280" width="620" height="280" role="img">
+<title>A long metal wire is clamped at one end of a bench and passes over a pulley at the other end, where slotted masses hang from it. A paper marker is fixed to the wire just above a metre rule that lies along the bench.</title>
+<rect width="620" height="280" fill="#fff"/>
+<rect x="20" y="150" width="530" height="16" fill="none" stroke="#000" stroke-width="1.5"/>
+<rect x="30" y="122" width="22" height="28" fill="#d9d9d9" stroke="#000" stroke-width="1.5"/>
+<path d="M545 150L555 138" stroke="#000" stroke-width="1.5"/>
+<circle cx="560" cy="138" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="560" cy="138" r="2" fill="#000"/>
+<path d="M52 126H560A12 12 0 0 1 572 138V200" fill="none" stroke="#000" stroke-width="1.2"/>
+<rect x="330" y="140" width="200" height="10" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M340 140v5M350 140v5M360 140v5M370 140v5M380 140v8M390 140v5M400 140v5M410 140v5M420 140v5M430 140v8M440 140v5M450 140v5M460 140v5M470 140v5M480 140v8M490 140v5M500 140v5M510 140v5M520 140v5" stroke="#000" stroke-width="1"/>
+<path d="M436 126V140" stroke="#000" stroke-width="2.5"/>
+<path d="M572 200V206M562 206H582V214H562ZM562 214H582V222H562ZM562 222H582V230H562ZM562 230H582V238H562Z" fill="none" stroke="#000" stroke-width="1.5"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#000">
+<text x="20" y="100">clamp</text><text x="180" y="100">metal wire</text>
+<text x="400" y="100">marker</text><text x="390" y="200">metre rule</text>
+<text x="520" y="100">pulley</text><text x="470" y="262">slotted masses</text>
+<text x="200" y="196">bench</text>
+</g>
+<path d="M38 104L40 122M215 104L215 126M420 104L434 128M425 186L425 150M545 104L553 128M540 250L560 228M215 182L215 166" stroke="#000" stroke-width="1"/>
+</svg>
