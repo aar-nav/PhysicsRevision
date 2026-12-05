@@ -11,7 +11,7 @@
         <span class="tag tag-p">Physics only</span> content only comes up on Paper 2.</p>
 </div>
 
-<form class="card stack" method="get" asp-page="/Recall/Practice">
+<form class="card stack" id="practice-form" data-base="@Url.Content("~/Recall/Practice/")">
     <h2>Build a practice set</h2>
     <div class="grid grid-2">
         <label class="stack-sm">
@@ -33,7 +33,7 @@
             </select>
         </label>
     </div>
-    <label class="check"><input type="checkbox" name="p2" value="false" /> Leave out Physics-only (Paper 2) content</label>
+    <label class="check"><input type="checkbox" name="nop2" /> Leave out Physics-only (Paper 2) content</label>
     <div class="btn-row">
         <button class="btn btn-primary" type="submit" name="mode" value="cards">Flashcards</button>
         <button class="btn" type="submit" name="mode" value="quiz">Quiz</button>
@@ -51,11 +51,28 @@
                 @t.Definitions definitions
             </p>
             <div class="btn-row">
-                <a class="btn btn-sm btn-primary" asp-page="/Recall/Practice" asp-route-topic="@t.Slug" asp-route-mode="cards">Flashcards</a>
-                <a class="btn btn-sm" asp-page="/Recall/Practice" asp-route-topic="@t.Slug" asp-route-mode="quiz">Quiz</a>
+                <a class="btn btn-sm btn-primary" asp-page="/Recall/Practice" asp-route-topic="@t.Slug" asp-fragment="mode=cards">Flashcards</a>
+                <a class="btn btn-sm" asp-page="/Recall/Practice" asp-route-topic="@t.Slug" asp-fragment="mode=quiz">Quiz</a>
                 <a class="btn btn-sm" asp-page="/Recall/Sheet" asp-route-topic="@t.Slug">Sheet</a>
             </div>
         </div>
     }
 </div>
-<p class="muted small" style="margin-top:20px"><a asp-page="/Recall/Sheet">View the full revision sheet for all topics →</a></p>
+<p class="muted small" style="margin-top:20px">
+    <a asp-page="/Recall/Practice" asp-route-topic="all" asp-fragment="mode=cards">Flashcards for all topics</a> ·
+    <a asp-page="/Recall/Practice" asp-route-topic="all" asp-fragment="mode=quiz">Quiz on all topics</a> ·
+    <a asp-page="/Recall/Sheet">Full revision sheet for all topics →</a>
+</p>
+
+@section Scripts {
+<script>
+    // Static-hosting friendly: options travel in the URL hash, e.g. /Recall/Practice/waves#mode=quiz&set=equations&p2=0
+    document.getElementById("practice-form").addEventListener("submit", e => {
+        e.preventDefault();
+        const f = e.target, mode = e.submitter?.value || "cards";
+        const hash = new URLSearchParams({ mode, set: f.set.value });
+        if (f.nop2.checked) hash.set("p2", "0");
+        location.href = f.dataset.base + f.topic.value + "#" + hash;
+    });
+</script>
+}

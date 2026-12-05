@@ -2,8 +2,8 @@
 (() => {
     "use strict";
     const app = document.getElementById("app");
-    const items = JSON.parse(document.getElementById("items").textContent);
-    const mode = app.dataset.mode;
+    const allItems = JSON.parse(document.getElementById("items").textContent);
+    let items = allItems;
 
     const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
     const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0;[a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -11,11 +11,6 @@
     const uniq = a => [...new Set(a)];
     const known = id => +(localStorage.getItem("gpp-r-" + id) || 0);
     const setKnown = (id, v) => localStorage.setItem("gpp-r-" + id, Math.max(0, v));
-
-    if (!items.length) {
-        app.innerHTML = `<div class="card summary"><h2>Nothing to practise</h2><p class="muted">No items match this selection.</p></div>`;
-        return;
-    }
 
     const tags = it => `${it.p ? '<span class="tag tag-p">Physics only</span>' : ""} <span class="tag">${esc(it.spec)}</span>`;
     const units = it => it.vars.map(v => `<span><b>${esc(v.s)}</b> ${esc(v.q)} (${esc(v.u)})</span>`).join("");
@@ -161,5 +156,32 @@
         render();
     }
 
-    mode === "quiz" ? quiz() : flashcards();
+    // Options live in the URL hash (works on static hosting): #mode=cards|quiz&set=both|equations|definitions&p2=0
+    const setNames = { both: "Equations & definitions", equations: "Equations", definitions: "Definitions" };
+    function start() {
+        const h = new URLSearchParams(location.hash.slice(1));
+        const mode = h.get("mode") === "quiz" ? "quiz" : "cards";
+        const set = setNames[h.get("set")] ? h.get("set") : "both";
+        const noP2 = h.get("p2") === "0";
+        items = allItems.filter(i =>
+            (set === "both" || (set === "equations") === (i.kind === "eq")) && !(noP2 && i.p));
+
+        document.querySelector("[data-mode-title]").textContent = mode === "quiz" ? "Quiz" : "Flashcards";
+        document.querySelector("[data-set-name]").textContent = setNames[set] + (noP2 ? " (no Physics-only)" : "");
+        document.title = document.title.replace(/^[^–]*–/, (mode === "quiz" ? "Quiz" : "Flashcards") + " –");
+        document.querySelectorAll("[data-mode-link]").forEach(a => {
+            const hh = new URLSearchParams(h); hh.set("mode", a.dataset.modeLink);
+            a.href = "#" + hh;
+            a.classList.toggle("on", a.dataset.modeLink === mode);
+        });
+
+        if (!items.length) {
+            document.onkeydown = null;
+            app.innerHTML = `<div class="card summary"><h2>Nothing to practise</h2><p class="muted">No items match this selection.</p></div>`;
+            return;
+        }
+        mode === "quiz" ? quiz() : flashcards();
+    }
+    window.addEventListener("hashchange", start);
+    start();
 })();

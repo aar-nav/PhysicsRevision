@@ -6,7 +6,7 @@
 
 <section class="hero">
     <h1>Dashboard</h1>
-    <p>Edexcel International GCSE Physics revision: learn the equations and definitions, then practise exam-style questions with full mark schemes.</p>
+    <p>Edexcel IGCSE Physics revision · Learn the equations and definitions first, then practise exam-style questions</p>
 </section>
 
 <div class="grid grid-2">
@@ -40,7 +40,7 @@
 <div class="grid grid-4">
     @foreach (var d in Levels.All)
     {
-        <a class="card level-card" asp-page="/Questions/Index" asp-route-level="@((int)d)">
+        <a class="card level-card" asp-page="/Questions/Index" asp-fragment="level=@((int)d)">
             @Levels.Badge(d)
             <strong>@Model.LevelCounts.GetValueOrDefault(d) questions</strong>
             <span class="muted small">@Levels.Grades(d)</span>
@@ -50,7 +50,7 @@
 
 <div class="section-title">
     <h2>Topics</h2>
-    <span class="muted small">From the 4PH1 specification</span>
+    <span class="muted small">From the <a target="_blank" rel="noopener noreferrer" href="https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Physics/2017/specification-and-sample-assessments/international-gcse-physics-2017-specification.pdf">4PH1 specification</a></span>
 </div>
 <div class="grid grid-3">
     @foreach (var t in Model.Topics)

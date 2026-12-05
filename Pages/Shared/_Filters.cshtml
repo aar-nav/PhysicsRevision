@@ -1,0 +1,17 @@
+@* Difficulty + paper filter controls. filters.js reads/writes the URL hash (#level=1-4&paper=1|2), so they work on static hosting. *@
+<div class="filters" data-filters>
+    <span class="label">Difficulty</span>
+    <div class="segmented" aria-label="Filter by difficulty">
+        <a href="#" data-set-level="" class="on">All<span class="count" data-count-level=""></span></a>
+        @foreach (var d in Levels.All)
+        {
+            <a href="#level=@((int)d)" data-set-level="@((int)d)" title="@Levels.Grades(d)">@Levels.Name(d)<span class="count" data-count-level="@((int)d)"></span></a>
+        }
+    </div>
+    <span class="label">Paper</span>
+    <div class="segmented" aria-label="Filter by paper">
+        <a href="#" data-set-paper="" class="on">Both</a>
+        <a href="#paper=1" data-set-paper="1">Paper 1</a>
+        <a href="#paper=2" data-set-paper="2">Paper 2</a>
+    </div>
+</div>

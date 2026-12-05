@@ -10,9 +10,6 @@ public class ViewModel(AppDbContext db) : PageModel
     public record ImageRef(string Key, string Alt);
 
     [BindProperty(SupportsGet = true)] public int Id { get; set; }
-    /// <summary>Filters carried over from the question list so Previous/Next stay within them.</summary>
-    [BindProperty(SupportsGet = true)] public int? Level { get; set; }
-    [BindProperty(SupportsGet = true)] public int? Paper { get; set; }
 
     public Question Question { get; private set; } = null!;
     public int Number { get; private set; }
@@ -20,6 +17,8 @@ public class ViewModel(AppDbContext db) : PageModel
     public int? PrevId { get; private set; }
     public int? NextId { get; private set; }
     public Dictionary<int, ImageRef> Images { get; private set; } = [];
+    /// <summary>"id,level,paper;…" for every question in the topic, in order – filters.js uses it to keep Previous/Next within the filter.</summary>
+    public string Siblings { get; private set; } = "";
 
     public async Task<IActionResult> OnGetAsync()
     {
@@ -37,19 +36,10 @@ public class ViewModel(AppDbContext db) : PageModel
         Images = await db.Images.Where(i => imageIds.Contains(i.Id))
             .ToDictionaryAsync(i => i.Id, i => new ImageRef(i.Key, i.AltText));
 
-        var level = Services.Levels.Parse(Level);
-        if (level is null) Level = null;
-        if (Paper is not (1 or 2)) Paper = null;
-        var siblings = await db.Questions.Where(x => x.TopicId == q.TopicId)
-            .Where(x => level == null || x.Difficulty == level)
-            .Where(x => Paper == null || x.Paper == Paper)
-            .OrderBy(x => x.SortOrder).Select(x => x.Id).ToListAsync();
-        if (!siblings.Contains(q.Id))
-        {
-            // Opened outside the filter (e.g. a shared link): navigate the whole topic instead.
-            Level = null; Paper = null;
-            siblings = await db.Questions.Where(x => x.TopicId == q.TopicId).OrderBy(x => x.SortOrder).Select(x => x.Id).ToListAsync();
-        }
+        var all = await db.Questions.Where(x => x.TopicId == q.TopicId).OrderBy(x => x.SortOrder)
+            .Select(x => new { x.Id, x.Difficulty, x.Paper }).ToListAsync();
+        Siblings = string.Join(";", all.Select(x => $"{x.Id},{(int)x.Difficulty},{x.Paper}"));
+        var siblings = all.Select(x => x.Id).ToList();
         var idx = siblings.IndexOf(q.Id);
         Number = idx + 1;
         Count = siblings.Count;

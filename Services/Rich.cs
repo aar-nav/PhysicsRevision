@@ -1,7 +1,6 @@
 using System.Text;
 using System.Text.RegularExpressions;
 using Microsoft.AspNetCore.Html;
-using PhysicsRevision.Data.Seed;
 
 namespace PhysicsRevision.Services;
 
@@ -34,8 +33,6 @@ public static partial class Rich
 
     /// <summary>Converts [[x]] to a highlighted key-word span.</summary>
     public static string Marks(string text) => KeyWord().Replace(text, "<mark class=\"kw\">$1</mark>");
-
-    public static string ImageUrl(string key) => $"/img/{Uri.EscapeDataString(key)}?v={DbSeeder.SeedVersion}";
 
     [GeneratedRegex(@"\[\[(.+?)\]\]")]
     private static partial Regex KeyWord();

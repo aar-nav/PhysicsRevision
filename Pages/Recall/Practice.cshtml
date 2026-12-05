@@ -1,28 +1,28 @@
-@page
+@page "/Recall/Practice/{topic}"
 @model PhysicsRevision.Pages.Recall.PracticeModel
 @{
     var d = Model.Data;
     var topicName = d.Topic is null ? "All topics" : $"{d.Topic.Number}. {d.Topic.Name}";
-    ViewData["Title"] = (Model.IsQuiz ? "Quiz" : "Flashcards") + " – " + topicName;
+    ViewData["Title"] = "Practice – " + topicName;
 }
 
 <div class="practice">
     <div class="crumbs"><a asp-page="/Recall/Index">Equations &amp; definitions</a> / @topicName</div>
     <div class="practice-bar">
         <div>
-            <h1 style="margin:0">@(Model.IsQuiz ? "Quiz" : "Flashcards")</h1>
-            <div class="muted small">@topicName · @Model.SetName</div>
+            <h1 style="margin:0" data-mode-title>Flashcards</h1>
+            <div class="muted small">@topicName · <span data-set-name>Equations &amp; definitions</span></div>
         </div>
         <div class="segmented">
-            <a asp-route-topic="@Model.Topic" asp-route-set="@Model.Set" asp-route-p2="@Model.P2" asp-route-mode="cards" class="@(!Model.IsQuiz ? "on" : null)">Flashcards</a>
-            <a asp-route-topic="@Model.Topic" asp-route-set="@Model.Set" asp-route-p2="@Model.P2" asp-route-mode="quiz" class="@(Model.IsQuiz ? "on" : null)">Quiz</a>
+            <a href="#mode=cards" data-mode-link="cards" class="on">Flashcards</a>
+            <a href="#mode=quiz" data-mode-link="quiz">Quiz</a>
         </div>
     </div>
 
-    <div id="app" data-mode="@(Model.IsQuiz ? "quiz" : "cards")">
+    <div id="app">
         <div class="card summary"><p class="muted">Loading…</p></div>
     </div>
-    <noscript><p>Practice needs JavaScript. You can still read the <a asp-page="/Recall/Sheet" asp-route-topic="@Model.Topic">revision sheet</a>.</p></noscript>
+    <noscript><p>Practice needs JavaScript. You can still read the <a asp-page="/Recall/Sheet" asp-route-topic="@(d.Topic?.Slug)">revision sheet</a>.</p></noscript>
     <p class="muted small" style="margin-top:16px;text-align:center">
         <a asp-page="/Recall/Sheet" asp-route-topic="@(d.Topic?.Slug)">Revision sheet for this topic</a>
     </p>

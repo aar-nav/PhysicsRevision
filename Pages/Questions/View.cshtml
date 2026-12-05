@@ -13,15 +13,15 @@
         if (imageId is null || !Model.Images.TryGetValue(imageId.Value, out var img)) return HtmlString.Empty;
         var loading = first ? "eager" : "lazy";
         first = false;
-        return new HtmlString($"<figure class=\"figure\"><img src=\"{Rich.ImageUrl(img.Key)}\" alt=\"{System.Net.WebUtility.HtmlEncode(img.Alt)}\" loading=\"{loading}\" decoding=\"async\"></figure>");
+        return new HtmlString($"<figure class=\"figure\"><img src=\"{Url.Content($"~/img/{img.Key}.svg")}\" alt=\"{System.Net.WebUtility.HtmlEncode(img.Alt)}\" loading=\"{loading}\" decoding=\"async\"></figure>");
     }
 }
 
-<article class="question" id="question" data-qid="@q.Id" data-total="@q.TotalMarks">
+<article class="question" id="question" data-qid="@q.Id" data-total="@q.TotalMarks" data-siblings="@Model.Siblings" data-q-base="@Url.Content("~/Questions/")">
     <div class="crumbs">
         <a asp-page="/Questions/Index">Exam questions</a> /
-        <a asp-page="/Questions/Topic" asp-route-slug="@q.Topic.Slug" asp-route-level="@Model.Level" asp-route-paper="@Model.Paper">@q.Topic.Number. @q.Topic.Name</a> /
-        Question @Model.Number of @Model.Count@(Model.Level is int lv ? $" ({Levels.Name((Difficulty)lv).ToLowerInvariant()})" : "")
+        <a asp-page="/Questions/Topic" asp-route-slug="@q.Topic.Slug" data-filter-target>@q.Topic.Number. @q.Topic.Name</a> /
+        <span data-q-position>Question @Model.Number of @Model.Count</span>
     </div>
 
     <div class="q-head">
@@ -119,12 +119,13 @@
     </div>
 
     <nav class="q-footer" aria-label="Question navigation">
-        @if (Model.PrevId is int prev) { <a class="btn" asp-page="/Questions/View" asp-route-id="@prev" asp-route-level="@Model.Level" asp-route-paper="@Model.Paper">← Previous</a> } else { <span></span> }
-        <a class="btn" asp-page="/Questions/Topic" asp-route-slug="@q.Topic.Slug" asp-route-level="@Model.Level" asp-route-paper="@Model.Paper">All @q.Topic.Name questions</a>
-        @if (Model.NextId is int next) { <a class="btn btn-primary" asp-page="/Questions/View" asp-route-id="@next" asp-route-level="@Model.Level" asp-route-paper="@Model.Paper">Next question →</a> } else { <span></span> }
+        @if (Model.PrevId is int prev) { <a class="btn" asp-page="/Questions/View" asp-route-id="@prev" data-filter-target data-prev>← Previous</a> } else { <a class="btn" data-filter-target data-prev hidden>← Previous</a> }
+        <a class="btn" asp-page="/Questions/Topic" asp-route-slug="@q.Topic.Slug" data-filter-target>All @q.Topic.Name questions</a>
+        @if (Model.NextId is int next) { <a class="btn btn-primary" asp-page="/Questions/View" asp-route-id="@next" data-filter-target data-next>Next question →</a> } else { <a class="btn btn-primary" data-filter-target data-next hidden>Next question →</a> }
     </nav>
 </article>
 
 @section Scripts {
     <script src="~/js/question.js" asp-append-version="true" defer></script>
+    <script src="~/js/filters.js" asp-append-version="true" defer></script>
 }

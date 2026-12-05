@@ -4,39 +4,21 @@
     ViewData["Title"] = $"{Model.Topic.Name} – questions";
 }
 
-<div class="crumbs"><a asp-page="/Questions/Index" asp-route-level="@Model.Level" asp-route-paper="@Model.Paper">Exam questions</a> / Topic @Model.Topic.Number</div>
+<div class="crumbs"><a asp-page="/Questions/Index" data-filter-target>Exam questions</a> / Topic @Model.Topic.Number</div>
 <div class="page-head">
     <h1>@Model.Topic.Number. @Model.Topic.Name</h1>
     <p>@Model.Topic.Summary</p>
-    <div class="filters">
-        <span class="label">Difficulty</span>
-        <div class="segmented" aria-label="Filter by difficulty">
-            <a asp-route-slug="@Model.Slug" asp-route-paper="@Model.Paper" class="@(Model.Level is null ? "on" : null)">All<span class="count">@Model.AllCount</span></a>
-            @foreach (var d in Levels.All)
-            {
-                <a asp-route-slug="@Model.Slug" asp-route-paper="@Model.Paper" asp-route-level="@((int)d)" class="@(Model.Level == (int)d ? "on" : null)">@Levels.Name(d)<span class="count">@Model.LevelCounts.GetValueOrDefault(d)</span></a>
-            }
-        </div>
-        <span class="label">Paper</span>
-        <div class="segmented" aria-label="Filter by paper">
-            <a asp-route-slug="@Model.Slug" asp-route-level="@Model.Level" class="@(Model.Paper is null ? "on" : null)">Both</a>
-            <a asp-route-slug="@Model.Slug" asp-route-level="@Model.Level" asp-route-paper="1" class="@(Model.Paper == 1 ? "on" : null)">Paper 1</a>
-            <a asp-route-slug="@Model.Slug" asp-route-level="@Model.Level" asp-route-paper="2" class="@(Model.Paper == 2 ? "on" : null)">Paper 2</a>
-        </div>
-        <a class="btn btn-sm" asp-page="/Recall/Sheet" asp-route-topic="@Model.Topic.Slug">Revision sheet</a>
-    </div>
+    @await Html.PartialAsync("_Filters")
+    <p style="margin-top:12px"><a class="btn btn-sm" asp-page="/Recall/Sheet" asp-route-topic="@Model.Topic.Slug">Revision sheet</a></p>
 </div>
 
-@if (Model.Questions.Count == 0)
-{
-    <div class="card"><p class="muted" style="margin:0">No questions match these filters.</p></div>
-}
+<div class="card" data-no-match hidden><p class="muted" style="margin:0">No questions match these filters.</p></div>
 <div class="q-list">
-    @{ var n = 1; }
     @foreach (var q in Model.Questions)
     {
-        <a class="card q-item" asp-page="/Questions/View" asp-route-id="@q.Id" asp-route-level="@Model.Level" asp-route-paper="@Model.Paper" data-qid="@q.Id">
-            <span class="topic-num">@(n++)</span>
+        <a class="card q-item" asp-page="/Questions/View" asp-route-id="@q.Id" data-filter-target
+           data-qid="@q.Id" data-level="@((int)q.Difficulty)" data-paper="@q.Paper">
+            <span class="topic-num" data-q-num></span>
             <span class="title">@q.Title</span>
             <span class="meta">
                 @Levels.Badge(q.Difficulty)
@@ -54,4 +36,5 @@
         try { const s = JSON.parse(localStorage.getItem("gpp-q-" + a.dataset.qid)); if (s && s.marked) a.querySelector(".q-score").textContent = `${s.score}/${s.total}`; } catch { }
     });
 </script>
+<script src="~/js/filters.js" asp-append-version="true" defer></script>
 }
